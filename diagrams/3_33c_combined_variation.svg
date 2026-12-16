@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 82" width="100%" font-family="'Segoe UI', Arial, sans-serif"><g>
+  <text x="114" y="12" font-size="7.2" font-weight="700" fill="#231f20" text-anchor="middle">Continuous Variation: Human Height</text>
+  <line x1="42" y1="18" x2="42" y2="63" stroke="#231f20" stroke-width="0.9" />
+  <line x1="42" y1="63" x2="188" y2="63" stroke="#231f20" stroke-width="0.9" />
+  <text x="31" y="41" font-size="6.0" fill="#58595b" text-anchor="middle" transform="rotate(-90 31 41)">Frequency</text>
+  <rect x="54" y="57" width="14" height="6" fill="#dbeafe" stroke="#60a5fa" stroke-width="0.5" />
+  <rect x="68" y="48" width="14" height="15" fill="#bfdbfe" stroke="#60a5fa" stroke-width="0.5" />
+  <rect x="82" y="33" width="14" height="30" fill="#93c5fd" stroke="#60a5fa" stroke-width="0.5" />
+  <rect x="96" y="23" width="14" height="40" fill="#60a5fa" stroke="#3b82f6" stroke-width="0.5" />
+  <rect x="110" y="23" width="14" height="40" fill="#60a5fa" stroke="#3b82f6" stroke-width="0.5" />
+  <rect x="124" y="33" width="14" height="30" fill="#93c5fd" stroke="#60a5fa" stroke-width="0.5" />
+  <rect x="138" y="48" width="14" height="15" fill="#bfdbfe" stroke="#60a5fa" stroke-width="0.5" />
+  <rect x="152" y="57" width="14" height="6" fill="#dbeafe" stroke="#60a5fa" stroke-width="0.5" />
+  <path d="M50 62 Q72 58 89 36 Q103 18 110 18 Q117 18 131 36 Q148 58 170 62" fill="none" stroke="#1d4ed8" stroke-width="1.35" />
+  <text x="60" y="74" font-size="6.0" fill="#58595b" text-anchor="middle">Short</text>
+  <text x="110" y="74" font-size="6.0" font-weight="700" fill="#58595b" text-anchor="middle">Mean</text>
+  <text x="160" y="74" font-size="6.0" fill="#58595b" text-anchor="middle">Tall</text>
+</g></svg>

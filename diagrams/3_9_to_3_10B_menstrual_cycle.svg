@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="220" viewBox="0 0 500 220"><line x1="126" y1="10" x2="140" y2="10" stroke="#2563eb" stroke-width="2.0" />
+  <text x="143" y="12.5" font-size="7.2" font-weight="700" fill="#231f20">FSH (pituitary)</text>
+  <line x1="206" y1="10" x2="220" y2="10" stroke="#dc2626" stroke-width="2.0" />
+  <text x="223" y="12.5" font-size="7.2" font-weight="700" fill="#231f20">LH (pituitary)</text>
+  <line x1="282" y1="10" x2="296" y2="10" stroke="#16a34a" stroke-width="2.0" />
+  <text x="299" y="12.5" font-size="7.2" font-weight="700" fill="#231f20">Oestrogen (ovary)</text>
+  <line x1="378" y1="10" x2="392" y2="10" stroke="#9333ea" stroke-width="2.0" />
+  <text x="395" y="12.5" font-size="7.2" font-weight="700" fill="#231f20">Progesterone (ovary)</text>
+<defs><clipPath id="plotClip"><rect x="0" y="24" width="500" height="200" /></clipPath></defs><g clip-path="url(#plotClip)"><g transform="translate(52.0, -68.0) scale(0.82)"><line x1="262.4" y1="114.0" x2="262.4" y2="272.2" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4,3" /><path transform="matrix(1,0,0,-1,0,307.50648)" stroke-width="1" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#231f20" d="M78.9017 266.39649V35.25549H466.1867" />
+<path transform="matrix(1,0,0,-1,0,307.50648)" stroke-width="2.1" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#dc2626" d="M78.9017 55.12468C78.9017 55.12468 131.9807 48.4397 156.9487 49.11469 181.91771 49.78967 221.3907 47.7547 235.18569 72.69969 248.9807 97.64467 254.27169 121.83369 256.7287 143.94368 259.18568 166.05367 259.5937 176.44768 262.4127 176.44768 265.23268 176.44768 267.6897 138.84169 268.25669 124.47868 268.82368 110.11668 273.00068 74.06868 282.1457 65.89668 291.0277 57.95967 354.9967 56.44768 383.90968 57.01469 412.82368 57.58168 445.9237 58.24269 445.9237 58.24269" />
+<path transform="matrix(1,0,0,-1,0,307.50648)" stroke-width="2.0" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#16a34a" d="M78.9017 49.17175H123.4557C130.0897 49.17175 134.2847 54.76476 138.05171 60.22676 155.7187 85.84776 197.5787 150.08577 225.64171 150.08577 225.64171 150.08577 246.90169 153.48677 256.82368 126.27477 266.7447 99.06178 272.13069 95.65977 278.6497 103.31377 285.16969 110.96675 293.6737 123.43977 318.3347 123.43977 342.9967 123.43977 373.61073 124.57378 394.87068 118.90477 416.13069 113.23476 441.92567 103.31377 445.9237 58.24278" />
+<path transform="matrix(1,0,0,-1,0,307.50648)" stroke-width="2.0" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#9333ea" d="M81.3584 49.17175 179.2484 49.06677C179.2484 49.06677 241.04341 49.83374 249.7364 50.9668 258.42939 52.10075 269.7674 51.91176 274.11439 64.76277 278.4604 77.61278 295.84638 125.61278 295.84638 125.61278 295.84638 125.61278 297.16938 144.13277 313.9884 144.13277 330.80738 144.13277 384.80537 144.88677 397.89338 143.37679 412.6344 141.67577 417.45838 138.04177 427.3744 111.25078 438.1454 82.14876 445.9234 58.24278 445.9234 58.24278" />
+<path transform="matrix(1,0,0,-1,0,307.50648)" stroke-width="2.0" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#2563eb" d="M78.84999 65.89668C78.84999 65.89668 95.24799 66.17967 109.98799 61.64467 124.72798 57.10869 171.217 48.32166 204.09799 49.17169 236.98 50.02271 244.34999 52.85667 249.73598 68.16368 255.122 83.47069 261.07499 94.52669 263.909 94.52669 266.74397 94.52669 269.05897 86.68367 273.193 73.07768 277.32698 59.47069 282.61799 53.2347 330.61799 56.06969 378.61799 58.90468 410.93299 58.90468 420.57099 60.79369 430.20799 62.68367 443.12397 67.42168 444.03599 71.00569" />
+<path transform="matrix(1,0,0,-1,0,307.50648)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#231f20" d="M170.6184 35.2558V29.5708M262.38639 35.2558V29.5708M78.85039 35.2558V29.5708M354.1554 35.2558V29.5708M445.92338 35.2558V29.5708" />
+</g></g><g transform="translate(49.85, 152.5) scale(0.8849, 0.19)"><path d="M415.71 131.07C379.24 138.01 351.26 151.90 330.96 163.08C315.13 171.80 306.51 179.45 263.20 204.32C256.59 208.12 246.20 215.22 241.03 217.78C217.62 229.39 195.45 246.59 173.69 263.99C151.94 281.39 133.91 284.09 132.26 284.09C130.60 284.09 131.43 281.19 126.04 264.82C120.65 248.45 115.68 234.15 112.99 226.28C110.29 218.41 109.26 208.67 108.43 202.45C107.60 196.24 102.21 184.22 97.45 172.41C92.68 160.60 81.91 139.88 75.55 131.07L75.55 295.50L415.71 295.50" fill="#f9a8d4" stroke="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+<path d="M75.55 131.07C81.91 139.88 92.68 160.60 97.45 172.41C102.21 184.22 107.60 196.24 108.43 202.45C109.26 208.67 110.29 218.41 112.99 226.28C115.68 234.15 120.65 248.45 126.04 264.82C131.43 281.19 130.60 284.09 132.26 284.09C133.91 284.09 151.94 281.39 173.70 263.99C195.45 246.59 217.62 229.39 241.03 217.78C246.20 215.22 256.59 208.12 263.20 204.32C306.51 179.45 315.13 171.80 330.96 163.08C351.26 151.90 379.24 138.01 415.71 131.07" fill="none" stroke="#be185d" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+</g><text x="104" y="82" font-size="8.0" font-weight="700" fill="#231f20" text-anchor="end">Blood</text>
+  <text x="104" y="91" font-size="8.0" font-weight="700" fill="#231f20" text-anchor="end">hormone</text>
+  <text x="104" y="100" font-size="8.0" font-weight="700" fill="#231f20" text-anchor="end">level</text>
+
+  <text x="267" y="25" font-size="7.1" font-weight="700" fill="#58595b" text-anchor="middle">Day 14: LH surge triggers ovulation</text>
+
+  <text x="234" y="54" font-size="7.3" font-weight="700" fill="#231f20" text-anchor="end">Oestrogen peak</text>
+  <text x="275" y="42" font-size="7.3" font-weight="700" fill="#231f20">LH peak</text>
+  <text x="358" y="61" font-size="7.3" font-weight="700" fill="#231f20" text-anchor="middle">Progesterone (corpus luteum)</text>
+  <text x="285" y="131" font-size="7.0" font-weight="700" fill="#231f20">FSH</text>
+
+  
+  <text x="117" y="165" font-size="7.5" fill="#58595b" text-anchor="middle">0</text>
+  <text x="192" y="165" font-size="7.5" fill="#58595b" text-anchor="middle">7</text>
+  <text x="267" y="165" font-size="7.5" font-weight="700" fill="#231f20" text-anchor="middle">14</text>
+  <text x="342" y="165" font-size="7.5" fill="#58595b" text-anchor="middle">21</text>
+  <text x="418" y="165" font-size="7.5" fill="#58595b" text-anchor="middle">28</text>
+
+  
+  <line x1="116.7" y1="173" x2="116.7" y2="207" stroke="#231f20" stroke-width="0.9" />
+  <line x1="116.7" y1="207" x2="417.7" y2="207" stroke="#231f20" stroke-width="0.9" />
+  <line x1="267.1" y1="173" x2="267.1" y2="207" stroke="#cbd5e1" stroke-width="0.9" stroke-dasharray="3,2" />
+
+  <text x="104" y="188" font-size="7.8" font-weight="700" fill="#231f20" text-anchor="end">Uterus</text>
+  <text x="104" y="197" font-size="7.8" font-weight="700" fill="#231f20" text-anchor="end">lining</text>
+  <text x="150" y="177" font-size="6.8" fill="#58595b" text-anchor="middle">Shedding</text>
+  <text x="220" y="183" font-size="6.8" fill="#231f20" text-anchor="middle">Oestrogen repairs &amp; thickens</text>
+  <text x="345" y="203" font-size="6.8" fill="#231f20" text-anchor="middle">Progesterone maintains vascular lining</text>
+
+  <text x="267" y="218" font-size="7.8" font-weight="700" fill="#231f20" text-anchor="middle">Time / days of menstrual cycle</text>
+</svg>

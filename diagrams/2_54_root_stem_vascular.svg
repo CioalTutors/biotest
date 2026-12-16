@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="340" height="195" viewBox="-4 0 342 192">
+<defs>
+  <clipPath id="stem-inner"><path d="M301.41 83.00C301.41 54.69 278.46 31.75 250.15 31.75C221.85 31.75 198.90 54.69 198.90 83.00C198.90 111.31 221.85 134.25 250.15 134.25C278.46 134.25 301.41 111.31 301.41 83.00" /></clipPath>
+  <clipPath id="stem-outer">
+    <path d="M170 0 H335 V170 H170 Z M301.41 83.00C301.41 54.69 278.46 31.75 250.15 31.75C221.85 31.75 198.90 54.69 198.90 83.00C198.90 111.31 221.85 134.25 250.15 134.25C278.46 134.25 301.41 111.31 301.41 83.00" clip-rule="evenodd" />
+  </clipPath>
+</defs><path d="M321.15 83.00C321.15 43.79 289.37 12.00 250.15 12.00C210.94 12.00 179.15 43.79 179.15 83.00C179.15 122.21 210.94 154.00 250.15 154.00C289.37 154.00 321.15 122.21 321.15 83.00" fill="#e9f3df" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M301.41 83.00C301.41 54.69 278.46 31.75 250.15 31.75C221.85 31.75 198.90 54.69 198.90 83.00C198.90 111.31 221.85 134.25 250.15 134.25C278.46 134.25 301.41 111.31 301.41 83.00" fill="#faf7ec" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M239.65 33.83C239.65 44.05 243.16 52.33 247.49 52.33C251.81 52.33 255.32 44.05 255.32 33.83C255.32 23.62 251.81 15.33 247.49 15.33C243.16 15.33 239.65 23.62 239.65 33.83" fill="#b83232" stroke="none" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#stem-inner)" />
+<path d="M239.65 33.83C239.65 44.05 243.16 52.33 247.49 52.33C251.81 52.33 255.32 44.05 255.32 33.83C255.32 23.62 251.81 15.33 247.49 15.33C243.16 15.33 239.65 23.62 239.65 33.83" fill="#7db9f5" stroke="none" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#stem-outer)" />
+<path d="M239.65 33.83C239.65 44.05 243.16 52.33 247.49 52.33C251.81 52.33 255.32 44.05 255.32 33.83C255.32 23.62 251.81 15.33 247.49 15.33C243.16 15.33 239.65 23.62 239.65 33.83" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M129.76 95.78C129.76 63.26 103.40 36.90 70.88 36.90C38.36 36.90 12.00 63.26 12.00 95.78C12.00 128.30 38.36 154.67 70.88 154.67C103.40 154.67 129.76 128.30 129.76 95.78" fill="#e9f3df" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M102.00 95.78C102.00 78.60 88.07 64.66 70.88 64.66C53.69 64.66 39.76 78.60 39.76 95.78C39.76 112.97 53.69 126.91 70.88 126.91C88.07 126.91 102.00 112.97 102.00 95.78" fill="#faf7ec" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M77.75 82.37L78.87 75.45C79.27 72.93 77.56 70.55 75.03 70.14C72.50 69.73 70.12 71.45 69.71 73.97L68.51 81.40 L68.58 80.89 C67.73 86.18 62.75 89.77 57.46 88.92 L58.11 89.02L50.55 87.80C48.02 87.39 45.64 89.11 45.24 91.63C44.83 94.16 46.54 96.54 49.07 96.95L56.73 98.19 L55.97 98.09C61.26 98.95 64.86 103.93 64.00 109.22L63.95 109.64L62.90 116.11C62.49 118.64 64.21 121.02 66.73 121.43C69.26 121.84 71.64 120.12 72.05 117.59L73.17 110.70 L73.17 110.70 C74.02 105.41 79.00 101.82 84.29 102.67 L84.30 102.65L91.21 103.77C93.74 104.18 96.12 102.46 96.53 99.93C96.94 97.40 95.22 95.02 92.69 94.62L85.48 93.45 L85.48 93.44 C80.35 92.45 76.91 87.56 77.75 82.37 Z" fill="#b83232" stroke="none" /><path d="M77.75 82.37L78.87 75.45C79.27 72.93 77.56 70.55 75.03 70.14C72.50 69.73 70.12 71.45 69.71 73.97L68.51 81.40" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M65.19 76.17C65.68 74.92 66.07 72.90 64.67 72.02C63.07 71.00 59.98 72.37 58.66 73.39C55.88 75.53 52.59 77.80 51.50 81.36C51.19 82.38 50.41 84.29 51.73 85.06C53.26 85.94 55.37 84.66 56.75 83.98C60.05 82.37 63.79 79.75 65.19 76.17" fill="#7db9f5" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M91.30 89.30C91.61 89.23 91.93 89.11 92.26 88.92C93.86 88.01 93.78 85.19 93.49 83.60C92.82 79.82 89.62 73.95 85.03 74.62C81.55 75.13 83.56 81.27 84.41 83.32C85.07 84.94 85.91 86.21 87.19 87.36C88.41 88.45 89.72 89.62 91.30 89.30" fill="#7db9f5" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M297.82 74.17C287.60 74.17 279.32 77.67 279.32 82.00C279.32 86.33 287.60 89.83 297.82 89.83C308.04 89.83 316.32 86.33 316.32 82.00C316.32 77.67 308.04 74.17 297.82 74.17" fill="#b83232" stroke="none" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#stem-inner)" />
+<path d="M297.82 74.17C287.60 74.17 279.32 77.67 279.32 82.00C279.32 86.33 287.60 89.83 297.82 89.83C308.04 89.83 316.32 86.33 316.32 82.00C316.32 77.67 308.04 74.17 297.82 74.17" fill="#7db9f5" stroke="none" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#stem-outer)" />
+<path d="M297.82 74.17C287.60 74.17 279.32 77.67 279.32 82.00C279.32 86.33 287.60 89.83 297.82 89.83C308.04 89.83 316.32 86.33 316.32 82.00C316.32 77.67 308.04 74.17 297.82 74.17" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M200.65 74.17C190.44 74.17 182.15 77.67 182.15 82.00C182.15 86.33 190.44 89.83 200.65 89.83C210.87 89.83 219.15 86.33 219.15 82.00C219.15 77.67 210.87 74.17 200.65 74.17" fill="#b83232" stroke="none" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#stem-inner)" />
+<path d="M200.65 74.17C190.44 74.17 182.15 77.67 182.15 82.00C182.15 86.33 190.44 89.83 200.65 89.83C210.87 89.83 219.15 86.33 219.15 82.00C219.15 77.67 210.87 74.17 200.65 74.17" fill="#7db9f5" stroke="none" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#stem-outer)" />
+<path d="M200.65 74.17C190.44 74.17 182.15 77.67 182.15 82.00C182.15 86.33 190.44 89.83 200.65 89.83C210.87 89.83 219.15 86.33 219.15 82.00C219.15 77.67 210.87 74.17 200.65 74.17" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M57.46 88.92C62.75 89.77 67.73 86.18 68.58 80.89" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M77.75 82.37C76.91 87.56 80.35 92.45 85.48 93.44" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M58.11 89.02L50.55 87.80C48.02 87.39 45.64 89.11 45.24 91.63C44.83 94.16 46.54 96.54 49.07 96.95L56.73 98.19" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M84.30 102.65L91.21 103.77C93.74 104.18 96.12 102.46 96.53 99.93C96.94 97.40 95.22 95.02 92.69 94.62L85.48 93.45" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M55.97 98.09C61.26 98.95 64.86 103.93 64.00 109.22L63.95 109.64L62.90 116.11C62.49 118.64 64.21 121.02 66.73 121.43C69.26 121.84 71.64 120.12 72.05 117.59L73.17 110.70" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M58.24 103.07C55.42 98.96 46.92 101.28 49.53 106.77C50.46 108.72 51.69 110.89 53.28 112.40C55.67 114.67 59.11 114.48 59.69 110.91C60.08 108.48 59.67 105.15 58.24 103.07" fill="#7db9f5" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M84.29 102.67C79.00 101.82 74.02 105.41 73.17 110.70" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M88.20 110.53C89.05 109.22 90.42 107.08 88.63 105.94C86.66 104.67 83.63 106.31 81.89 107.33C79.85 108.53 77.55 110.31 76.62 112.57C76.06 113.96 75.59 115.89 77.55 116.33C79.31 116.71 81.94 115.85 83.49 114.98C85.32 113.95 87.06 112.28 88.20 110.53" fill="#7db9f5" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M239.65 132.33C239.65 142.55 243.16 150.83 247.49 150.83C251.81 150.83 255.32 142.55 255.32 132.33C255.32 122.12 251.81 113.83 247.49 113.83C243.16 113.83 239.65 122.12 239.65 132.33" fill="#b83232" stroke="none" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#stem-inner)" />
+<path d="M239.65 132.33C239.65 142.55 243.16 150.83 247.49 150.83C251.81 150.83 255.32 142.55 255.32 132.33C255.32 122.12 251.81 113.83 247.49 113.83C243.16 113.83 239.65 122.12 239.65 132.33" fill="#7db9f5" stroke="none" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#stem-outer)" />
+<path d="M239.65 132.33C239.65 142.55 243.16 150.83 247.49 150.83C251.81 150.83 255.32 142.55 255.32 132.33C255.32 122.12 251.81 113.83 247.49 113.83C243.16 113.83 239.65 122.12 239.65 132.33" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<g fill="none">
+    <polyline points="71,95 104,20 112,20" stroke="#ffffff" stroke-width="2.0" />
+    <polyline points="71,95 104,20 112,20" stroke="#231f20" stroke-width="0.8" />
+    <circle cx="71" cy="95" r="1.4" fill="#231f20" />
+
+    <polyline points="247,42 192,20 172,20" stroke="#ffffff" stroke-width="2.0" />
+    <polyline points="247,42 192,20 172,20" stroke="#231f20" stroke-width="0.8" />
+    <circle cx="247" cy="42" r="1.4" fill="#231f20" />
+
+    <polyline points="83,110 120,152 126,152" stroke="#ffffff" stroke-width="2.0" />
+    <polyline points="83,110 120,152 126,152" stroke="#231f20" stroke-width="0.8" />
+    <circle cx="83" cy="110" r="1.4" fill="#231f20" />
+
+    <polyline points="247,142 194,152 184,152" stroke="#ffffff" stroke-width="2.0" />
+    <polyline points="247,142 194,152 184,152" stroke="#231f20" stroke-width="0.8" />
+    <circle cx="247" cy="142" r="1.4" fill="#231f20" />
+  </g>
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <text x="142" y="18" text-anchor="middle" font-size="9.8" font-weight="700" fill="#231f20">Xylem</text>
+    <text x="142" y="28" text-anchor="middle" font-size="7.6" fill="#58595b">(root centre;</text>
+    <text x="142" y="37" text-anchor="middle" font-size="7.6" fill="#58595b">inner stem)</text>
+
+    <text x="155" y="150" text-anchor="middle" font-size="9.8" font-weight="700" fill="#231f20">Phloem</text>
+    <text x="155" y="160" text-anchor="middle" font-size="7.6" fill="#58595b">(root arms;</text>
+    <text x="155" y="169" text-anchor="middle" font-size="7.6" fill="#58595b">outer stem)</text>
+
+    <text x="71" y="180" text-anchor="middle" font-size="10.2" font-weight="700" fill="#231f20">Root</text>
+    <text x="250" y="180" text-anchor="middle" font-size="10.2" font-weight="700" fill="#231f20">Stem</text>
+  </g>
+</svg>

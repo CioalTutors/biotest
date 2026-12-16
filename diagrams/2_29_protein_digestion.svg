@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="460" height="92" viewBox="0 0 460 92">
+  <defs><marker id="arr_p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#231f20"/></marker></defs>
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <!-- Left: Protein chain -->
+    <text x="86" y="13" text-anchor="middle" font-size="8.8" font-weight="700" fill="#231f20">Protein molecule</text>
+    <text x="86" y="22.5" text-anchor="middle" font-size="7.0" fill="#58595b">(long chain, insoluble)</text>
+
+    <path d="M22 52 C54 34 88 56 122 44 C138 38 148 44 156 50" fill="none" stroke="#231f20" stroke-width="1.2"/>
+    <rect x="18" y="45" width="18" height="12" rx="3" fill="#fdebd0" stroke="#231f20" stroke-width="0.9"/>
+    <rect x="40" y="37" width="18" height="12" rx="3" fill="#d7c4f3" stroke="#231f20" stroke-width="0.9"/>
+    <rect x="64" y="38" width="18" height="12" rx="3" fill="#d6eaf8" stroke="#231f20" stroke-width="0.9"/>
+    <rect x="88" y="44" width="18" height="12" rx="3" fill="#fadbd8" stroke="#231f20" stroke-width="0.9"/>
+    <rect x="112" y="39" width="18" height="12" rx="3" fill="#d5f5e3" stroke="#231f20" stroke-width="0.9"/>
+    <rect x="136" y="42" width="18" height="12" rx="3" fill="#d7c4f3" stroke="#231f20" stroke-width="0.9"/>
+
+    <!-- Arrow: Proteases -->
+    <line x1="176" y1="47" x2="274" y2="47" stroke="#231f20" stroke-width="1.3" marker-end="url(#arr_p)"/>
+    <text x="225" y="36" text-anchor="middle" font-size="8.2" font-weight="700" fill="#231f20">Proteases</text>
+    <text x="225" y="60" text-anchor="middle" font-size="6.9" fill="#58595b">pepsin (stomach, acid)</text>
+    <text x="225" y="70" text-anchor="middle" font-size="6.9" fill="#58595b">trypsin (duodenum, alkaline)</text>
+
+    <!-- Right: Individual amino acids -->
+    <text x="368" y="13" text-anchor="middle" font-size="8.8" font-weight="700" fill="#231f20">Amino acids</text>
+    <text x="368" y="22.5" text-anchor="middle" font-size="7.0" fill="#58595b">(small, soluble - absorbed)</text>
+
+    <rect x="304" y="34" width="20" height="13" rx="3" fill="#fdebd0" stroke="#231f20" stroke-width="0.9"/>
+    <rect x="342" y="31" width="20" height="13" rx="3" fill="#d7c4f3" stroke="#231f20" stroke-width="0.9"/>
+    <rect x="382" y="36" width="20" height="13" rx="3" fill="#d6eaf8" stroke="#231f20" stroke-width="0.9"/>
+    <rect x="316" y="56" width="20" height="13" rx="3" fill="#fadbd8" stroke="#231f20" stroke-width="0.9"/>
+    <rect x="358" y="58" width="20" height="13" rx="3" fill="#d5f5e3" stroke="#231f20" stroke-width="0.9"/>
+    <rect x="398" y="54" width="20" height="13" rx="3" fill="#d7c4f3" stroke="#231f20" stroke-width="0.9"/>
+  </g>
+</svg>

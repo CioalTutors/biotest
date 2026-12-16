@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="176" viewBox="0 0 495 176">
+  <line x1="247.5" y1="8" x2="247.5" y2="168" stroke="#d1d3d4" stroke-width="0.9" />
+
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    
+    <text x="122" y="16" font-size="9.4" font-weight="700" fill="#231f20" text-anchor="middle">Blood water too low (dehydration / sweating)</text>
+    <line x1="22" y1="22" x2="222" y2="22" stroke="#e2e4e6" stroke-width="0.8" />
+
+    <text x="122" y="39" font-size="8.4" fill="#231f20" text-anchor="middle">Hypothalamus detects low blood water</text>
+    <text x="122" y="53" font-size="8.4" fill="#231f20" text-anchor="middle">→ pituitary releases <tspan font-weight="700">MORE ADH</tspan></text>
+
+    <line x1="122" y1="61" x2="122" y2="73" stroke="#231f20" stroke-width="1.1" />
+    <polygon points="122,77 118.8,71.5 125.2,71.5" fill="#231f20" />
+
+    <text x="122" y="92" font-size="8.4" fill="#231f20" text-anchor="middle">Collecting duct walls <tspan font-weight="700">MORE permeable</tspan></text>
+    <text x="122" y="106" font-size="8.4" fill="#231f20" text-anchor="middle">→ more water reabsorbed by osmosis</text>
+
+    <line x1="122" y1="114" x2="122" y2="126" stroke="#231f20" stroke-width="1.1" />
+    <polygon points="122,130 118.8,124.5 125.2,124.5" fill="#231f20" />
+
+    <text x="122" y="146" font-size="8.6" font-weight="700" fill="#231f20" text-anchor="middle">Small volume of concentrated urine</text>
+    <text x="122" y="160" font-size="8.0" fill="#58595b" text-anchor="middle">(blood water content returns to normal)</text>
+
+    
+    <text x="373" y="16" font-size="9.4" font-weight="700" fill="#231f20" text-anchor="middle">Blood water too high (after drinking water)</text>
+    <line x1="273" y1="22" x2="473" y2="22" stroke="#e2e4e6" stroke-width="0.8" />
+
+    <text x="373" y="39" font-size="8.4" fill="#231f20" text-anchor="middle">Hypothalamus detects high blood water</text>
+    <text x="373" y="53" font-size="8.4" fill="#231f20" text-anchor="middle">→ pituitary releases <tspan font-weight="700">LESS ADH</tspan></text>
+
+    <line x1="373" y1="61" x2="373" y2="73" stroke="#231f20" stroke-width="1.1" />
+    <polygon points="373,77 369.8,71.5 376.2,71.5" fill="#231f20" />
+
+    <text x="373" y="92" font-size="8.4" fill="#231f20" text-anchor="middle">Collecting duct walls <tspan font-weight="700">LESS permeable</tspan></text>
+    <text x="373" y="106" font-size="8.4" fill="#231f20" text-anchor="middle">→ less water reabsorbed by osmosis</text>
+
+    <line x1="373" y1="114" x2="373" y2="126" stroke="#231f20" stroke-width="1.1" />
+    <polygon points="373,130 369.8,124.5 376.2,124.5" fill="#231f20" />
+
+    <text x="373" y="146" font-size="8.6" font-weight="700" fill="#231f20" text-anchor="middle">Large volume of dilute urine</text>
+    <text x="373" y="160" font-size="8.0" fill="#58595b" text-anchor="middle">(blood water content returns to normal)</text>
+  </g>
+</svg>

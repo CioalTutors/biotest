@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="668" height="276" viewBox="-26 0 668 276">
+  <!-- Tube 1: Bright light -> Purple -->
+  
+    <g transform="translate(4.91, 34.00) scale(0.72)">
+      <path transform="matrix(1,0,0,-1,0,258.6228)" d="M220.60999 65.72534H160.19898C159.07498 65.72534 157.758 66.29236 156.918 67.15436V45.48633C156.918 27.06934 171.98697 12.00037 190.405 12.00037 208.82199 12.00037 223.89099 27.06934 223.89099 45.48633V69.00934C223.89099 67.19531 222.422 65.72534 220.60999 65.72534Z" fill="#9b4d96" stroke="#231f20" stroke-width="0.9"/>
+      <path transform="matrix(1,0,0,-1,0,258.6228)" d="M146.50989 220.54099V220.54099C152.25788 220.54099 156.91788 215.88098 156.91788 210.133V45.48596C156.91788 27.06897 171.98688 12 190.40488 12 208.8219 12 223.8909 27.06897 223.8909 45.48596V210.58499C223.8909 216.08399 228.34888 220.54099 233.8469 220.54099" fill="none" stroke="#231f20" stroke-width="1.0"/>
+      <path transform="matrix(1,0,0,-1,0,258.6228)" d="M226.72589 238.189H154.08289L159.7529 187.49298H221.05689L226.72589 238.189Z" fill="#b9bec4" stroke="#231f20" stroke-width="1.0"/>
+      <path transform="matrix(1,0,0,-1,0,258.6228)" d="M173.75949 151.16867H171.6565C171.6565 151.16867 155.7555 180.41968 156.91748 205.68268" fill="none" stroke="#231f20" stroke-width="0.9"/>
+      <path transform="matrix(1,0,0,-1,0,258.6228)" d="M192.33289 128.09198C195.3519 103.09399 180.51288 83.74298 180.51288 83.74298 180.51288 83.74298 161.40189 99.75598 158.47388 124.00198 156.67789 138.86399 160.41788 145.828 172.83289 147.328 186.12589 148.93299 190.53787 142.95398 192.33289 128.09198Z" fill="#97d06b" stroke="#231f20" stroke-width="0.9"/>
+      <path transform="matrix(1,0,0,-1,0,258.6228)" d="M177.64179 109.12036C177.12079 117.08337 175.83478 124.97537 174.8758 132.89737 173.73679 140.69437 173.05979 148.83737 169.89279 156.11737L170.55179 156.47437C172.01679 156.26038 172.2638 156.72736 172.62277 155.44635 174.18778 150.54236 175.09278 144.16037 175.73679 139.08936 176.84879 130.12537 178.0488 122.47437 178.73279 112.21335L180.3678 86.07837 177.64179 109.12036Z" fill="#d6edc2" stroke="#231f20" stroke-width="0.6"/>
+    </g>
+  <!-- Tube 2: Dim light (tissue/muslin) -> Orange -->
+  
+    <g transform="translate(138.91, 34.00) scale(0.72)">
+      <rect x="152.5" y="74" width="75.8" height="173" rx="4" fill="#cbd5e1" fill-opacity="0.22" stroke="#64748b" stroke-width="1.0" stroke-dasharray="4,2"/>
+      <path transform="matrix(1,0,0,-1,0,258.6228)" d="M220.60999 65.72534H160.19898C159.07498 65.72534 157.758 66.29236 156.918 67.15436V45.48633C156.918 27.06934 171.98697 12.00037 190.405 12.00037 208.82199 12.00037 223.89099 27.06934 223.89099 45.48633V69.00934C223.89099 67.19531 222.422 65.72534 220.60999 65.72534Z" fill="#eb8234" stroke="#231f20" stroke-width="0.9"/>
+      <path transform="matrix(1,0,0,-1,0,258.6228)" d="M146.50989 220.54099V220.54099C152.25788 220.54099 156.91788 215.88098 156.91788 210.133V45.48596C156.91788 27.06897 171.98688 12 190.40488 12 208.8219 12 223.8909 27.06897 223.8909 45.48596V210.58499C223.8909 216.08399 228.34888 220.54099 233.8469 220.54099" fill="none" stroke="#231f20" stroke-width="1.0"/>
+      <path transform="matrix(1,0,0,-1,0,258.6228)" d="M226.72589 238.189H154.08289L159.7529 187.49298H221.05689L226.72589 238.189Z" fill="#b9bec4" stroke="#231f20" stroke-width="1.0"/>
+      <path transform="matrix(1,0,0,-1,0,258.6228)" d="M173.75949 151.16867H171.6565C171.6565 151.16867 155.7555 180.41968 156.91748 205.68268" fill="none" stroke="#231f20" stroke-width="0.9"/>
+      <path transform="matrix(1,0,0,-1,0,258.6228)" d="M192.33289 128.09198C195.3519 103.09399 180.51288 83.74298 180.51288 83.74298 180.51288 83.74298 161.40189 99.75598 158.47388 124.00198 156.67789 138.86399 160.41788 145.828 172.83289 147.328 186.12589 148.93299 190.53787 142.95398 192.33289 128.09198Z" fill="#97d06b" stroke="#231f20" stroke-width="0.9"/>
+      <path transform="matrix(1,0,0,-1,0,258.6228)" d="M177.64179 109.12036C177.12079 117.08337 175.83478 124.97537 174.8758 132.89737 173.73679 140.69437 173.05979 148.83737 169.89279 156.11737L170.55179 156.47437C172.01679 156.26038 172.2638 156.72736 172.62277 155.44635 174.18778 150.54236 175.09278 144.16037 175.73679 139.08936 176.84879 130.12537 178.0488 122.47437 178.73279 112.21335L180.3678 86.07837 177.64179 109.12036Z" fill="#d6edc2" stroke="#231f20" stroke-width="0.6"/>
+    </g>
+  <!-- Tube 3: Darkness (black paper/foil) -> Yellow -->
+  
+    <g transform="translate(272.91, 34.00) scale(0.72)">
+      <rect x="152.0" y="74" width="76.8" height="173" rx="4" fill="#475569" fill-opacity="0.20" stroke="#231f20" stroke-width="1.5"/>
+      <path transform="matrix(1,0,0,-1,0,258.6228)" d="M220.60999 65.72534H160.19898C159.07498 65.72534 157.758 66.29236 156.918 67.15436V45.48633C156.918 27.06934 171.98697 12.00037 190.405 12.00037 208.82199 12.00037 223.89099 27.06934 223.89099 45.48633V69.00934C223.89099 67.19531 222.422 65.72534 220.60999 65.72534Z" fill="#f3ce3e" stroke="#231f20" stroke-width="0.9"/>
+      <path transform="matrix(1,0,0,-1,0,258.6228)" d="M146.50989 220.54099V220.54099C152.25788 220.54099 156.91788 215.88098 156.91788 210.133V45.48596C156.91788 27.06897 171.98688 12 190.40488 12 208.8219 12 223.8909 27.06897 223.8909 45.48596V210.58499C223.8909 216.08399 228.34888 220.54099 233.8469 220.54099" fill="none" stroke="#231f20" stroke-width="1.0"/>
+      <path transform="matrix(1,0,0,-1,0,258.6228)" d="M226.72589 238.189H154.08289L159.7529 187.49298H221.05689L226.72589 238.189Z" fill="#b9bec4" stroke="#231f20" stroke-width="1.0"/>
+      <path transform="matrix(1,0,0,-1,0,258.6228)" d="M173.75949 151.16867H171.6565C171.6565 151.16867 155.7555 180.41968 156.91748 205.68268" fill="none" stroke="#231f20" stroke-width="0.9"/>
+      <path transform="matrix(1,0,0,-1,0,258.6228)" d="M192.33289 128.09198C195.3519 103.09399 180.51288 83.74298 180.51288 83.74298 180.51288 83.74298 161.40189 99.75598 158.47388 124.00198 156.67789 138.86399 160.41788 145.828 172.83289 147.328 186.12589 148.93299 190.53787 142.95398 192.33289 128.09198Z" fill="#97d06b" stroke="#231f20" stroke-width="0.9"/>
+      <path transform="matrix(1,0,0,-1,0,258.6228)" d="M177.64179 109.12036C177.12079 117.08337 175.83478 124.97537 174.8758 132.89737 173.73679 140.69437 173.05979 148.83737 169.89279 156.11737L170.55179 156.47437C172.01679 156.26038 172.2638 156.72736 172.62277 155.44635 174.18778 150.54236 175.09278 144.16037 175.73679 139.08936 176.84879 130.12537 178.0488 122.47437 178.73279 112.21335L180.3678 86.07837 177.64179 109.12036Z" fill="#d6edc2" stroke="#231f20" stroke-width="0.6"/>
+    </g>
+  <!-- Tube 4: Control (no leaf) in light -> Orange -->
+  
+    <g transform="translate(406.91, 34.00) scale(0.72)">
+      <path transform="matrix(1,0,0,-1,0,258.6228)" d="M220.60999 65.72534H160.19898C159.07498 65.72534 157.758 66.29236 156.918 67.15436V45.48633C156.918 27.06934 171.98697 12.00037 190.405 12.00037 208.82199 12.00037 223.89099 27.06934 223.89099 45.48633V69.00934C223.89099 67.19531 222.422 65.72534 220.60999 65.72534Z" fill="#eb8234" stroke="#231f20" stroke-width="0.9"/>
+      <path transform="matrix(1,0,0,-1,0,258.6228)" d="M146.50989 220.54099V220.54099C152.25788 220.54099 156.91788 215.88098 156.91788 210.133V45.48596C156.91788 27.06897 171.98688 12 190.40488 12 208.8219 12 223.8909 27.06897 223.8909 45.48596V210.58499C223.8909 216.08399 228.34888 220.54099 233.8469 220.54099" fill="none" stroke="#231f20" stroke-width="1.0"/>
+      <path transform="matrix(1,0,0,-1,0,258.6228)" d="M226.72589 238.189H154.08289L159.7529 187.49298H221.05689L226.72589 238.189Z" fill="#b9bec4" stroke="#231f20" stroke-width="1.0"/>
+    </g>
+
+  <!-- Tube headers & icons -->
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <!-- Sun icon above Tube 1 -->
+    <circle cx="142" cy="18" r="6" fill="#f6d55c" stroke="#c08a19" stroke-width="0.8"/>
+    <g stroke="#c08a19" stroke-width="0.85" stroke-linecap="round">
+      <line x1="142" y1="7" x2="142" y2="9.5"/>
+      <line x1="142" y1="26.5" x2="142" y2="29"/>
+      <line x1="131" y1="18" x2="133.5" y2="18"/>
+      <line x1="150.5" y1="18" x2="153" y2="18"/>
+      <line x1="134.2" y1="10.2" x2="136" y2="12"/>
+      <line x1="148" y1="24" x2="149.8" y2="25.8"/>
+      <line x1="149.8" y1="10.2" x2="148" y2="12"/>
+      <line x1="136" y1="24" x2="134.2" y2="25.8"/>
+    </g>
+    <text x="142" y="42" text-anchor="middle" font-size="10.5" font-weight="700" fill="#231f20">Tube 1: Bright light</text>
+
+    <!-- Cloud/dim icon above Tube 2 -->
+    <circle cx="276" cy="17" r="5.5" fill="#fae596" stroke="#b5943c" stroke-width="0.7"/>
+    <path d="M267,21 Q267,16 272,16 Q275,12 280,14 Q285,14 285,19 Q288,20 286,23 L269,23 Q265,23 267,21 Z" fill="#e6eaef" stroke="#7d8794" stroke-width="0.75"/>
+    <text x="276" y="42" text-anchor="middle" font-size="10.5" font-weight="700" fill="#231f20">Tube 2: Dim light</text>
+
+    <!-- Crescent moon above Tube 3 -->
+    <path d="M411,10 A7.5,7.5 0 1,0 417,22 A6.0,6.0 0 1,1 411,10 Z" fill="#cbd5e1" stroke="#475569" stroke-width="0.8"/>
+    <text x="410" y="42" text-anchor="middle" font-size="10.5" font-weight="700" fill="#231f20">Tube 3: Darkness</text>
+
+    <!-- Sun icon above Control Tube 4 -->
+    <circle cx="544" cy="18" r="6" fill="#f6d55c" stroke="#c08a19" stroke-width="0.8"/>
+    <g stroke="#c08a19" stroke-width="0.85" stroke-linecap="round">
+      <line x1="544" y1="7" x2="544" y2="9.5"/>
+      <line x1="544" y1="26.5" x2="544" y2="29"/>
+      <line x1="533" y1="18" x2="535.5" y2="18"/>
+      <line x1="552.5" y1="18" x2="555" y2="18"/>
+      <line x1="536.2" y1="10.2" x2="538" y2="12"/>
+      <line x1="550" y1="24" x2="551.8" y2="25.8"/>
+      <line x1="551.8" y1="10.2" x2="550" y2="12"/>
+      <line x1="538" y1="24" x2="536.2" y2="25.8"/>
+    </g>
+    <text x="544" y="42" text-anchor="middle" font-size="10.5" font-weight="700" fill="#231f20">Tube 4: Control (no leaf)</text>
+
+    <!-- Left-hand apparatus pointer lines & labels pointing to Tube 1 -->
+    <g stroke="#231f20" stroke-width="0.65" fill="none">
+      <line x1="88" y1="62" x2="124" y2="68"/>
+      <line x1="88" y1="128" x2="124" y2="132"/>
+      <line x1="88" y1="186" x2="128" y2="191"/>
+    </g>
+    <text x="84" y="65" text-anchor="end" font-size="9.5" font-weight="700" fill="#231f20">rubber bung</text>
+    <text x="84" y="131" text-anchor="end" font-size="9.5" font-weight="700" fill="#231f20">suspended leaf</text>
+    <text x="84" y="185" text-anchor="end" font-size="9.5" font-weight="700" fill="#231f20">hydrogen-carbonate</text>
+    <text x="84" y="196" text-anchor="end" font-size="9" fill="#58595b">indicator (starts orange)</text>
+
+    <!-- Wrap annotations cleanly below Tubes 2 & 3 -->
+    <text x="276" y="226" text-anchor="middle" font-size="8.2" fill="#58595b">(translucent muslin / tissue)</text>
+    <text x="410" y="226" text-anchor="middle" font-size="8.2" fill="#58595b">(black paper / foil wrap)</text>
+
+    <!-- Final indicator result labels beneath each tube -->
+    <text x="142" y="247" text-anchor="middle" font-size="10.5" font-weight="700" fill="#231f20">Turns purple</text>
+    <text x="142" y="260" text-anchor="middle" font-size="8.8" fill="#58595b">low CO&#x2082; (net uptake)</text>
+
+    <text x="276" y="247" text-anchor="middle" font-size="10.5" font-weight="700" fill="#231f20">Stays orange</text>
+    <text x="276" y="260" text-anchor="middle" font-size="8.8" fill="#58595b">no net CO&#x2082; change</text>
+
+    <text x="410" y="247" text-anchor="middle" font-size="10.5" font-weight="700" fill="#231f20">Turns yellow</text>
+    <text x="410" y="260" text-anchor="middle" font-size="8.8" fill="#58595b">high CO&#x2082; (net release)</text>
+
+    <text x="544" y="247" text-anchor="middle" font-size="10.5" font-weight="700" fill="#231f20">Stays orange</text>
+    <text x="544" y="260" text-anchor="middle" font-size="8.8" fill="#58595b">proves leaf causes change</text>
+  </g>
+</svg>

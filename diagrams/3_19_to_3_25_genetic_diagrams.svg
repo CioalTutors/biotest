@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="186" viewBox="0 0 500 186"><line x1="238" y1="8" x2="238" y2="178" stroke="#d1d3d4" stroke-width="0.9" /><g font-family="'Segoe UI', Arial, sans-serif"><text x="119" y="15" font-size="8.9" font-weight="700" fill="#231f20" text-anchor="middle">1. Alleles: Dominance vs Codominance</text><text x="369" y="15" font-size="8.9" font-weight="700" fill="#231f20" text-anchor="middle">2. Monohybrid Cross &amp; Punnett Square</text></g><rect x="22" y="29" width="7" height="32" rx="3.5" fill="#e2e8f0" stroke="#231f20" stroke-width="0.8" />
+  <rect x="22" y="40" width="7" height="7" fill="#b45309" stroke="#231f20" stroke-width="0.6" />
+  <rect x="33" y="29" width="7" height="32" rx="3.5" fill="#e2e8f0" stroke="#231f20" stroke-width="0.8" />
+  <rect x="33" y="40" width="7" height="7" fill="#b45309" stroke="#231f20" stroke-width="0.6" />
+  <text x="15" y="46" font-size="7.0" font-weight="700" fill="#231f20" text-anchor="end">B</text>
+  <text x="47" y="46" font-size="7.0" font-weight="700" fill="#231f20">B</text>
+  <text x="62" y="41" font-size="7.1" font-weight="700" fill="#231f20">Homozygous dominant (BB)</text>
+  <text x="62" y="50" font-size="6.4" fill="#58595b">Phenotype: Brown fur (two dominant alleles)</text>
+
+  
+  <rect x="22" y="67" width="7" height="32" rx="3.5" fill="#e2e8f0" stroke="#231f20" stroke-width="0.8" />
+  <rect x="22" y="78" width="7" height="7" fill="#b45309" stroke="#231f20" stroke-width="0.6" />
+  <rect x="33" y="67" width="7" height="32" rx="3.5" fill="#e2e8f0" stroke="#231f20" stroke-width="0.8" />
+  <rect x="33" y="78" width="7" height="7" fill="#ffffff" stroke="#231f20" stroke-width="0.6" />
+  <text x="15" y="84" font-size="7.0" font-weight="700" fill="#231f20" text-anchor="end">B</text>
+  <text x="47" y="84" font-size="7.0" font-weight="700" fill="#231f20">b</text>
+  <text x="62" y="79" font-size="7.1" font-weight="700" fill="#231f20">Heterozygous (Bb)</text>
+  <text x="62" y="88" font-size="6.4" fill="#58595b">Phenotype: Brown fur (B masks recessive b)</text>
+
+  
+  <rect x="22" y="105" width="7" height="32" rx="3.5" fill="#e2e8f0" stroke="#231f20" stroke-width="0.8" />
+  <rect x="22" y="116" width="7" height="7" fill="#ffffff" stroke="#231f20" stroke-width="0.6" />
+  <rect x="33" y="105" width="7" height="32" rx="3.5" fill="#e2e8f0" stroke="#231f20" stroke-width="0.8" />
+  <rect x="33" y="116" width="7" height="7" fill="#ffffff" stroke="#231f20" stroke-width="0.6" />
+  <text x="15" y="122" font-size="7.0" font-weight="700" fill="#231f20" text-anchor="end">b</text>
+  <text x="47" y="122" font-size="7.0" font-weight="700" fill="#231f20">b</text>
+  <text x="62" y="117" font-size="7.1" font-weight="700" fill="#231f20">Homozygous recessive (bb)</text>
+  <text x="62" y="126" font-size="6.4" fill="#58595b">Phenotype: White fur (no dominant allele)</text>
+
+  
+  <line x1="12" y1="141" x2="226" y2="141" stroke="#e2e8f0" stroke-width="0.8" />
+  <rect x="22" y="145" width="7" height="30" rx="3.5" fill="#e2e8f0" stroke="#231f20" stroke-width="0.8" />
+  <rect x="22" y="155" width="7" height="7" fill="#60a5fa" stroke="#231f20" stroke-width="0.6" />
+  <rect x="33" y="145" width="7" height="30" rx="3.5" fill="#e2e8f0" stroke="#231f20" stroke-width="0.8" />
+  <rect x="33" y="155" width="7" height="7" fill="#fb7185" stroke="#231f20" stroke-width="0.6" />
+  <text x="16" y="161" font-size="6.6" font-weight="700" fill="#231f20" text-anchor="end">Iᵃ</text>
+  <text x="45" y="161" font-size="6.6" font-weight="700" fill="#231f20">Iᴮ</text>
+  <text x="62" y="156" font-size="7.1" font-weight="700" fill="#231f20">Codominance (e.g. IᵃIᴮ)</text>
+  <text x="62" y="165" font-size="6.4" fill="#58595b">Both alleles expressed → Blood group AB</text>
+  <text x="62" y="174" font-size="6.1" fill="#58595b">(also CᴿCᵂ → pink flowers / roan cattle)</text>
+<text x="315" y="31" font-size="6.8" font-weight="700" fill="#58595b" text-anchor="end">Parental phenotypes:</text>
+  <text x="352" y="31" font-size="7.1" font-weight="700" fill="#231f20" text-anchor="middle">Brown</text>
+  <text x="389" y="31" font-size="7.1" fill="#58595b" text-anchor="middle">×</text>
+  <text x="426" y="31" font-size="7.1" font-weight="700" fill="#231f20" text-anchor="middle">Brown</text>
+
+  <text x="315" y="45" font-size="6.8" font-weight="700" fill="#58595b" text-anchor="end">Parental genotypes:</text>
+  <text x="352" y="45" font-size="7.5" font-weight="700" fill="#231f20" text-anchor="middle">Bb</text>
+  <text x="389" y="45" font-size="7.1" fill="#58595b" text-anchor="middle">×</text>
+  <text x="426" y="45" font-size="7.5" font-weight="700" fill="#231f20" text-anchor="middle">Bb</text>
+
+  
+  <g fill="none" stroke="#231f20" stroke-width="0.7">
+    <line x1="348" y1="48" x2="337" y2="57" />
+    <line x1="356" y1="48" x2="367" y2="57" />
+    <line x1="422" y1="48" x2="411" y2="57" />
+    <line x1="430" y1="48" x2="441" y2="57" />
+  </g>
+  <text x="315" y="69" font-size="6.8" font-weight="700" fill="#58595b" text-anchor="end">Gametes (meiosis):</text>
+  <circle cx="337" cy="67" r="9.0" fill="#fef3c7" stroke="#231f20" stroke-width="0.8" />
+  <text x="337" y="70" font-size="7.6" font-weight="700" fill="#231f20" text-anchor="middle">B</text>
+  <circle cx="367" cy="67" r="9.0" fill="#f8fafc" stroke="#231f20" stroke-width="0.8" />
+  <text x="367" y="70" font-size="7.6" font-weight="700" fill="#231f20" text-anchor="middle">b</text>
+
+  <circle cx="411" cy="67" r="9.0" fill="#fef3c7" stroke="#231f20" stroke-width="0.8" />
+  <text x="411" y="70" font-size="7.6" font-weight="700" fill="#231f20" text-anchor="middle">B</text>
+  <circle cx="441" cy="67" r="9.0" fill="#f8fafc" stroke="#231f20" stroke-width="0.8" />
+  <text x="441" y="70" font-size="7.6" font-weight="700" fill="#231f20" text-anchor="middle">b</text>
+
+  
+  <text x="315" y="122" font-size="6.8" font-weight="700" fill="#58595b" text-anchor="end">Punnett square:</text>
+  
+  <rect x="336" y="84" width="28" height="20" fill="#f1f5f9" stroke="#231f20" stroke-width="0.8" />
+  <text x="350" y="96.5" font-size="6.6" fill="#58595b" text-anchor="middle">Gametes</text>
+  <rect x="364" y="84" width="41" height="20" fill="#fef3c7" stroke="#231f20" stroke-width="0.8" />
+  <text x="384.5" y="97" font-size="7.8" font-weight="700" fill="#231f20" text-anchor="middle">B</text>
+  <rect x="405" y="84" width="41" height="20" fill="#f8fafc" stroke="#231f20" stroke-width="0.8" />
+  <text x="425.5" y="97" font-size="7.8" font-weight="700" fill="#231f20" text-anchor="middle">b</text>
+
+  
+  <rect x="336" y="104" width="28" height="22" fill="#fef3c7" stroke="#231f20" stroke-width="0.8" />
+  <text x="350" y="118" font-size="7.8" font-weight="700" fill="#231f20" text-anchor="middle">B</text>
+  <rect x="364" y="104" width="41" height="22" fill="#fef9c3" stroke="#231f20" stroke-width="0.8" />
+  <text x="384.5" y="114" font-size="7.8" font-weight="700" fill="#231f20" text-anchor="middle">BB</text>
+  <text x="384.5" y="122" font-size="6.1" fill="#58595b" text-anchor="middle">(Brown)</text>
+  <rect x="405" y="104" width="41" height="22" fill="#fef9c3" stroke="#231f20" stroke-width="0.8" />
+  <text x="425.5" y="114" font-size="7.8" font-weight="700" fill="#231f20" text-anchor="middle">Bb</text>
+  <text x="425.5" y="122" font-size="6.1" fill="#58595b" text-anchor="middle">(Brown)</text>
+
+  
+  <rect x="336" y="126" width="28" height="22" fill="#f8fafc" stroke="#231f20" stroke-width="0.8" />
+  <text x="350" y="140" font-size="7.8" font-weight="700" fill="#231f20" text-anchor="middle">b</text>
+  <rect x="364" y="126" width="41" height="22" fill="#fef9c3" stroke="#231f20" stroke-width="0.8" />
+  <text x="384.5" y="136" font-size="7.8" font-weight="700" fill="#231f20" text-anchor="middle">Bb</text>
+  <text x="384.5" y="144" font-size="6.1" fill="#58595b" text-anchor="middle">(Brown)</text>
+  <rect x="405" y="126" width="41" height="22" fill="#ffffff" stroke="#231f20" stroke-width="0.8" />
+  <text x="425.5" y="136" font-size="7.8" font-weight="700" fill="#231f20" text-anchor="middle">bb</text>
+  <text x="425.5" y="144" font-size="6.1" fill="#58595b" text-anchor="middle">(White)</text>
+
+  
+  <text x="369" y="163" font-size="6.9" font-weight="700" fill="#231f20" text-anchor="middle">Offspring genotypes: 1 BB : 2 Bb : 1 bb</text>
+  <text x="369" y="173" font-size="6.9" font-weight="700" fill="#231f20" text-anchor="middle">Phenotypes: 3 Brown (75% / 0.75) : 1 White (25% / 0.25)</text>
+</svg>

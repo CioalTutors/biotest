@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 98" width="100%" font-family="'Segoe UI', Arial, sans-serif"><g>
+  <text x="220" y="12" font-size="7.1" font-weight="700" fill="#231f20" text-anchor="middle">Fate of 1,000 kJ of Energy Ingested by a Primary Consumer</text>
+
+  
+  
+  <rect x="20" y="26" width="240" height="22" fill="#fed7aa" stroke="#231f20" stroke-width="0.8" />
+  <rect x="260" y="26" width="80" height="22" fill="#e2e8f0" stroke="#231f20" stroke-width="0.8" />
+  <rect x="340" y="26" width="40" height="22" fill="#fde68a" stroke="#231f20" stroke-width="0.8" />
+  <rect x="380" y="26" width="40" height="22" fill="#86efac" stroke="#231f20" stroke-width="1.0" />
+
+  <text x="140" y="40" font-size="6.1" font-weight="700" fill="#231f20" text-anchor="middle">~600 kJ Respiration &amp; Heat</text>
+  <text x="300" y="40" font-size="5.9" font-weight="700" fill="#231f20" text-anchor="middle">200 kJ Waste</text>
+  <text x="360" y="40" font-size="5.6" font-weight="700" fill="#231f20" text-anchor="middle">100 kJ</text>
+  <text x="400" y="40" font-size="5.8" font-weight="700" fill="#231f20" text-anchor="middle">100 kJ</text>
+
+  
+  <path d="M22,54 L22,60 L378,60 L378,54" fill="none" stroke="#58595b" stroke-width="0.85" />
+  <text x="200" y="71" font-size="6.2" font-weight="700" fill="#58595b" text-anchor="middle">~90% (900 kJ) NOT transferred to next trophic level</text>
+  <text x="140" y="83" font-size="5.5" fill="#58595b" text-anchor="middle">(heat from movement &amp; body warmth; undigested faeces &amp; urine; uneaten bones/roots)</text>
+
+  <path d="M382,54 L382,60 L418,60 L418,54" fill="none" stroke="#231f20" stroke-width="0.95" />
+  <text x="400" y="71" font-size="6.2" font-weight="700" fill="#231f20" text-anchor="middle">~10%</text>
+  <text x="400" y="81" font-size="5.4" fill="#58595b" text-anchor="middle">New biomass</text>
+  <text x="400" y="90" font-size="5.4" fill="#58595b" text-anchor="middle">(next level)</text>
+</g></svg>

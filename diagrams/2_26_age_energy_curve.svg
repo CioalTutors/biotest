@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="440" height="120" viewBox="0 0 440 120">
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <text x="220" y="12" text-anchor="middle" font-size="9.2" font-weight="700" fill="#231f20">How daily energy requirement changes with age</text>
+
+    <!-- Axes -->
+    <line x1="58" y1="22" x2="58" y2="92" stroke="#231f20" stroke-width="0.9"/>
+    <line x1="58" y1="92" x2="412" y2="92" stroke="#231f20" stroke-width="0.9"/>
+
+    <text x="24" y="59" text-anchor="middle" font-size="7.4" font-weight="700" fill="#231f20" transform="rotate(-90 24 59)">Daily kJ needed</text>
+
+    <!-- Stage bars (vertical columns showing total kJ trend: Child -> Teenager peak -> Adult -> Older adult) -->
+    <!-- Child (6-8 yrs) -->
+    <rect x="78" y="54" width="52" height="38" rx="2" fill="#dcfce7" stroke="#166534" stroke-width="0.85"/>
+    <text x="104" y="49" text-anchor="middle" font-size="7.1" fill="#58595b">High kJ/kg</text>
+    <text x="104" y="104" text-anchor="middle" font-size="7.6" font-weight="700" fill="#231f20">Child</text>
+    <text x="104" y="114" text-anchor="middle" font-size="6.8" fill="#58595b">(rapid growth)</text>
+
+    <!-- Teenager (peak growth spurt) -->
+    <rect x="162" y="29" width="52" height="63" rx="2" fill="#fed7aa" stroke="#c2410c" stroke-width="0.85"/>
+    <text x="188" y="24.5" text-anchor="middle" font-size="7.1" font-weight="700" fill="#231f20">Peak total kJ</text>
+    <text x="188" y="104" text-anchor="middle" font-size="7.6" font-weight="700" fill="#231f20">Teenager</text>
+    <text x="188" y="114" text-anchor="middle" font-size="6.8" fill="#58595b">(growth spurt + active)</text>
+
+    <!-- Adult (steady) -->
+    <rect x="246" y="42" width="52" height="50" rx="2" fill="#bae6fd" stroke="#0284c7" stroke-width="0.85"/>
+    <text x="272" y="37.5" text-anchor="middle" font-size="7.1" fill="#58595b">Steady</text>
+    <text x="272" y="104" text-anchor="middle" font-size="7.6" font-weight="700" fill="#231f20">Adult</text>
+    <text x="272" y="114" text-anchor="middle" font-size="6.8" fill="#58595b">(growth complete)</text>
+
+    <!-- Older adult (declining) -->
+    <rect x="330" y="56" width="52" height="36" rx="2" fill="#e2e8f0" stroke="#475569" stroke-width="0.85"/>
+    <text x="356" y="51.5" text-anchor="middle" font-size="7.1" fill="#58595b">Lower need</text>
+    <text x="356" y="104" text-anchor="middle" font-size="7.6" font-weight="700" fill="#231f20">Older adult</text>
+    <text x="356" y="114" text-anchor="middle" font-size="6.8" fill="#58595b">(slower metabolism)</text>
+  </g>
+</svg>

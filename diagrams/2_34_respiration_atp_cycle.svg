@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="535" height="200" viewBox="0 0 535 200">
+  <defs>
+    <marker id="arrDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#231f20"/>
+    </marker>
+    <marker id="arrOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#c86419"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#2e7d32"/>
+    </marker>
+  </defs>
+
+  <!-- LEFT: Glucose breakdown / Respiration energy source -->
+  <rect x="12" y="54" width="128" height="72" rx="10" fill="#fdecea" stroke="#c95b4f" stroke-width="1.1"/>
+  <text x="76" y="76" font-family="'Segoe UI', Arial, sans-serif" font-size="10.2" font-weight="700" fill="#231f20" text-anchor="middle">Cellular respiration</text>
+  <text x="76" y="91" font-family="'Segoe UI', Arial, sans-serif" font-size="8.8" font-weight="400" fill="#58595b" text-anchor="middle">enzyme-controlled</text>
+  <text x="76" y="103.5" font-family="'Segoe UI', Arial, sans-serif" font-size="8.8" font-weight="400" fill="#58595b" text-anchor="middle">breakdown of glucose</text>
+  <text x="76" y="117" font-family="'Segoe UI', Arial, sans-serif" font-size="8.5" font-weight="600" fill="#231f20" text-anchor="middle">(exothermic reaction)</text>
+
+  <!-- Energy transfer arrow from Respiration into upper ADP -> ATP synthesis arc -->
+  <path d="M140 86 Q180 68 246 47" fill="none" stroke="#c86419" stroke-width="1.8" marker-end="url(#arrOrange)"/>
+  <text x="176" y="42" font-family="'Segoe UI', Arial, sans-serif" font-size="8.6" font-weight="600" fill="#231f20" text-anchor="middle">Energy</text>
+  <text x="176" y="52" font-family="'Segoe UI', Arial, sans-serif" font-size="8.2" font-weight="400" fill="#58595b" text-anchor="middle">released</text>
+
+  <!-- Heat energy loss branch downward from respiration -->
+  <path d="M76 126 L76 154" fill="none" stroke="#c86419" stroke-width="1.3" stroke-dasharray="3,2" marker-end="url(#arrOrange)"/>
+  <text x="76" y="168" font-family="'Segoe UI', Arial, sans-serif" font-size="8.8" font-weight="600" fill="#231f20" text-anchor="middle">Heat released</text>
+  <text x="76" y="179" font-family="'Segoe UI', Arial, sans-serif" font-size="8.0" font-weight="400" fill="#58595b" text-anchor="middle">maintains body temp</text>
+
+  <!-- CENTER-RIGHT CYCLE: ADP + Pi  <===>  ATP -->
+  <!-- ADP + Pi pill (left of cycle) -->
+  <g transform="translate(216,90)">
+    <rect x="-42" y="-22" width="84" height="44" rx="18" fill="#ebf4fc" stroke="#4a86c8" stroke-width="1.15"/>
+    <!-- Adenosine + 2 phosphates + free Pi -->
+    <rect x="-32" y="-9" width="24" height="14" rx="4" fill="#d0e4f7" stroke="#4a86c8" stroke-width="0.7"/>
+    <text x="-20" y="1" font-family="'Segoe UI', Arial, sans-serif" font-size="8.0" font-weight="700" fill="#231f20" text-anchor="middle">A</text>
+    <circle cx="-1" cy="-2" r="5.5" fill="#fbe082" stroke="#b38600" stroke-width="0.7"/>
+    <text x="-1" y="1" font-family="'Segoe UI', Arial, sans-serif" font-size="7.2" font-weight="700" fill="#231f20" text-anchor="middle">P</text>
+    <circle cx="12" cy="-2" r="5.5" fill="#fbe082" stroke="#b38600" stroke-width="0.7"/>
+    <text x="12" y="1" font-family="'Segoe UI', Arial, sans-serif" font-size="7.2" font-weight="700" fill="#231f20" text-anchor="middle">P</text>
+    <text x="22" y="1" font-family="'Segoe UI', Arial, sans-serif" font-size="8.5" font-weight="700" fill="#231f20" text-anchor="middle">+</text>
+    <circle cx="32" cy="-2" r="5.5" fill="#f9cc66" stroke="#b38600" stroke-width="0.7"/>
+    <text x="32" y="1" font-family="'Segoe UI', Arial, sans-serif" font-size="6.8" font-weight="700" fill="#231f20" text-anchor="middle">Pᵢ</text>
+    <text x="0" y="16" font-family="'Segoe UI', Arial, sans-serif" font-size="8.8" font-weight="700" fill="#231f20" text-anchor="middle">ADP + Pᵢ</text>
+  </g>
+
+  <!-- ATP pill (right of cycle) -->
+  <g transform="translate(420,90)">
+    <rect x="-44" y="-22" width="88" height="44" rx="18" fill="#e8f5e9" stroke="#3b8740" stroke-width="1.25"/>
+    <!-- Adenosine + 3 linked phosphates -->
+    <rect x="-34" y="-9" width="24" height="14" rx="4" fill="#c8e6c9" stroke="#3b8740" stroke-width="0.7"/>
+    <text x="-22" y="1" font-family="'Segoe UI', Arial, sans-serif" font-size="8.0" font-weight="700" fill="#231f20" text-anchor="middle">A</text>
+    <circle cx="-3" cy="-2" r="5.5" fill="#fbe082" stroke="#b38600" stroke-width="0.7"/>
+    <text x="-3" y="1" font-family="'Segoe UI', Arial, sans-serif" font-size="7.2" font-weight="700" fill="#231f20" text-anchor="middle">P</text>
+    <circle cx="10" cy="-2" r="5.5" fill="#fbe082" stroke="#b38600" stroke-width="0.7"/>
+    <text x="10" y="1" font-family="'Segoe UI', Arial, sans-serif" font-size="7.2" font-weight="700" fill="#231f20" text-anchor="middle">P</text>
+    <circle cx="24" cy="-2" r="5.5" fill="#f9cc66" stroke="#b38600" stroke-width="0.85"/>
+    <text x="24" y="1" font-family="'Segoe UI', Arial, sans-serif" font-size="7.2" font-weight="700" fill="#231f20" text-anchor="middle">P</text>
+    <text x="0" y="16" font-family="'Segoe UI', Arial, sans-serif" font-size="9.2" font-weight="700" fill="#231f20" text-anchor="middle">ATP</text>
+  </g>
+
+  <!-- Top curved synthesis arrow: ADP + Pi -> ATP -->
+  <path d="M236 62 Q318 18 398 62" fill="none" stroke="#231f20" stroke-width="1.5" marker-end="url(#arrDark)"/>
+  <text x="318" y="24" font-family="'Segoe UI', Arial, sans-serif" font-size="9.2" font-weight="600" fill="#231f20" text-anchor="middle">Phosphate bond formed (ATP synthesis)</text>
+  <text x="318" y="35.5" font-family="'Segoe UI', Arial, sans-serif" font-size="8.2" font-weight="400" fill="#58595b" text-anchor="middle">stores energy from respiration</text>
+
+  <!-- Bottom curved breakdown arrow: ATP -> ADP + Pi -->
+  <path d="M398 118 Q318 162 238 118" fill="none" stroke="#231f20" stroke-width="1.5" marker-end="url(#arrDark)"/>
+  <text x="318" y="155" font-family="'Segoe UI', Arial, sans-serif" font-size="9.2" font-weight="600" fill="#231f20" text-anchor="middle">Phosphate bond broken</text>
+  <text x="318" y="166.5" font-family="'Segoe UI', Arial, sans-serif" font-size="8.2" font-weight="400" fill="#58595b" text-anchor="middle">energy transferred to cell activities</text>
+
+  <!-- Energy out to cell work -->
+  <path d="M464 90 L494 90" fill="none" stroke="#2e7d32" stroke-width="1.6" marker-end="url(#arrGreen)"/>
+  <text x="492" y="114" font-family="'Segoe UI', Arial, sans-serif" font-size="8.5" font-weight="600" fill="#231f20" text-anchor="middle">Cell work</text>
+  <text x="492" y="124.5" font-family="'Segoe UI', Arial, sans-serif" font-size="7.8" font-weight="400" fill="#58595b" text-anchor="middle">(active transport,</text>
+  <text x="492" y="133.5" font-family="'Segoe UI', Arial, sans-serif" font-size="7.8" font-weight="400" fill="#58595b" text-anchor="middle">contraction)</text>
+</svg>

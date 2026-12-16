@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edexcel IGCSE Biology (4BI1) - 2.33B Practical: energy content in a food sample</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 15mm 20mm 15mm 20mm;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #231f20;
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 12pt;
+      line-height: 22pt;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page-wrap {
+      max-width: 170mm;
+      margin: 0 auto;
+    }
+
+    @media screen {
+      body {
+        background: #f5f5f5;
+        padding: 20px 0;
+      }
+      .page-wrap {
+        background: #ffffff;
+        padding: 18mm 20mm;
+        box-shadow: 0 1px 6px rgba(0, 0, 0, 0.08);
+      }
+    }
+
+    .running-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 9pt;
+      line-height: 11pt;
+      color: #58595b;
+      border-bottom: 0.5pt solid #a7a9ac;
+      padding-bottom: 4pt;
+      margin-bottom: 12pt;
+    }
+
+    h1 {
+      font-size: 16pt;
+      line-height: 19pt;
+      font-weight: 700;
+      color: #231f20;
+      margin: 0 0 4pt 0;
+    }
+
+    h2 {
+      font-size: 13pt;
+      line-height: 16pt;
+      font-weight: 700;
+      color: #231f20;
+      margin: 0 0 10pt 0;
+      padding-bottom: 5pt;
+      border-bottom: 0.75pt solid #231f20;
+    }
+
+    h3.subtopic-head {
+      font-size: 12.5pt;
+      line-height: 17pt;
+      font-weight: 700;
+      color: #231f20;
+      margin: 0 0 4pt 0;
+    }
+
+    .spec-intro {
+      margin: 0 0 10pt 0;
+      font-size: 11.8pt;
+      line-height: 20.5pt;
+    }
+
+    .item {
+      margin: 0 0 10pt 0;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .item-title {
+      font-weight: 700;
+      margin: 0 0 3pt 0;
+    }
+
+    ul.item-points {
+      margin: 0;
+      padding-left: 18pt;
+      font-size: 11.3pt;
+      line-height: 19pt;
+    }
+
+    ul.item-points li {
+      margin: 0 0 3pt 0;
+    }
+
+    ul.item-points li:last-child {
+      margin-bottom: 0;
+    }
+
+    ul.sub-points {
+      margin: 2.5pt 0 2pt 0;
+      padding-left: 16pt;
+      list-style-type: circle;
+      font-size: 10.6pt;
+      line-height: 17.5pt;
+    }
+
+    ul.sub-points li {
+      margin: 0 0 2pt 0;
+    }
+
+    .formula-block {
+      background: #ffffff;
+      padding: 6pt 4pt 8pt 4pt;
+      margin: 4pt 0 8pt 0;
+      text-align: center;
+    }
+
+    .formula-block math {
+      font-family: "Cambria Math", "STIX Two Math", "Latin Modern Math", "Times New Roman", serif;
+      font-size: 11.4pt;
+      line-height: 18pt;
+      color: #231f20;
+      margin: 5pt 0;
+    }
+
+    .clean-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14pt 0 12pt 0;
+      font-size: 9.0pt;
+      line-height: 13.0pt;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .clean-table th, .clean-table td {
+      border-top: 0.5pt solid #a7a9ac;
+      border-bottom: 0.5pt solid #a7a9ac;
+      padding: 3.5pt 5pt;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .clean-table th {
+      border-top: 1pt solid #231f20;
+      border-bottom: 1pt solid #231f20;
+      font-weight: 700;
+    }
+
+    .clean-table td:first-child {
+      width: 28%;
+      font-weight: 700;
+    }
+
+    .clean-table td:nth-child(2) {
+      width: 30%;
+    }
+
+    .item-diagram {
+      margin: 16pt 0 16pt 0;
+      text-align: center;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .item-diagram > img {
+      display: block;
+      width: auto;
+      max-width: 98%;
+      margin: 0 auto 4pt auto;
+    }
+
+    .item-caption {
+      font-size: 9pt;
+      line-height: 12pt;
+      color: #58595b;
+      text-align: center;
+      margin: 0;
+    }
+
+    .page-break {
+      page-break-before: always;
+      break-before: page;
+    }
+  </style>
+</head>
+<body>
+  <div class="page-wrap">
+    <div class="running-head">
+      <span>Pearson Edexcel International GCSE Biology (4BI1)</span>
+      <span>Topic 2 · Specification 2.33B (Biology only)</span>
+    </div>
+
+    <h1>2 &nbsp;Structure and functions in living organisms</h1>
+    <h2>(e) &nbsp;Nutrition</h2>
+
+    <h3 class="subtopic-head">2.33B &nbsp;Practical: energy content in a food sample</h3>
+    <p class="spec-intro">
+      The <strong>energy content</strong> of a dry food sample can be estimated by burning a known mass of the food completely beneath a known volume of water and measuring the <strong>temperature rise</strong> of the water (<strong>calorimetry</strong>).
+    </p>
+
+    <div class="item">
+      <div class="item-title">1. Practical method (simple food calorimetry)</div>
+      <ul class="item-points">
+        <li>Measure the <strong>mass of a dry food sample</strong> (for example, bread, biscuit, or crisp) using an electronic balance, and keep the mass fixed when comparing different foods.</li>
+        <li>Measure a fixed volume of water (for example, <strong>20&nbsp;cm&sup3;</strong>, which has a mass of <strong>20&nbsp;g</strong>) into a <strong>boiling tube</strong> clamped at a slight angle.</li>
+        <li>Place a <strong>thermometer</strong> in the water and record the <strong>initial temperature</strong> (in &deg;C).</li>
+        <li>Mount the food sample on a <strong>mounted needle</strong>, ignite it in a Bunsen flame, and immediately move it directly underneath the base of the boiling tube.</li>
+        <li>If the flame goes out before burning stops, relight the food and return it beneath the tube until it is <strong>completely burnt and no longer relights</strong>.</li>
+        <li>Stir the water gently with the thermometer (without touching the glass base) and record the <strong>highest (final) temperature</strong> reached. Repeat 3 times for each food to calculate a reliable <strong>mean</strong>.</li>
+      </ul>
+    </div>
+
+    <div class="item-diagram">
+      <img src="diagrams/2_33B_simple_calorimetry.svg" alt="Boiling tube calorimetry apparatus with thermometer and food on mounted needle" style="max-height: 68mm;" />
+      <p class="item-caption">Standard school calorimetry setup used to measure the temperature rise of 20 cm&sup3; of water when burning a dry food sample.</p>
+    </div>
+
+    <div class="page-break"></div>
+
+    <div class="item">
+      <div class="item-title">2. Calculating energy released and energy per gram</div>
+      <div class="formula-block">
+        <math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mtext mathvariant="bold">Energy released (J)</mtext>
+            <mo>=</mo>
+            <mtext>mass of water (g)</mtext>
+            <mo>&times;</mo>
+            <mn>4.2</mn>
+            <mo>&times;</mo>
+            <mtext>temperature rise (&deg;C)</mtext>
+          </mrow>
+        </math>
+        <math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mtext mathvariant="bold">Energy content per gram (J/g)</mtext>
+            <mo>=</mo>
+            <mfrac>
+              <mrow>
+                <mtext>mass of water (g)</mtext>
+                <mo>&times;</mo>
+                <mn>4.2</mn>
+                <mo>&times;</mo>
+                <mtext>temperature rise (&deg;C)</mtext>
+              </mrow>
+              <mrow>
+                <mtext>mass of food burnt (g)</mtext>
+              </mrow>
+            </mfrac>
+          </mrow>
+        </math>
+      </div>
+      <ul class="item-points">
+        <li><strong>4.2&nbsp;J&nbsp;g<sup>&minus;1</sup>&nbsp;&deg;C<sup>&minus;1</sup></strong> is the specific heat capacity of water (4.2&nbsp;J raises 1&nbsp;g of water by 1&nbsp;&deg;C), and <strong>1&nbsp;cm&sup3; of water = 1&nbsp;g</strong>. Divide J/g by <strong>1000</strong> to convert to <strong>kJ/g</strong>.</li>
+        <li><strong>Worked example:</strong> Burning 0.20&nbsp;g of bread heats 20&nbsp;cm&sup3; (20&nbsp;g) of water from 21&nbsp;&deg;C to 36&nbsp;&deg;C:
+          <div style="margin: 3pt 0 0 8pt; line-height: 17pt;">
+            <div>Step 1 (temperature rise): &Delta;T = 36 &minus; 21 = <strong>15&nbsp;&deg;C</strong></div>
+            <div>Step 2 (energy released): 20 &times; 4.2 &times; 15 = <strong>1260&nbsp;J</strong></div>
+            <div>Step 3 (energy per gram): 1260 &divide; 0.20 = <strong>6300&nbsp;J/g</strong> (<strong>6.3&nbsp;kJ/g</strong>)</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-title">3. Why measured values are lower than true values &amp; how to improve accuracy</div>
+      <ul class="item-points">
+        <li>Simple boiling-tube calorimetry underestimates energy content due to the following errors, which a <strong>calorimeter</strong> reduces:
+          <ul class="sub-points">
+            <li><strong>Heat lost to air, glass, and as light:</strong> smaller temperature rise in the water. Improve using an <strong>insulated container with a lid</strong>, a draught shield, and transferring burning food quickly at a fixed close distance.</li>
+            <li><strong>Incomplete combustion:</strong> unburnt carbon remains because air oxygen is limited. Improve by supplying <strong>pure oxygen gas</strong> and electrical ignition inside a sealed chamber.</li>
+            <li><strong>Uneven heating of water:</strong> causes an inaccurate thermometer reading. Improve using a <strong>stirrer</strong> to distribute thermal energy evenly.</li>
+            <li><strong>Heat escaping in waste gases:</strong> warm gas leaves without heating water. Improve in gas-flow calorimeters using a <strong>coiled pipe</strong> in the water to increase surface area for heat transfer.</li>
+          </ul>
+        </li>
+        <li><strong>Safety:</strong> wear <strong>safety goggles</strong> throughout and avoid nut samples where nut allergies exist.</li>
+      </ul>
+    </div>
+
+    <div class="item-diagram">
+      <img src="diagrams/2_33B_accurate_calorimeter.svg" alt="Insulated food calorimeter with oxygen gas inlet, stirrer, ignition coil, and thermometer" style="max-height: 66mm;" />
+      <p class="item-caption">Features of a calorimeter that reduce heat loss and ensure complete combustion for accurate results.</p>
+    </div>
+  </div>
+</body>
+</html>

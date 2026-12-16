@@ -1,0 +1,152 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 176" width="100%" font-family="'Segoe UI', Arial, sans-serif"><line x1="306" y1="8" x2="306" y2="168" stroke="#d1d5db" stroke-width="0.9" /><text x="154" y="15" font-size="8.7" font-weight="700" fill="#231f20" text-anchor="middle">1. DNA Mutation &amp; Altered Protein (3.34 to 3.36B)</text><text x="403" y="15" font-size="8.7" font-weight="700" fill="#231f20" text-anchor="middle">2. Increasing Mutation Rate (3.37B)</text><defs>
+    <marker id="arr335" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4.8" markerHeight="4.8" orient="auto">
+      <path d="M0,1 L8,4 L0,7 Z" fill="#231f20" />
+    </marker>
+    <marker id="arrMut" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4.8" markerHeight="4.8" orient="auto">
+      <path d="M0,1 L8,4 L0,7 Z" fill="#dc2626" />
+    </marker>
+  </defs>
+
+  
+  <text x="8" y="34" font-size="6.4" font-weight="700" fill="#231f20">Normal</text>
+  <text x="8" y="42" font-size="6.0" fill="#58595b">DNA</text>
+
+  <text x="8" y="101" font-size="6.4" font-weight="700" fill="#231f20">Mutated</text>
+  <text x="8" y="109" font-size="6.0" fill="#58595b">DNA</text>
+
+  
+  <rect x="38" y="26" width="24" height="17" rx="2" fill="#dbeafe" stroke="#231f20" stroke-width="0.7" />
+  <text x="50" y="37" font-size="6.5" font-weight="700" fill="#231f20" text-anchor="middle">ATG</text>
+  <rect x="65" y="26" width="24" height="17" rx="2" fill="#dbeafe" stroke="#231f20" stroke-width="0.7" />
+  <text x="77" y="37" font-size="6.5" font-weight="700" fill="#231f20" text-anchor="middle">GCT</text>
+  <rect x="92" y="26" width="24" height="17" rx="2" fill="#dbeafe" stroke="#231f20" stroke-width="0.7" />
+  <text x="104" y="37" font-size="6.5" font-weight="700" fill="#231f20" text-anchor="middle">TTT</text>
+
+  <line x1="119" y1="34.5" x2="132" y2="34.5" stroke="#231f20" stroke-width="0.85" marker-end="url(#arr335)" />
+  <text x="125" y="24" font-size="5.4" fill="#58595b" text-anchor="middle">mRNA</text>
+  <text x="125" y="45" font-size="5.2" fill="#58595b" text-anchor="middle">CGA</text>
+
+  
+  <rect x="136" y="27" width="25" height="15" rx="7" fill="#fde68a" stroke="#231f20" stroke-width="0.7" />
+  <text x="148.5" y="37" font-size="6.0" font-weight="700" fill="#231f20" text-anchor="middle">Tyr</text>
+  <line x1="161" y1="34.5" x2="166" y2="34.5" stroke="#231f20" stroke-width="0.8" />
+  <rect x="166" y="27" width="25" height="15" rx="7" fill="#bbf7d0" stroke="#231f20" stroke-width="0.7" />
+  <text x="178.5" y="37" font-size="6.0" font-weight="700" fill="#231f20" text-anchor="middle">Arg</text>
+  <line x1="191" y1="34.5" x2="196" y2="34.5" stroke="#231f20" stroke-width="0.8" />
+  <rect x="196" y="27" width="25" height="15" rx="7" fill="#fbcfe8" stroke="#231f20" stroke-width="0.7" />
+  <text x="208.5" y="37" font-size="6.0" font-weight="700" fill="#231f20" text-anchor="middle">Lys</text>
+
+  <line x1="224" y1="34.5" x2="236" y2="34.5" stroke="#231f20" stroke-width="0.85" marker-end="url(#arr335)" />
+
+  
+  <path d="M242,24 L286,24 L286,31 L272,36 L286,41 L286,48 L242,48 Q239,36 242,24 Z" fill="#86efac" stroke="#231f20" stroke-width="0.85" />
+  <polygon points="295,31 280,36 295,41" fill="#3b82f6" stroke="#231f20" stroke-width="0.6" />
+  <text x="268" y="57" font-size="5.8" font-weight="700" fill="#231f20" text-anchor="middle">Functional active site</text>
+
+  
+  <line x1="77" y1="45" x2="77" y2="90" stroke="#dc2626" stroke-width="1.2" marker-end="url(#arrMut)" />
+  <rect x="44" y="58" width="90" height="20" rx="3" fill="#fef2f2" stroke="#fca5a5" stroke-width="0.7" />
+  <text x="89" y="67" font-size="5.9" font-weight="700" fill="#231f20" text-anchor="middle">Random base mutation</text>
+  <text x="89" y="75" font-size="5.5" fill="#58595b" text-anchor="middle">(C replaced by A in triplet 2)</text>
+
+  
+  <rect x="38" y="93" width="24" height="17" rx="2" fill="#dbeafe" stroke="#231f20" stroke-width="0.7" />
+  <text x="50" y="104" font-size="6.5" font-weight="700" fill="#231f20" text-anchor="middle">ATG</text>
+  <rect x="65" y="93" width="24" height="17" rx="2" fill="#fecaca" stroke="#dc2626" stroke-width="1.1" />
+  <text x="77" y="104" font-size="6.5" font-weight="700" fill="#231f20" text-anchor="middle">GAT</text>
+  <rect x="92" y="93" width="24" height="17" rx="2" fill="#dbeafe" stroke="#231f20" stroke-width="0.7" />
+  <text x="104" y="104" font-size="6.5" font-weight="700" fill="#231f20" text-anchor="middle">TTT</text>
+
+  <line x1="119" y1="101.5" x2="132" y2="101.5" stroke="#231f20" stroke-width="0.85" marker-end="url(#arr335)" />
+  <text x="125" y="91" font-size="5.4" fill="#58595b" text-anchor="middle">mRNA</text>
+  <text x="125" y="112" font-size="5.2" fill="#58595b" text-anchor="middle">CUA</text>
+
+  
+  <rect x="136" y="94" width="25" height="15" rx="7" fill="#fde68a" stroke="#231f20" stroke-width="0.7" />
+  <text x="148.5" y="104" font-size="6.0" font-weight="700" fill="#231f20" text-anchor="middle">Tyr</text>
+  <line x1="161" y1="101.5" x2="166" y2="101.5" stroke="#231f20" stroke-width="0.8" />
+  <rect x="166" y="94" width="25" height="15" rx="7" fill="#fca5a5" stroke="#dc2626" stroke-width="1.0" />
+  <text x="178.5" y="104" font-size="6.0" font-weight="700" fill="#231f20" text-anchor="middle">Leu</text>
+  <line x1="191" y1="101.5" x2="196" y2="101.5" stroke="#231f20" stroke-width="0.8" />
+  <rect x="196" y="94" width="25" height="15" rx="7" fill="#fbcfe8" stroke="#231f20" stroke-width="0.7" />
+  <text x="208.5" y="104" font-size="6.0" font-weight="700" fill="#231f20" text-anchor="middle">Lys</text>
+  <text x="178.5" y="117" font-size="5.5" font-weight="700" fill="#58595b" text-anchor="middle">amino acid altered</text>
+
+  <line x1="224" y1="101.5" x2="236" y2="101.5" stroke="#231f20" stroke-width="0.85" marker-end="url(#arr335)" />
+
+  
+  <path d="M242,90 L286,90 L286,96 L280,102 L286,108 L286,114 L242,114 Q239,102 242,90 Z" fill="#fecaca" stroke="#231f20" stroke-width="0.85" />
+  <polygon points="297,97 285,102 297,107" fill="#3b82f6" stroke="#231f20" stroke-width="0.6" />
+  <text x="268" y="123" font-size="5.7" font-weight="700" fill="#231f20" text-anchor="middle">Active site shape changed</text>
+
+  
+  <rect x="8" y="132" width="290" height="36" rx="3" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8" />
+  <text x="153" y="143" font-size="6.3" font-weight="700" fill="#231f20" text-anchor="middle">Phenotypic Effects of Mutations (3.36B)</text>
+  <text x="153" y="153.5" font-size="5.8" fill="#231f20" text-anchor="middle">Most have NO effect (silent / non-coding)  |  Some have small effect</text>
+  <text x="153" y="162.5" font-size="5.8" fill="#58595b" text-anchor="middle">Rarely significant effect (e.g. non-functional enzyme or beneficial trait)</text>
+<g transform="translate(414, 30) scale(0.38)"><path d="M154.36 12.00L159.74 23.12L145.64 30.00L131.54 23.12L136.93 12.00L154.36 12.00M169.97 37.42L159.74 31.33L159.74 23.12M154.36 48.42L168.97 43.25M131.54 23.12L131.54 33.00" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M163.22 37.42C163.22 33.69 166.24 30.67 169.97 30.67C173.69 30.67 176.71 33.69 176.71 37.42C176.71 41.14 173.69 44.17 169.97 44.17C166.24 44.17 163.22 41.14 163.22 37.42" fill="#231f20" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M131.54 33.00L131.54 47.67L92.29 47.67L92.29 43.25L96.42 43.25L96.42 37.42L92.29 37.42L92.29 33.00L131.54 33.00" fill="#bcbec0" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M96.42 37.42L96.42 43.25L92.29 43.25L92.29 47.67L57.17 47.67L57.17 33.00L92.29 33.00L92.29 37.42L96.42 37.42" fill="#bcbec0" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M92.29 47.67L131.54 47.67L131.54 33.00L57.17 33.00L57.17 47.67L92.29 47.67L92.29 43.25L96.42 43.25L96.42 37.42L92.29 37.42L92.29 33.00" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M25.49 43.25C25.49 46.98 22.47 50.00 18.75 50.00C15.02 50.00 12.00 46.98 12.00 43.25C12.00 39.52 15.02 36.50 18.75 36.50C22.47 36.50 25.49 39.52 25.49 43.25" fill="#231f20" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M34.36 68.67L28.97 57.54L43.07 50.67L57.17 57.54L51.79 68.67L34.36 68.67M18.75 43.25L28.97 49.33L28.97 57.54M34.36 68.67L19.75 73.83M57.17 57.54L57.17 47.67" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M154.36 48.42L159.74 59.54L145.64 66.42L131.54 59.54L136.93 48.42L154.36 48.42M169.97 73.83L159.74 67.75L159.74 59.54M154.36 84.83L168.97 79.67M131.54 59.54L131.54 69.42" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M163.22 73.83C163.22 70.11 166.24 67.08 169.97 67.08C173.69 67.08 176.71 70.11 176.71 73.83C176.71 77.56 173.69 80.58 169.97 80.58C166.24 80.58 163.22 77.56 163.22 73.83" fill="#231f20" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M131.54 69.42L131.54 84.08L96.42 84.08L96.42 79.67L92.29 79.67L92.29 73.83L96.42 73.83L96.42 69.42L131.54 69.42" fill="#dcddde" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M96.42 79.67L96.42 84.08L57.17 84.08L57.17 69.42L96.42 69.42L96.42 73.83L92.29 73.83L92.29 79.67L96.42 79.67" fill="#bcbec0" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M96.42 84.08L131.54 84.08L131.54 69.42L57.17 69.42L57.17 84.08L96.42 84.08M96.42 69.42L96.42 73.83L92.29 73.83L92.29 79.67L96.42 79.67L96.42 84.08" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M25.49 79.67C25.49 83.39 22.47 86.42 18.75 86.42C15.02 86.42 12.00 83.39 12.00 79.67C12.00 75.94 15.02 72.92 18.75 72.92C22.47 72.92 25.49 75.94 25.49 79.67" fill="#231f20" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M34.36 105.08L28.97 93.96L43.07 87.08L57.17 93.96L51.79 105.08L34.36 105.08M18.75 79.67L28.97 85.75L28.97 93.96M34.36 105.08L19.75 110.25M57.17 93.96L57.17 84.08" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M154.36 84.83L159.74 95.96L145.64 102.83L131.54 95.96L136.93 84.83L154.36 84.83M169.97 110.25L159.74 104.17L159.74 95.96M154.36 121.25L168.97 116.08M131.54 95.96L131.54 105.83" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M163.22 110.25C163.22 106.52 166.24 103.50 169.97 103.50C173.69 103.50 176.71 106.52 176.71 110.25C176.71 113.98 173.69 117.00 169.97 117.00C166.24 117.00 163.22 113.98 163.22 110.25" fill="#231f20" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M131.54 105.83L131.54 120.50L92.29 120.50L92.29 117.08L98.42 113.17L92.29 109.25L92.29 105.83L131.54 105.83" fill="#939598" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M98.42 113.17L92.29 117.08L92.29 120.50L57.17 120.50L57.17 105.83L92.29 105.83L92.29 109.25L98.42 113.17" fill="#dcddde" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M92.29 120.50L131.54 120.50L131.54 105.83L57.17 105.83L57.17 120.50L92.29 120.50L92.29 117.08L98.42 113.17L92.29 109.25L92.29 105.83" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M25.49 116.08C25.49 119.81 22.47 122.83 18.75 122.83C15.02 122.83 12.00 119.81 12.00 116.08C12.00 112.36 15.02 109.33 18.75 109.33C22.47 109.33 25.49 112.36 25.49 116.08" fill="#231f20" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M34.36 141.50L28.97 130.38L43.07 123.50L57.17 130.38L51.79 141.50L34.36 141.50M18.75 116.08L28.97 122.17L28.97 130.38M34.36 141.50L19.75 146.67M57.17 130.38L57.17 120.50" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M154.36 121.25L159.74 132.38L145.64 139.25L131.54 132.38L136.93 121.25L154.36 121.25M169.97 146.67L159.74 140.58L159.74 132.38M154.36 157.67L168.97 152.50M131.54 132.38L131.54 142.25" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M163.22 146.67C163.22 142.94 166.24 139.92 169.97 139.92C173.69 139.92 176.71 142.94 176.71 146.67C176.71 150.40 173.69 153.42 169.97 153.42C166.24 153.42 163.22 150.40 163.22 146.67" fill="#231f20" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M131.54 142.25L131.54 156.92L96.42 156.92L96.42 153.50L90.29 149.58L96.42 145.67L96.42 142.25L131.54 142.25" fill="#dcddde" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M96.42 153.50L96.42 156.92L57.17 156.92L57.17 142.25L96.42 142.25L96.42 145.67L90.29 149.58L96.42 153.50" fill="#939598" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M96.42 156.92L131.54 156.92L131.54 142.25L57.17 142.25L57.17 156.92L96.42 156.92M96.42 142.25L96.42 145.67L90.29 149.58L96.42 153.50L96.42 156.92" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M25.49 152.50C25.49 156.23 22.47 159.25 18.75 159.25C15.02 159.25 12.00 156.23 12.00 152.50C12.00 148.77 15.02 145.75 18.75 145.75C22.47 145.75 25.49 148.77 25.49 152.50" fill="#231f20" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M34.36 177.92L28.97 166.79L43.07 159.92L57.17 166.79L51.79 177.92L34.36 177.92M18.75 152.50L28.97 158.58L28.97 166.79M34.36 177.92L19.75 183.08M57.17 166.79L57.17 156.92" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M154.36 157.67L159.74 168.79L145.64 175.67L131.54 168.79L136.93 157.67L154.36 157.67M169.97 183.08L159.74 177.00L159.74 168.79M154.36 194.08L168.97 188.92M131.54 168.79L131.54 178.67" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M163.22 183.08C163.22 179.36 166.24 176.33 169.97 176.33C173.69 176.33 176.71 179.36 176.71 183.08C176.71 186.81 173.69 189.83 169.97 189.83C166.24 189.83 163.22 186.81 163.22 183.08" fill="#231f20" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M131.54 178.67L131.54 193.33L92.29 193.33L92.29 188.92L96.42 188.92L96.42 183.08L92.29 183.08L92.29 178.67L131.54 178.67" fill="#bcbec0" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M96.42 183.08L96.42 188.92L92.29 188.92L92.29 193.33L57.17 193.33L57.17 178.67L92.29 178.67L92.29 183.08L96.42 183.08" fill="#bcbec0" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M92.29 193.33L131.54 193.33L131.54 178.67L57.17 178.67L57.17 193.33L92.29 193.33L92.29 188.92L96.42 188.92L96.42 183.08L92.29 183.08L92.29 178.67" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M25.49 188.92C25.49 192.65 22.47 195.67 18.75 195.67C15.02 195.67 12.00 192.65 12.00 188.92C12.00 185.19 15.02 182.17 18.75 182.17C22.47 182.17 25.49 185.19 25.49 188.92" fill="#231f20" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M34.36 214.33L28.97 203.21L43.07 196.33L57.17 203.21L51.79 214.33L34.36 214.33M18.75 188.92L28.97 195.00L28.97 203.21M34.36 214.33L19.75 219.50M57.17 203.21L57.17 193.33" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M154.36 194.08L159.74 205.21L145.64 212.08L131.54 205.21L136.93 194.08L154.36 194.08M169.97 219.50L159.74 213.42L159.74 205.21M131.54 205.21L131.54 215.08" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M163.22 219.50C163.22 215.77 166.24 212.75 169.97 212.75C173.69 212.75 176.71 215.77 176.71 219.50C176.71 223.23 173.69 226.25 169.97 226.25C166.24 226.25 163.22 223.23 163.22 219.50" fill="#231f20" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M131.54 215.08L131.54 229.75L96.42 229.75L96.42 226.33L90.29 222.42L96.42 218.50L96.42 215.08L131.54 215.08" fill="#dcddde" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M96.42 226.33L96.42 229.75L57.17 229.75L57.17 215.08L96.42 215.08L96.42 218.50L90.29 222.42L96.42 226.33" fill="#939598" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M96.42 229.75L131.54 229.75L131.54 215.08L57.17 215.08L57.17 229.75L96.42 229.75M96.42 215.08L96.42 218.50L90.29 222.42L96.42 226.33L96.42 229.75" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M25.49 225.33C25.49 229.06 22.47 232.08 18.75 232.08C15.02 232.08 12.00 229.06 12.00 225.33C12.00 221.61 15.02 218.58 18.75 218.58C22.47 218.58 25.49 221.61 25.49 225.33" fill="#231f20" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M34.36 250.75L28.97 239.62L43.07 232.75L57.17 239.62L51.79 250.75L34.36 250.75M18.75 225.33L28.97 231.42L28.97 239.62M57.17 239.62L57.17 229.75" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+</g><rect x="316" y="28" width="94" height="48" rx="3" fill="#fff7ed" stroke="#fdba74" stroke-width="0.8" />
+  <text x="363" y="40" font-size="6.4" font-weight="700" fill="#231f20" text-anchor="middle">Ionising Radiation</text>
+  <text x="363" y="51" font-size="5.9" fill="#58595b" text-anchor="middle">• Gamma rays</text>
+  <text x="363" y="60" font-size="5.9" fill="#58595b" text-anchor="middle">• X-rays</text>
+  <text x="363" y="69" font-size="5.9" fill="#58595b" text-anchor="middle">• Ultraviolet (UV) rays</text>
+  
+  <path d="M411,52 L419,49 L422,55 L430,52 L436,54" fill="none" stroke="#ea580c" stroke-width="1.4" marker-end="url(#arrMut)" />
+
+  <rect x="316" y="86" width="94" height="44" rx="3" fill="#fef2f2" stroke="#fca5a5" stroke-width="0.8" />
+  <text x="363" y="98" font-size="6.4" font-weight="700" fill="#231f20" text-anchor="middle">Chemical Mutagens</text>
+  <text x="363" y="109" font-size="5.9" fill="#58595b" text-anchor="middle">• Chemicals in tobacco</text>
+  <text x="363" y="118" font-size="5.9" fill="#58595b" text-anchor="middle">  smoke &amp; tar</text>
+  <text x="363" y="126.5" font-size="5.6" fill="#58595b" text-anchor="middle">(damage DNA base pairing)</text>
+  <line x1="411" y1="106" x2="436" y2="102" stroke="#dc2626" stroke-width="1.2" marker-end="url(#arrMut)" />
+
+  
+  <circle cx="445" cy="56" r="3.2" fill="#f97316" stroke="#231f20" stroke-width="0.6" />
+  <circle cx="445" cy="100" r="3.2" fill="#ef4444" stroke="#231f20" stroke-width="0.6" />
+
+  <rect x="316" y="138" width="174" height="30" rx="3" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8" />
+  <text x="403" y="150" font-size="6.1" font-weight="700" fill="#231f20" text-anchor="middle">DNA Damage → Higher Incidence</text>
+  <text x="403" y="160" font-size="5.7" fill="#58595b" text-anchor="middle">Mutagens increase the frequency of random base changes.</text>
+</svg>

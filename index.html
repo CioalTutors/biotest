@@ -1,0 +1,1211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edexcel IGCSE Biology (4BI1) - Course Notes Viewer</title>
+  <style id="app-chrome-style">
+    :root {
+      --bg-app: #f4f6f9;
+      --bg-surface: #ffffff;
+      --bg-subtle: #f8fafc;
+      --bg-hover: #f1f5f9;
+      --bg-active: #eef4ff;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --text-main: #1e293b;
+      --text-muted: #64748b;
+      --coursera-blue: #0056d2;
+      --coursera-blue-hover: #00419e;
+      --complete-green: #15803d;
+      --complete-bg: #dcfce7;
+      --triple-bg: #f3e8ff;
+      --triple-text: #6b21a8;
+      --sidebar-w: 344px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      background: var(--bg-app);
+      color: var(--text-main);
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+      overflow: hidden;
+    }
+
+    .app-shell {
+      display: flex;
+      height: 100vh;
+      width: 100vw;
+      overflow: hidden;
+    }
+
+    /* ---------------- Left Coursera-style Sidebar ---------------- */
+    .sidebar {
+      width: var(--sidebar-w);
+      min-width: var(--sidebar-w);
+      height: 100%;
+      background: var(--bg-surface);
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      transition: margin-left 0.22s ease, opacity 0.2s ease;
+      z-index: 20;
+    }
+
+    .app-shell.sidebar-collapsed .sidebar {
+      margin-left: calc(-1 * var(--sidebar-w));
+    }
+
+    .sidebar-header {
+      padding: 16px 18px 14px 18px;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg-surface);
+    }
+
+    .course-kicker {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--coursera-blue);
+      margin-bottom: 4px;
+    }
+
+    .course-title {
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--text-main);
+      margin: 0 0 10px 0;
+    }
+
+    .progress-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 7px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 11px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #0056d2, #16a34a);
+      border-radius: 999px;
+      transition: width 0.28s ease;
+    }
+
+    .search-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 7px 28px 7px 11px;
+      font-size: 12.5px;
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      outline: none;
+      color: var(--text-main);
+      background: var(--bg-subtle);
+      font-family: inherit;
+    }
+
+    .search-input:focus {
+      border-color: var(--coursera-blue);
+      background: #ffffff;
+      box-shadow: 0 0 0 2px rgba(0, 86, 210, 0.12);
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 7px;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      cursor: pointer;
+      font-size: 15px;
+      line-height: 1;
+      padding: 2px 4px;
+      display: none;
+    }
+
+    .search-clear.visible {
+      display: inline-block;
+    }
+
+    .course-tree {
+      flex: 1;
+      overflow-y: auto;
+      padding: 8px 0 18px 0;
+    }
+
+    .chapter-group {
+      border-bottom: 1px solid #f1f5f9;
+    }
+
+    .chapter-btn {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: none;
+      padding: 12px 16px;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      cursor: pointer;
+      font-family: inherit;
+      transition: background 0.14s ease;
+    }
+
+    .chapter-btn:hover {
+      background: var(--bg-hover);
+    }
+
+    .chapter-btn.has-active {
+      background: #f8fbff;
+    }
+
+    .chapter-badge {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #e2e8f0;
+      color: #334155;
+      font-size: 12px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .chapter-badge.done {
+      background: var(--complete-bg);
+      color: var(--complete-green);
+    }
+
+    .chapter-badge.active {
+      background: var(--coursera-blue);
+      color: #ffffff;
+    }
+
+    .chapter-meta {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .chapter-name {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-main);
+      line-height: 1.35;
+      display: block;
+    }
+
+    .chapter-stats {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-top: 2px;
+      display: block;
+    }
+
+    .chev {
+      font-size: 12px;
+      color: var(--text-muted);
+      transition: transform 0.18s ease;
+      margin-top: 4px;
+      flex-shrink: 0;
+    }
+
+    .chapter-group.open > .chapter-btn .chev,
+    .subchapter-group.open > .subchapter-btn .chev {
+      transform: rotate(90deg);
+    }
+
+    .chapter-body {
+      display: none;
+      padding: 2px 0 8px 0;
+      background: #fafbfc;
+    }
+
+    .chapter-group.open > .chapter-body {
+      display: block;
+    }
+
+    .subchapter-group {
+      margin: 2px 0;
+    }
+
+    .subchapter-btn {
+      width: 100%;
+      border: none;
+      background: transparent;
+      text-align: left;
+      padding: 7px 16px 7px 26px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      color: #475569;
+    }
+
+    .subchapter-btn:hover {
+      background: #eef2f6;
+      color: var(--text-main);
+    }
+
+    .subchapter-count {
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .subchapter-body {
+      display: none;
+      padding: 2px 0 4px 0;
+    }
+
+    .subchapter-group.open > .subchapter-body {
+      display: block;
+    }
+
+    .lesson-item {
+      width: 100%;
+      border: none;
+      border-left: 3px solid transparent;
+      background: transparent;
+      text-align: left;
+      padding: 7px 14px 7px 34px;
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      cursor: pointer;
+      font-family: inherit;
+      transition: background 0.12s ease;
+    }
+
+    .lesson-item:hover {
+      background: var(--bg-hover);
+    }
+
+    .lesson-item.active {
+      background: var(--bg-active);
+      border-left-color: var(--coursera-blue);
+    }
+
+    .status-dot {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      border: 1.5px solid #94a3b8;
+      background: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+      transition: all 0.15s ease;
+    }
+
+    .status-dot:hover {
+      border-color: var(--coursera-blue);
+      transform: scale(1.06);
+    }
+
+    .lesson-item.active .status-dot:not(.read) {
+      border-color: var(--coursera-blue);
+      box-shadow: inset 0 0 0 3px #ffffff;
+      background: var(--coursera-blue);
+    }
+
+    .status-dot.read {
+      background: var(--complete-green);
+      border-color: var(--complete-green);
+      color: #ffffff;
+    }
+
+    .lesson-title-wrap {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .lesson-title {
+      font-size: 12.5px;
+      line-height: 1.38;
+      color: #334155;
+      display: block;
+    }
+
+    .lesson-item.active .lesson-title {
+      font-weight: 600;
+      color: var(--coursera-blue);
+    }
+
+    .lesson-item.read .lesson-title {
+      color: #475569;
+    }
+
+    .triple-tag {
+      display: inline-block;
+      margin-top: 2px;
+      padding: 0 5px;
+      border-radius: 4px;
+      font-size: 10px;
+      font-weight: 600;
+      background: var(--triple-bg);
+      color: var(--triple-text);
+    }
+
+    .sidebar-footer {
+      padding: 10px 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      background: var(--bg-subtle);
+    }
+
+    .reset-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 11.5px;
+      cursor: pointer;
+      text-decoration: underline;
+      padding: 2px 4px;
+      font-family: inherit;
+    }
+
+    .reset-btn:hover {
+      color: #dc2626;
+    }
+
+    /* ---------------- Main Reading Workspace ---------------- */
+    .workspace {
+      flex: 1;
+      min-width: 0;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      background: var(--bg-app);
+    }
+
+    .topbar {
+      height: 54px;
+      min-height: 54px;
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border);
+      padding: 0 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .topbar-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .icon-btn {
+      border: 1px solid var(--border-strong);
+      background: #ffffff;
+      color: var(--text-main);
+      border-radius: 6px;
+      padding: 6px 10px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: inherit;
+      white-space: nowrap;
+    }
+
+    .icon-btn:hover {
+      background: var(--bg-hover);
+    }
+
+    .breadcrumb {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .breadcrumb strong {
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .btn-status {
+      border: 1px solid var(--border-strong);
+      background: #ffffff;
+      color: var(--text-main);
+      border-radius: 6px;
+      padding: 6px 11px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: inherit;
+    }
+
+    .btn-status.is-read {
+      background: var(--complete-bg);
+      border-color: #86efac;
+      color: var(--complete-green);
+    }
+
+    .btn-pdf {
+      border: 1px solid var(--border-strong);
+      background: #ffffff;
+      color: var(--text-main);
+      border-radius: 6px;
+      padding: 6px 10px;
+      font-size: 12.5px;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .btn-pdf:hover {
+      background: var(--bg-hover);
+    }
+
+    .reader-scroll {
+      flex: 1;
+      overflow-y: auto;
+      padding: 28px 34px 56px 34px;
+      scroll-behavior: smooth;
+    }
+
+    .reader-container {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    /* Notes card container: clean 2 cm margins all around */
+    #lesson-sheet {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 2cm;
+      box-shadow: 0 1px 4px rgba(15, 23, 42, 0.04);
+      overflow-x: auto;
+    }
+
+    /* Bottom Coursera-style completion & Next bar */
+    .lesson-footer {
+      margin-top: 18px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.03);
+    }
+
+    .footer-nav-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn-secondary {
+      border: 1px solid var(--border-strong);
+      background: #ffffff;
+      color: var(--text-main);
+      border-radius: 6px;
+      padding: 9px 15px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .btn-secondary:hover:not(:disabled) {
+      background: var(--bg-hover);
+    }
+
+    .btn-secondary:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .btn-primary {
+      border: none;
+      background: var(--coursera-blue);
+      color: #ffffff;
+      border-radius: 6px;
+      padding: 10px 18px;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: background 0.14s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--coursera-blue-hover);
+    }
+
+    .btn-primary.completed-mode {
+      background: var(--complete-green);
+    }
+
+    .btn-primary.completed-mode:hover {
+      background: #166534;
+    }
+
+    .empty-search {
+      padding: 20px 18px;
+      font-size: 13px;
+      color: var(--text-muted);
+      text-align: center;
+    }
+
+    .completion-banner {
+      display: none;
+      margin-top: 14px;
+      padding: 14px 18px;
+      background: #f0fdf4;
+      border: 1px solid #86efac;
+      border-radius: 8px;
+      color: #166534;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    .completion-banner.visible {
+      display: block;
+    }
+
+    @media (max-width: 900px) {
+      .sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        box-shadow: 4px 0 18px rgba(15, 23, 42, 0.14);
+      }
+      #lesson-sheet {
+        padding: 20px 18px;
+      }
+      .breadcrumb {
+        display: none;
+      }
+    }
+  </style>
+  <style id="lesson-style"></style>
+  <style id="viewer-reading-polish">
+    #lesson-sheet {
+      padding: 2cm;
+      font-size: 10.5pt;
+      line-height: 1.72;
+    }
+    #lesson-sheet .page-wrap {
+      padding: 0;
+      margin: 0;
+      max-width: 100%;
+    }
+    #lesson-sheet h1 {
+      line-height: 1.32;
+      margin-bottom: 5pt;
+    }
+    #lesson-sheet h2 {
+      line-height: 1.38;
+      margin-bottom: 12pt;
+      padding-bottom: 6pt;
+    }
+    #lesson-sheet h3.subtopic-head,
+    #lesson-sheet h3 {
+      line-height: 1.42;
+      margin: 18pt 0 8pt 0;
+    }
+    #lesson-sheet .item {
+      margin: 0 0 10pt 0;
+    }
+    #lesson-sheet ul.item-points,
+    #lesson-sheet ul.sub-points,
+    #lesson-sheet ul.mrs-list,
+    #lesson-sheet .spec-intro {
+      font-size: 10.4pt;
+      line-height: 1.72;
+    }
+    #lesson-sheet ul.sub-points {
+      font-size: 10pt;
+      margin: 5pt 0 6pt 0;
+    }
+    #lesson-sheet ul.item-points > li {
+      margin-bottom: 8pt;
+    }
+    #lesson-sheet ul.sub-points > li {
+      margin-bottom: 5pt;
+    }
+    #lesson-sheet .item-diagram {
+      margin: 22pt 0 24pt 0;
+    }
+    #lesson-sheet .diagram-caption {
+      line-height: 1.5;
+      margin-top: 9pt;
+    }
+    #lesson-sheet table {
+      margin: 12pt 0 14pt 0;
+      line-height: 1.55;
+    }
+    @media (max-width: 900px) {
+      #lesson-sheet {
+        padding: 1.2cm;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell" id="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Course chapters and subchapters">
+      <div class="sidebar-header">
+        <div class="course-kicker">Edexcel IGCSE (4BI1)</div>
+        <h1 class="course-title">Biology Revision Notes</h1>
+        <div class="progress-row">
+          <span id="progress-text">0 / 77 notes read</span>
+          <span id="progress-pct">0%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <div class="search-wrap">
+          <input type="text" class="search-input" id="search-input" placeholder="Search chapter or topic (e.g. 5.19B, mitosis)..." />
+          <button type="button" class="search-clear" id="search-clear" title="Clear search">&times;</button>
+        </div>
+      </div>
+
+      <nav class="course-tree" id="course-tree"></nav>
+
+      <div class="sidebar-footer">
+        <span>Notes Edition · 5 Chapters</span>
+        <button type="button" class="reset-btn" id="reset-progress-btn">Reset progress</button>
+      </div>
+    </aside>
+
+    <main class="workspace">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" class="icon-btn" id="toggle-sidebar-btn" title="Toggle chapter panel">&#9776; Chapters</button>
+          <div class="breadcrumb" id="breadcrumb"></div>
+        </div>
+        <div class="topbar-actions">
+          <button type="button" class="btn-status" id="top-read-btn"></button>
+          <a class="btn-pdf" id="open-pdf-link" href="#" target="_blank" rel="noopener" title="Open standalone HTML page">Page &#8599;</a>
+          <button type="button" class="icon-btn" id="top-prev-btn" title="Previous subchapter">&lsaquo; Prev</button>
+          <button type="button" class="icon-btn" id="top-next-btn" title="Next subchapter">Next &rsaquo;</button>
+        </div>
+      </header>
+
+      <div class="reader-scroll" id="reader-scroll">
+        <div class="reader-container">
+          <div id="lesson-sheet"></div>
+          <div class="completion-banner" id="completion-banner">
+            Congratulations! You have read all 77 Biology specification notes (1.1 to 5.20B).
+          </div>
+          <div class="lesson-footer">
+            <button type="button" class="btn-secondary" id="footer-prev-btn">&larr; Previous</button>
+            <div class="footer-nav-group">
+              <button type="button" class="btn-status" id="footer-read-btn"></button>
+              <button type="button" class="btn-primary" id="footer-next-btn"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="course_data.js"></script>
+  <script>
+    (function () {
+      const course = window.EDEXCEL_BIOLOGY_COURSE;
+      if (!course || !Array.isArray(course.lessons)) {
+        document.getElementById("lesson-sheet").innerHTML = "<p>Could not load course_data.js.</p>";
+        return;
+      }
+
+      const lessons = course.lessons;
+      const STORAGE_READ = "edexcel_4bi1_notes_read_v1";
+      const STORAGE_LAST = "edexcel_4bi1_notes_last_v1";
+
+      function loadJSON(key, fallback) {
+        try {
+          const raw = localStorage.getItem(key);
+          return raw ? JSON.parse(raw) : fallback;
+        } catch (e) {
+          return fallback;
+        }
+      }
+
+      function saveJSON(key, val) {
+        try {
+          localStorage.setItem(key, JSON.stringify(val));
+        } catch (e) {}
+      }
+
+      let readMap = loadJSON(STORAGE_READ, {});
+      let currentIdx = 0;
+
+      // Resolve initial lesson from URL hash or localStorage
+      const hashMatch = window.location.hash.match(/lesson=([^&]+)/);
+      if (hashMatch) {
+        const targetId = decodeURIComponent(hashMatch[1]);
+        const found = lessons.findIndex((l) => l.id === targetId);
+        if (found >= 0) currentIdx = found;
+      } else {
+        const savedId = loadJSON(STORAGE_LAST, null);
+        if (savedId) {
+          const found = lessons.findIndex((l) => l.id === savedId);
+          if (found >= 0) currentIdx = found;
+        }
+      }
+
+      // Build chapter -> subchapter -> lesson hierarchy
+      const chapters = [];
+      const chapterMap = new Map();
+      for (const l of lessons) {
+        if (!chapterMap.has(l.chapterNum)) {
+          const ch = {
+            num: l.chapterNum,
+            title: l.chapterTitle,
+            subchapters: [],
+            subMap: new Map(),
+            lessons: [],
+          };
+          chapterMap.set(l.chapterNum, ch);
+          chapters.push(ch);
+        }
+        const ch = chapterMap.get(l.chapterNum);
+        ch.lessons.push(l);
+        if (!ch.subMap.has(l.subchapterTitle)) {
+          const sub = { title: l.subchapterTitle, lessons: [] };
+          ch.subMap.set(l.subchapterTitle, sub);
+          ch.subchapters.push(sub);
+        }
+        ch.subMap.get(l.subchapterTitle).lessons.push(l);
+      }
+
+      // Track open chapters & open subchapters
+      const openChapters = new Set([lessons[currentIdx].chapterNum]);
+      const openSubchapters = new Set([
+        lessons[currentIdx].chapterNum + "::" + lessons[currentIdx].subchapterTitle,
+      ]);
+
+      // Small helper for compact chapters (open all subchapters when chapter only has <= 4 subchapters)
+      function ensureActiveExpanded(lesson) {
+        openChapters.add(lesson.chapterNum);
+        const ch = chapterMap.get(lesson.chapterNum);
+        if (ch && ch.subchapters.length <= 4) {
+          for (const s of ch.subchapters) {
+            openSubchapters.add(lesson.chapterNum + "::" + s.title);
+          }
+        } else {
+          openSubchapters.add(lesson.chapterNum + "::" + lesson.subchapterTitle);
+        }
+      }
+      ensureActiveExpanded(lessons[currentIdx]);
+
+      let searchQuery = "";
+
+      const elTree = document.getElementById("course-tree");
+      const elProgressText = document.getElementById("progress-text");
+      const elProgressPct = document.getElementById("progress-pct");
+      const elProgressFill = document.getElementById("progress-fill");
+      const elBreadcrumb = document.getElementById("breadcrumb");
+      const elLessonStyle = document.getElementById("lesson-style");
+      const elLessonSheet = document.getElementById("lesson-sheet");
+      const elReaderScroll = document.getElementById("reader-scroll");
+      const elTopReadBtn = document.getElementById("top-read-btn");
+      const elFooterReadBtn = document.getElementById("footer-read-btn");
+      const elOpenPdfLink = document.getElementById("open-pdf-link");
+      const elTopPrevBtn = document.getElementById("top-prev-btn");
+      const elTopNextBtn = document.getElementById("top-next-btn");
+      const elFooterPrevBtn = document.getElementById("footer-prev-btn");
+      const elFooterNextBtn = document.getElementById("footer-next-btn");
+      const elCompletionBanner = document.getElementById("completion-banner");
+      const elSearchInput = document.getElementById("search-input");
+      const elSearchClear = document.getElementById("search-clear");
+      const elShell = document.getElementById("app-shell");
+
+      const checkSvg = '<svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="2 6.5 4.8 9.2 10 3"/></svg>';
+
+      function isRead(id) {
+        return Boolean(readMap[id]);
+      }
+
+      function toggleRead(id, forceState) {
+        const next = forceState !== undefined ? forceState : !isRead(id);
+        if (next) {
+          readMap[id] = true;
+        } else {
+          delete readMap[id];
+        }
+        saveJSON(STORAGE_READ, readMap);
+        updateProgressUI();
+        renderLessonStatusControls();
+        renderTree();
+      }
+
+      function updateProgressUI() {
+        const total = lessons.length;
+        const done = lessons.filter((l) => isRead(l.id)).length;
+        const pct = Math.round((done / total) * 100);
+        elProgressText.textContent = `${done} / ${total} notes read`;
+        elProgressPct.textContent = `${pct}%`;
+        elProgressFill.style.width = `${pct}%`;
+        elCompletionBanner.classList.toggle("visible", done === total);
+      }
+
+      function renderTree() {
+        const q = searchQuery.trim().toLowerCase();
+        const activeLesson = lessons[currentIdx];
+        elTree.innerHTML = "";
+        let totalVisible = 0;
+
+        for (const ch of chapters) {
+          const matchingSubchapters = [];
+          for (const sub of ch.subchapters) {
+            const matchedLessons = q
+              ? sub.lessons.filter(
+                  (l) =>
+                    l.title.toLowerCase().includes(q) ||
+                    sub.title.toLowerCase().includes(q) ||
+                    ch.title.toLowerCase().includes(q)
+                )
+              : sub.lessons;
+            if (matchedLessons.length > 0) {
+              matchingSubchapters.push({ title: sub.title, lessons: matchedLessons, fullLessons: sub.lessons });
+            }
+          }
+          if (matchingSubchapters.length === 0) continue;
+          totalVisible++;
+
+          const chReadCount = ch.lessons.filter((l) => isRead(l.id)).length;
+          const chDone = chReadCount === ch.lessons.length;
+          const chHasActive = activeLesson.chapterNum === ch.num;
+          const chIsOpen = q ? true : openChapters.has(ch.num);
+
+          const chEl = document.createElement("div");
+          chEl.className = "chapter-group" + (chIsOpen ? " open" : "");
+
+          const chBtn = document.createElement("button");
+          chBtn.type = "button";
+          chBtn.className = "chapter-btn" + (chHasActive ? " has-active" : "");
+          chBtn.innerHTML = `
+            <span class="chapter-badge ${chDone ? "done" : chHasActive ? "active" : ""}">
+              ${chDone ? checkSvg : ch.num}
+            </span>
+            <span class="chapter-meta">
+              <span class="chapter-name">${escapeHtml(ch.title.replace(/^Chapter \d+:\s*/, ""))}</span>
+              <span class="chapter-stats">${chReadCount}/${ch.lessons.length} subchapters read</span>
+            </span>
+            <span class="chev">&#9656;</span>
+          `;
+          chBtn.addEventListener("click", () => {
+            if (openChapters.has(ch.num)) {
+              openChapters.delete(ch.num);
+            } else {
+              openChapters.add(ch.num);
+              if (ch.subchapters.length <= 4) {
+                for (const s of ch.subchapters) openSubchapters.add(ch.num + "::" + s.title);
+              } else if (ch.subchapters.length > 0) {
+                // Ensure at least the active or first subchapter is expanded so user immediately sees lessons
+                const targetSub = chHasActive ? activeLesson.subchapterTitle : ch.subchapters[0].title;
+                openSubchapters.add(ch.num + "::" + targetSub);
+              }
+            }
+            renderTree();
+          });
+          chEl.appendChild(chBtn);
+
+          const chBody = document.createElement("div");
+          chBody.className = "chapter-body";
+
+          for (const sub of matchingSubchapters) {
+            const subKey = ch.num + "::" + sub.title;
+            const subIsOpen = q ? true : openSubchapters.has(subKey);
+            const subReadCount = sub.fullLessons.filter((l) => isRead(l.id)).length;
+
+            const subEl = document.createElement("div");
+            subEl.className = "subchapter-group" + (subIsOpen ? " open" : "");
+
+            const subBtn = document.createElement("button");
+            subBtn.type = "button";
+            subBtn.className = "subchapter-btn";
+            subBtn.innerHTML = `
+              <span>${escapeHtml(sub.title)}</span>
+              <span style="display:inline-flex;align-items:center;gap:6px;">
+                <span class="subchapter-count">${subReadCount}/${sub.fullLessons.length}</span>
+                <span class="chev" style="margin-top:0;">&#9656;</span>
+              </span>
+            `;
+            subBtn.addEventListener("click", () => {
+              if (openSubchapters.has(subKey)) {
+                openSubchapters.delete(subKey);
+              } else {
+                openSubchapters.add(subKey);
+              }
+              renderTree();
+            });
+            subEl.appendChild(subBtn);
+
+            const subBody = document.createElement("div");
+            subBody.className = "subchapter-body";
+
+            for (const lesson of sub.lessons) {
+              const lessonRead = isRead(lesson.id);
+              const lessonActive = lesson.index === currentIdx;
+
+              const itemBtn = document.createElement("button");
+              itemBtn.type = "button";
+              itemBtn.className =
+                "lesson-item" +
+                (lessonActive ? " active" : "") +
+                (lessonRead ? " read" : "");
+              itemBtn.dataset.index = lesson.index;
+
+              const dot = document.createElement("span");
+              dot.className = "status-dot" + (lessonRead ? " read" : "");
+              dot.title = lessonRead ? "Marked as read (click to unmark)" : "Mark as read";
+              dot.innerHTML = lessonRead ? checkSvg : "";
+              dot.addEventListener("click", (ev) => {
+                ev.stopPropagation();
+                toggleRead(lesson.id);
+              });
+
+              const titleWrap = document.createElement("span");
+              titleWrap.className = "lesson-title-wrap";
+              titleWrap.innerHTML = `<span class="lesson-title">${escapeHtml(lesson.title)}</span>` +
+                (lesson.triple ? `<span class="triple-tag">Includes 2B Triple</span>` : "");
+
+              itemBtn.appendChild(dot);
+              itemBtn.appendChild(titleWrap);
+              itemBtn.addEventListener("click", () => {
+                selectLesson(lesson.index);
+                if (window.innerWidth <= 900) {
+                  elShell.classList.add("sidebar-collapsed");
+                }
+              });
+
+              subBody.appendChild(itemBtn);
+            }
+
+            subEl.appendChild(subBody);
+            chBody.appendChild(subEl);
+          }
+
+          chEl.appendChild(chBody);
+          elTree.appendChild(chEl);
+        }
+
+        if (totalVisible === 0) {
+          elTree.innerHTML = `<div class="empty-search">No topics matched "${escapeHtml(searchQuery)}".</div>`;
+        }
+      }
+
+      function renderLessonStatusControls() {
+        const l = lessons[currentIdx];
+        const read = isRead(l.id);
+
+        elTopReadBtn.className = "btn-status" + (read ? " is-read" : "");
+        elTopReadBtn.innerHTML = read ? `${checkSvg} Read` : `&#9675; Mark as read`;
+
+        elFooterReadBtn.className = "btn-status" + (read ? " is-read" : "");
+        elFooterReadBtn.innerHTML = read ? `${checkSvg} Marked as read` : `&#9675; Mark as read`;
+
+        const hasPrev = currentIdx > 0;
+        const hasNext = currentIdx < lessons.length - 1;
+
+        elTopPrevBtn.disabled = !hasPrev;
+        elFooterPrevBtn.disabled = !hasPrev;
+        elTopNextBtn.disabled = !hasNext;
+
+        if (hasPrev) {
+          const prevTitle = shortLabel(lessons[currentIdx - 1].title, 26);
+          elFooterPrevBtn.textContent = `← Prev: ${prevTitle}`;
+        } else {
+          elFooterPrevBtn.textContent = "← Start of Course";
+        }
+
+        if (hasNext) {
+          const nxt = lessons[currentIdx + 1];
+          const crossesChapter = nxt.chapterNum !== l.chapterNum;
+          const prefix = crossesChapter ? `Next Ch ${nxt.chapterNum}: ` : "Next: ";
+          const ctaAction = read ? prefix : `Mark Read & ${prefix}`;
+          elFooterNextBtn.className = "btn-primary" + (read ? " completed-mode" : "");
+          elFooterNextBtn.innerHTML = `${escapeHtml(ctaAction)}${escapeHtml(shortLabel(nxt.title, 28))} &rarr;`;
+          elFooterNextBtn.disabled = false;
+        } else {
+          elFooterNextBtn.className = "btn-primary completed-mode";
+          elFooterNextBtn.innerHTML = read ? `${checkSvg} Course Completed!` : `${checkSvg} Mark Final Lesson Read`;
+          elFooterNextBtn.disabled = false;
+        }
+      }
+
+      function selectLesson(idx, scrollToTop = true) {
+        if (idx < 0 || idx >= lessons.length) return;
+        currentIdx = idx;
+        const l = lessons[currentIdx];
+
+        ensureActiveExpanded(l);
+        saveJSON(STORAGE_LAST, l.id);
+        if (window.location.hash !== `#lesson=${encodeURIComponent(l.id)}`) {
+          history.replaceState(null, "", `#lesson=${encodeURIComponent(l.id)}`);
+        }
+
+        elBreadcrumb.innerHTML = `Chapter ${l.chapterNum} &rsaquo; ${escapeHtml(l.subchapterTitle)} &rsaquo; <strong>${escapeHtml(l.title)}</strong>`;
+        elOpenPdfLink.href = l.pdf;
+
+        elLessonStyle.textContent = l.css || "";
+        elLessonSheet.innerHTML = l.html || "";
+
+        if (scrollToTop) {
+          elReaderScroll.scrollTop = 0;
+        }
+
+        updateProgressUI();
+        renderLessonStatusControls();
+        renderTree();
+
+        // Scroll active lesson into view in sidebar cleanly
+        const activeBtn = elTree.querySelector(`.lesson-item[data-index="${currentIdx}"]`);
+        if (activeBtn) {
+          activeBtn.scrollIntoView({ block: "nearest" });
+        }
+      }
+
+      function shortLabel(txt, maxLen = 30) {
+        return txt.length > maxLen ? txt.slice(0, maxLen - 2) + "..." : txt;
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      // Wire controls
+      document.getElementById("toggle-sidebar-btn").addEventListener("click", () => {
+        elShell.classList.toggle("sidebar-collapsed");
+      });
+
+      elTopReadBtn.addEventListener("click", () => toggleRead(lessons[currentIdx].id));
+      elFooterReadBtn.addEventListener("click", () => toggleRead(lessons[currentIdx].id));
+
+      elTopPrevBtn.addEventListener("click", () => selectLesson(currentIdx - 1));
+      elFooterPrevBtn.addEventListener("click", () => selectLesson(currentIdx - 1));
+
+      elTopNextBtn.addEventListener("click", () => {
+        if (currentIdx < lessons.length - 1) selectLesson(currentIdx + 1);
+      });
+
+      elFooterNextBtn.addEventListener("click", () => {
+        const l = lessons[currentIdx];
+        if (!isRead(l.id)) {
+          readMap[l.id] = true;
+          saveJSON(STORAGE_READ, readMap);
+        }
+        if (currentIdx < lessons.length - 1) {
+          selectLesson(currentIdx + 1);
+        } else {
+          updateProgressUI();
+          renderLessonStatusControls();
+          renderTree();
+        }
+      });
+
+      elSearchInput.addEventListener("input", () => {
+        searchQuery = elSearchInput.value;
+        elSearchClear.classList.toggle("visible", searchQuery.length > 0);
+        renderTree();
+      });
+
+      elSearchClear.addEventListener("click", () => {
+        searchQuery = "";
+        elSearchInput.value = "";
+        elSearchClear.classList.remove("visible");
+        renderTree();
+      });
+
+      document.getElementById("reset-progress-btn").addEventListener("click", () => {
+        readMap = {};
+        saveJSON(STORAGE_READ, readMap);
+        updateProgressUI();
+        renderLessonStatusControls();
+        renderTree();
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.altKey && e.key === "ArrowRight" && currentIdx < lessons.length - 1) {
+          selectLesson(currentIdx + 1);
+        } else if (e.altKey && e.key === "ArrowLeft" && currentIdx > 0) {
+          selectLesson(currentIdx - 1);
+        }
+      });
+
+      if (window.innerWidth <= 900) {
+        elShell.classList.add("sidebar-collapsed");
+      }
+
+      selectLesson(currentIdx);
+    })();
+  </script>
+</body>
+</html>

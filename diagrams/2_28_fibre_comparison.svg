@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="460" height="108" viewBox="0 0 460 108">
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <!-- Left panel: High-fibre diet -->
+    <text x="112" y="13" text-anchor="middle" font-size="9.0" font-weight="700" fill="#231f20">High dietary fibre</text>
+    <text x="112" y="23.5" text-anchor="middle" font-size="7.3" fill="#58595b">(easy grip, effective peristalsis)</text>
+
+    <path d="M24 38 C52 38 66 44 80 44 C94 44 102 33 128 33 C154 33 166 38 202 38" fill="none" stroke="#231f20" stroke-width="1.2"/>
+    <path d="M24 64 C52 64 66 58 80 58 C94 58 102 69 128 69 C154 69 166 64 202 64" fill="none" stroke="#231f20" stroke-width="1.2"/>
+    <ellipse cx="128" cy="51" rx="22" ry="12.5" fill="#dcfce7" stroke="#166534" stroke-width="0.95"/>
+    <text x="128" y="53.5" text-anchor="middle" font-size="7.3" font-weight="700" fill="#231f20">Soft bulk</text>
+    <path d="M156 51 L188 51" stroke="#15803d" stroke-width="1.6"/>
+    <polygon points="186,47.5 186,54.5 193,51" fill="#15803d"/>
+
+    <text x="112" y="84" text-anchor="middle" font-size="7.4" font-weight="700" fill="#231f20">Muscles grip &amp; push waste easily</text>
+    <text x="112" y="95" text-anchor="middle" font-size="7.1" fill="#58595b">Rapid transit · prevents constipation</text>
+
+    <!-- Subtle divider -->
+    <line x1="230" y1="8" x2="230" y2="100" stroke="#cbd5e1" stroke-width="0.9"/>
+
+    <!-- Right panel: Low-fibre diet -->
+    <text x="348" y="13" text-anchor="middle" font-size="9.0" font-weight="700" fill="#231f20">Low dietary fibre</text>
+    <text x="348" y="23.5" text-anchor="middle" font-size="7.3" fill="#58595b">(poor grip, slow peristalsis)</text>
+
+    <path d="M260 39 L438 39" fill="none" stroke="#231f20" stroke-width="1.2"/>
+    <path d="M260 63 L438 63" fill="none" stroke="#231f20" stroke-width="1.2"/>
+    <ellipse cx="342" cy="51" rx="11" ry="6.5" fill="#fef3c7" stroke="#92400e" stroke-width="0.95"/>
+    <text x="342" y="53.3" text-anchor="middle" font-size="6.4" font-weight="700" fill="#231f20">Small</text>
+    <path d="M362 51 L377 51" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="2,2"/>
+    <polygon points="375,48.2 375,53.8 381,51" fill="#b91c1c"/>
+
+    <text x="348" y="84" text-anchor="middle" font-size="7.4" font-weight="700" fill="#231f20">Too little bulk for wall muscles to push</text>
+    <text x="348" y="95" text-anchor="middle" font-size="7.1" fill="#58595b">Dry, hard waste builds up (constipation)</text>
+  </g>
+</svg>

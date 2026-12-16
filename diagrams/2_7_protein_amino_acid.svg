@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="184" height="212" viewBox="404 6 184 212">
+  <text x="496" y="20" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#231f20">Protein unit (Amino acid)</text>
+  <text x="496" y="34" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#58595b">C, H, O, and Nitrogen (N)</text>
+
+  <circle cx="448" cy="116" r="11" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.2"/>
+
+  <line x1="480" y1="116" x2="461" y2="116" stroke="#231f20" stroke-width="1.3"/>
+  <line x1="439" y1="108" x2="427" y2="93" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="439" y1="124" x2="427" y2="139" stroke="#231f20" stroke-width="1.2"/>
+
+  <line x1="488" y1="108" x2="488" y2="87" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="488" y1="124" x2="488" y2="146" stroke="#231f20" stroke-width="1.2"/>
+
+  <line x1="496" y1="116" x2="520" y2="116" stroke="#231f20" stroke-width="1.3"/>
+  <line x1="526.2" y1="108" x2="526.2" y2="87" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="529.8" y1="108" x2="529.8" y2="87" stroke="#231f20" stroke-width="1.2"/>
+  <line x1="534" y1="123" x2="548" y2="137" stroke="#231f20" stroke-width="1.2"/>
+
+  <text x="422" y="90" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#58595b">H</text>
+  <text x="422" y="149" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#58595b">H</text>
+  <text x="448" y="120" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1d4ed8">N</text>
+
+  <text x="488" y="120" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#231f20">C</text>
+  <text x="488" y="82" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#58595b">H</text>
+  <text x="488" y="158" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#231f20">R</text>
+  <text x="488" y="170" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#58595b">(side chain)</text>
+
+  <text x="528" y="120" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#231f20">C</text>
+  <text x="528" y="82" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#c0392b">O</text>
+  <text x="559" y="147" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#c0392b">O<tspan fill="#58595b" font-weight="600">H</tspan></text>
+
+  <text x="496" y="210" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#1d4ed8">Nitrogen (N) present in amine group</text>
+</svg>

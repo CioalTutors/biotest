@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 142" width="100%" font-family="'Segoe UI', Arial, sans-serif"><g>
+  <line x1="58" y1="16" x2="58" y2="112" stroke="#231f20" stroke-width="1.1" />
+  <line x1="58" y1="112" x2="412" y2="112" stroke="#231f20" stroke-width="1.1" />
+  <text x="20" y="64" font-size="7.0" font-weight="700" fill="#231f20" text-anchor="middle" transform="rotate(-90 20 64)">Relative concentration</text>
+  <text x="235" y="128" font-size="7.2" font-weight="700" fill="#231f20" text-anchor="middle">Distance downstream along river →</text>
+
+  <line x1="128" y1="18" x2="128" y2="112" stroke="#58595b" stroke-width="0.9" stroke-dasharray="3,2" />
+  <path d="M128,112 L128,119" stroke="#231f20" stroke-width="0.9" />
+  <text x="128" y="137" font-size="6.8" font-weight="700" fill="#231f20" text-anchor="middle">Sewage outfall enters</text>
+
+  <path d="M62,102 L128,102 C142,102 152,32 178,32 C210,32 252,92 330,100 L405,101" fill="none" stroke="#d97706" stroke-width="1.8" />
+  <path d="M62,28 L128,28 C142,28 152,96 184,96 C235,96 285,36 355,30 L405,29" fill="none" stroke="#2563eb" stroke-width="1.9" />
+
+  <text x="93" y="23" font-size="6.6" font-weight="700" fill="#231f20" text-anchor="middle">Clean water</text>
+  <text x="93" y="38" font-size="6.2" fill="#58595b" text-anchor="middle">(high O₂)</text>
+
+  <text x="220" y="26" font-size="6.8" font-weight="700" fill="#231f20" text-anchor="start">Aerobic decomposer bacteria</text>
+  <text x="220" y="34.5" font-size="6.2" fill="#58595b" text-anchor="start">multiply &amp; respire using O₂</text>
+
+  <text x="200" y="105.5" font-size="6.7" font-weight="700" fill="#231f20" text-anchor="middle">Low dissolved O₂: fish die</text>
+
+  <text x="366" y="22" font-size="6.7" font-weight="700" fill="#231f20" text-anchor="middle">O₂ recovers</text>
+  <text x="366" y="42" font-size="6.1" fill="#58595b" text-anchor="middle">Sewage broken down</text>
+</g></svg>

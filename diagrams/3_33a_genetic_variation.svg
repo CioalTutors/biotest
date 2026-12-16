@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 82" width="100%" font-family="'Segoe UI', Arial, sans-serif"><g>
+  <text x="114" y="12" font-size="7.2" font-weight="700" fill="#231f20" text-anchor="middle">Discontinuous Variation: ABO Blood Group</text>
+  <line x1="42" y1="18" x2="42" y2="63" stroke="#231f20" stroke-width="0.9" />
+  <line x1="42" y1="63" x2="188" y2="63" stroke="#231f20" stroke-width="0.9" />
+  <text x="31" y="41" font-size="6.0" fill="#58595b" text-anchor="middle" transform="rotate(-90 31 41)">Frequency</text>
+  <rect x="54" y="29" width="20" height="34" fill="#fca5a5" stroke="#231f20" stroke-width="0.75" />
+  <rect x="84" y="48" width="20" height="15" fill="#93c5fd" stroke="#231f20" stroke-width="0.75" />
+  <rect x="114" y="54" width="20" height="9" fill="#fde047" stroke="#231f20" stroke-width="0.75" />
+  <rect x="144" y="24" width="20" height="39" fill="#86efac" stroke="#231f20" stroke-width="0.75" />
+  <text x="64" y="74" font-size="6.4" font-weight="700" fill="#231f20" text-anchor="middle">A</text>
+  <text x="94" y="74" font-size="6.4" font-weight="700" fill="#231f20" text-anchor="middle">B</text>
+  <text x="124" y="74" font-size="6.4" font-weight="700" fill="#231f20" text-anchor="middle">AB</text>
+  <text x="154" y="74" font-size="6.4" font-weight="700" fill="#231f20" text-anchor="middle">O</text>
+</g></svg>

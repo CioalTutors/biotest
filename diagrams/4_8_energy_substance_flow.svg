@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 146" width="100%" font-family="'Segoe UI', Arial, sans-serif"><g>
+  <defs>
+    <marker id="arr48" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4.8" markerHeight="4.8" orient="auto">
+      <path d="M0,1 L8,4 L0,7 Z" fill="#231f20" />
+    </marker>
+    <marker id="arrHeat" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4.8" markerHeight="4.8" orient="auto">
+      <path d="M0,1 L8,4 L0,7 Z" fill="#ea580c" />
+    </marker>
+  </defs>
+
+  
+  <circle cx="24" cy="57" r="10" fill="#fde047" stroke="#231f20" stroke-width="0.8" />
+  <text x="24" y="75" font-size="6.0" font-weight="700" fill="#231f20" text-anchor="middle">Sun</text>
+  <line x1="36" y1="57" x2="66" y2="57" stroke="#231f20" stroke-width="1.0" marker-end="url(#arr48)" />
+  <text x="51" y="51" font-size="5.2" fill="#58595b" text-anchor="middle">Light</text>
+
+  
+  <rect x="69" y="43" width="60" height="28" rx="3" fill="#dcfce7" stroke="#231f20" stroke-width="0.9" />
+  <text x="99" y="55" font-size="6.3" font-weight="700" fill="#231f20" text-anchor="middle">Producers</text>
+  <text x="99" y="65" font-size="5.5" fill="#58595b" text-anchor="middle">(green plants)</text>
+
+  <line x1="131" y1="57" x2="162" y2="57" stroke="#231f20" stroke-width="1.0" marker-end="url(#arr48)" />
+  <text x="146" y="51" font-size="5.2" fill="#58595b" text-anchor="middle">~10%</text>
+
+  <rect x="165" y="43" width="66" height="28" rx="3" fill="#fef9c3" stroke="#231f20" stroke-width="0.9" />
+  <text x="198" y="55" font-size="6.3" font-weight="700" fill="#231f20" text-anchor="middle">Herbivores</text>
+  <text x="198" y="65" font-size="5.4" fill="#58595b" text-anchor="middle">(primary consumers)</text>
+
+  <line x1="233" y1="57" x2="264" y2="57" stroke="#231f20" stroke-width="1.0" marker-end="url(#arr48)" />
+  <text x="248" y="51" font-size="5.2" fill="#58595b" text-anchor="middle">~10%</text>
+
+  <rect x="267" y="43" width="68" height="28" rx="3" fill="#dbeafe" stroke="#231f20" stroke-width="0.9" />
+  <text x="301" y="55" font-size="6.3" font-weight="700" fill="#231f20" text-anchor="middle">Carnivores</text>
+  <text x="301" y="65" font-size="5.3" fill="#58595b" text-anchor="middle">(secondary/tertiary)</text>
+
+  
+  <line x1="99" y1="42" x2="119" y2="21" stroke="#ea580c" stroke-width="1.0" marker-end="url(#arrHeat)" />
+  <line x1="198" y1="42" x2="218" y2="21" stroke="#ea580c" stroke-width="1.0" marker-end="url(#arrHeat)" />
+  <line x1="301" y1="42" x2="321" y2="21" stroke="#ea580c" stroke-width="1.0" marker-end="url(#arrHeat)" />
+  <text x="208" y="13" font-size="6.0" font-weight="700" fill="#58595b" text-anchor="middle">Heat lost to surroundings via respiration (all levels)</text>
+
+  
+  <rect x="163" y="102" width="70" height="24" rx="3" fill="#f1f5f9" stroke="#231f20" stroke-width="0.9" />
+  <text x="198" y="116" font-size="6.3" font-weight="700" fill="#231f20" text-anchor="middle">Decomposers</text>
+
+  <line x1="99" y1="72" x2="161" y2="110" stroke="#231f20" stroke-width="0.85" marker-end="url(#arr48)" />
+  <line x1="198" y1="72" x2="198" y2="100" stroke="#231f20" stroke-width="0.85" marker-end="url(#arr48)" />
+  <line x1="301" y1="72" x2="235" y2="110" stroke="#231f20" stroke-width="0.85" marker-end="url(#arr48)" />
+  <text x="275" y="96" font-size="5.4" fill="#58595b" text-anchor="start">Dead matter,</text>
+  <text x="275" y="103" font-size="5.4" fill="#58595b" text-anchor="start">faeces &amp; urine</text>
+
+  
+  <path d="M162,114 L92,114 L92,74" fill="none" stroke="#16a34a" stroke-width="0.9" stroke-dasharray="3,2" marker-end="url(#arr48)" />
+  <text x="108" y="124" font-size="5.3" font-weight="700" fill="#58595b" text-anchor="middle">Minerals to soil (CO₂ to air)</text>
+
+  <line x1="218" y1="127" x2="236" y2="140" stroke="#ea580c" stroke-width="1.0" marker-end="url(#arrHeat)" />
+  <text x="268" y="142" font-size="5.5" fill="#58595b">Heat (respiration)</text>
+</g></svg>

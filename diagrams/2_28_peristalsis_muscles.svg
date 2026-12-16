@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="460" height="162" viewBox="0 0 460 162">
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <text x="230" y="13" text-anchor="middle" font-size="9.5" font-weight="700" fill="#231f20">Action of circular and longitudinal muscles during peristalsis</text>
+
+    <!-- Outer gut wall (longitudinal muscle layer - outer band) -->
+    <path d="M24 52 C74 52 96 63 132 63 C168 63 190 42 248 42 C306 42 328 52 430 52 L430 60 C328 60 306 50 248 50 C190 50 168 71 132 71 C96 71 74 60 24 60 Z" fill="#fecaca" stroke="#991b1b" stroke-width="0.9"/>
+    <path d="M24 112 C74 112 96 101 132 101 C168 101 190 122 248 122 C306 122 328 112 430 112 L430 104 C328 104 306 114 248 114 C190 114 168 93 132 93 C96 93 74 104 24 104 Z" fill="#fecaca" stroke="#991b1b" stroke-width="0.9"/>
+
+    <!-- Inner gut wall (circular muscle layer - inner band) -->
+    <path d="M24 60 C74 60 96 71 132 71 C168 71 190 50 248 50 C306 50 328 60 430 60 L430 66 C328 66 306 56 248 56 C190 56 168 77 132 77 C96 77 74 66 24 66 Z" fill="#fed7aa" stroke="#9a3412" stroke-width="0.8"/>
+    <path d="M24 104 C74 104 96 93 132 93 C168 93 190 114 248 114 C306 114 328 104 430 104 L430 98 C328 98 306 108 248 108 C190 108 168 87 132 87 C96 87 74 98 24 98 Z" fill="#fed7aa" stroke="#9a3412" stroke-width="0.8"/>
+
+    <!-- Food bolus inside lumen -->
+    <ellipse cx="248" cy="82" rx="44" ry="20" fill="#fef08a" stroke="#a16207" stroke-width="1.05"/>
+    <text x="248" y="85" text-anchor="middle" font-size="8.6" font-weight="700" fill="#231f20">Food bolus</text>
+
+    <!-- Contraction squeeze arrows behind bolus -->
+    <path d="M132 45 L132 61 M132 119 L132 103" stroke="#b91c1c" stroke-width="1.5" stroke-linecap="round"/>
+    <polygon points="129,59 135,59 132,65" fill="#b91c1c"/>
+    <polygon points="129,105 135,105 132,99" fill="#b91c1c"/>
+
+    <!-- Forward movement arrow in lumen -->
+    <path d="M304 82 L396 82" stroke="#15803d" stroke-width="2.0"/>
+    <polygon points="393,78 393,86 403,82" fill="#15803d"/>
+    <text x="352" y="75" text-anchor="middle" font-size="7.4" font-weight="700" fill="#231f20">Direction of movement</text>
+
+    <!-- Muscle layer callouts (zero crossing, crisp separation) -->
+    <line x1="296" y1="46.5" x2="322" y2="29" stroke="#231f20" stroke-width="0.65"/>
+    <text x="325" y="31" font-size="7.4" fill="#231f20">Longitudinal muscle (outer)</text>
+
+    <line x1="358" y1="63" x2="368" y2="44" stroke="#231f20" stroke-width="0.65"/>
+    <text x="371" y="46" font-size="7.4" fill="#231f20">Circular muscle (inner)</text>
+
+    <!-- Behind bolus callout (top left) -->
+    <text x="132" y="29" text-anchor="middle" font-size="7.6" font-weight="700" fill="#231f20">Behind bolus (lumen narrows)</text>
+    <text x="132" y="39" text-anchor="middle" font-size="7.1" fill="#58595b">Circular contract · Longitudinal relax</text>
+
+    <!-- Bottom annotations (cleanly separated left vs right) -->
+    <text x="132" y="136" text-anchor="middle" font-size="7.3" font-weight="700" fill="#231f20">Wave of contraction</text>
+    <text x="132" y="146" text-anchor="middle" font-size="7.0" fill="#58595b">Squeezes food forward</text>
+
+    <text x="348" y="136" text-anchor="middle" font-size="7.3" font-weight="700" fill="#231f20">Ahead of bolus (lumen widens)</text>
+    <text x="348" y="146" text-anchor="middle" font-size="7.0" fill="#58595b">Circular relax · Longitudinal contract</text>
+  </g>
+</svg>
