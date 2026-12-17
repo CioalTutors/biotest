@@ -10,13 +10,13 @@
       --bg-surface: #ffffff;
       --bg-subtle: #f8fafc;
       --bg-hover: #f1f5f9;
-      --bg-active: #eef4ff;
+      --bg-active: #ecfdf5;
       --border: #e2e8f0;
       --border-strong: #cbd5e1;
       --text-main: #1e293b;
       --text-muted: #64748b;
-      --coursera-blue: #0056d2;
-      --coursera-blue-hover: #00419e;
+      --coursera-blue: #15803d;
+      --coursera-blue-hover: #166534;
       --complete-green: #15803d;
       --complete-bg: #dcfce7;
       --triple-bg: #f3e8ff;
@@ -106,7 +106,7 @@
     .progress-fill {
       height: 100%;
       width: 0%;
-      background: linear-gradient(90deg, #0056d2, #16a34a);
+      background: linear-gradient(90deg, #15803d, #22c55e);
       border-radius: 999px;
       transition: width 0.28s ease;
     }
@@ -181,7 +181,7 @@
     }
 
     .chapter-btn.has-active {
-      background: #f8fbff;
+      background: #f4fbf6;
     }
 
     .chapter-badge {
@@ -414,7 +414,7 @@
       height: 100%;
       display: flex;
       flex-direction: column;
-      background: var(--bg-app);
+      background: #ffffff;
     }
 
     .topbar {
@@ -518,38 +518,69 @@
     .reader-scroll {
       flex: 1;
       overflow-y: auto;
-      padding: 28px 34px 56px 34px;
+      padding: 28px 48px 56px 48px;
       scroll-behavior: smooth;
+      background: #ffffff;
     }
 
     .reader-container {
-      max-width: 920px;
+      max-width: 1080px;
       margin: 0 auto;
     }
 
-    /* Notes card container: clean 2 cm margins all around */
+    /* Native seamless web reading canvas */
     #lesson-sheet {
-      background: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 2cm;
-      box-shadow: 0 1px 4px rgba(15, 23, 42, 0.04);
+      background: transparent;
+      border: none;
+      border-radius: 0;
+      padding: 0;
+      box-shadow: none;
       overflow-x: auto;
+    }
+
+    /* Inline per-spec Practice Questions bar between/at end of spec sections */
+    .inline-practice-bar {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      margin: 14pt 0 22pt 0;
+      padding-top: 8pt;
+      border-top: 1px dashed #cbd5e1;
+    }
+    .btn-inline-practice {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid #86efac;
+      background: #f0fdf4;
+      color: var(--coursera-blue);
+      font-size: 12.5px;
+      font-weight: 700;
+      text-decoration: none;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn-inline-practice:hover {
+      background: #dcfce7;
+      border-color: var(--coursera-blue);
     }
 
     /* Bottom Coursera-style completion & Next bar */
     .lesson-footer {
-      margin-top: 18px;
-      background: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 16px 22px;
+      margin-top: 28px;
+      background: transparent;
+      border: none;
+      border-top: 1px solid var(--border);
+      border-radius: 0;
+      padding: 18px 0 4px 0;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 12px;
-      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.03);
+      box-shadow: none;
     }
 
     .footer-nav-group {
@@ -639,8 +670,11 @@
         bottom: 0;
         box-shadow: 4px 0 18px rgba(15, 23, 42, 0.14);
       }
+      .reader-scroll {
+        padding: 18px 18px 40px 18px;
+      }
       #lesson-sheet {
-        padding: 20px 18px;
+        padding: 0;
       }
       .breadcrumb {
         display: none;
@@ -650,41 +684,49 @@
   <style id="lesson-style"></style>
   <style id="viewer-reading-polish">
     #lesson-sheet {
-      padding: 2cm;
-      font-size: 10.5pt;
-      line-height: 1.72;
+      padding: 0;
+      font-size: 10.8pt;
+      line-height: 2;
+    }
+    #lesson-sheet .running-head {
+      display: none;
     }
     #lesson-sheet .page-wrap {
       padding: 0;
       margin: 0;
       max-width: 100%;
+      background: transparent;
+      box-shadow: none;
     }
     #lesson-sheet h1 {
-      line-height: 1.32;
+      line-height: 1.45;
       margin-bottom: 5pt;
     }
     #lesson-sheet h2 {
-      line-height: 1.38;
-      margin-bottom: 12pt;
+      line-height: 1.5;
+      margin-bottom: 14pt;
       padding-bottom: 6pt;
     }
     #lesson-sheet h3.subtopic-head,
     #lesson-sheet h3 {
-      line-height: 1.42;
-      margin: 18pt 0 8pt 0;
+      line-height: 1.55;
+      margin: 20pt 0 8pt 0;
     }
     #lesson-sheet .item {
       margin: 0 0 10pt 0;
+      line-height: 2;
     }
+    #lesson-sheet p,
+    #lesson-sheet li,
     #lesson-sheet ul.item-points,
     #lesson-sheet ul.sub-points,
     #lesson-sheet ul.mrs-list,
     #lesson-sheet .spec-intro {
-      font-size: 10.4pt;
-      line-height: 1.72;
+      font-size: 10.6pt;
+      line-height: 2;
     }
     #lesson-sheet ul.sub-points {
-      font-size: 10pt;
+      font-size: 10.2pt;
       margin: 5pt 0 6pt 0;
     }
     #lesson-sheet ul.item-points > li {
@@ -697,16 +739,16 @@
       margin: 22pt 0 24pt 0;
     }
     #lesson-sheet .diagram-caption {
-      line-height: 1.5;
+      line-height: 2;
       margin-top: 9pt;
     }
     #lesson-sheet table {
       margin: 12pt 0 14pt 0;
-      line-height: 1.55;
+      line-height: 2;
     }
     @media (max-width: 900px) {
       #lesson-sheet {
-        padding: 1.2cm;
+        padding: 0;
       }
     }
   </style>
@@ -745,6 +787,8 @@
           <div class="breadcrumb" id="breadcrumb"></div>
         </div>
         <div class="topbar-actions">
+          <a class="btn-pdf" href="past_papers/index.html" title="Practice Edexcel Past Papers">Past Papers</a>
+          <a class="btn-pdf" id="practice-topic-btn" href="past_papers/index.html#topic=1a" style="display:none;background:#f0fdf4;border-color:#86efac;color:#15803d;font-weight:700;" title="Practice topical past paper questions for this topic">Practice Topic Qs &rarr;</a>
           <button type="button" class="btn-status" id="top-read-btn"></button>
           <a class="btn-pdf" id="open-pdf-link" href="#" target="_blank" rel="noopener" title="Open standalone HTML page">Page &#8599;</a>
           <button type="button" class="icon-btn" id="top-prev-btn" title="Previous subchapter">&lsaquo; Prev</button>
@@ -803,6 +847,8 @@
 
       // Resolve initial lesson from URL hash or localStorage
       const hashMatch = window.location.hash.match(/lesson=([^&]+)/);
+      const hashSpecMatch = window.location.hash.match(/spec=([^&]+)/);
+      let initialSpecTarget = hashSpecMatch ? decodeURIComponent(hashSpecMatch[1]) : null;
       if (hashMatch) {
         const targetId = decodeURIComponent(hashMatch[1]);
         const found = lessons.findIndex((l) => l.id === targetId);
@@ -881,6 +927,126 @@
       const elSearchInput = document.getElementById("search-input");
       const elSearchClear = document.getElementById("search-clear");
       const elShell = document.getElementById("app-shell");
+      const elPracticeBtn = document.getElementById("practice-topic-btn");
+
+      const SPEC_ROUTE_MAP = [
+        [/^1\.1\b/, "1a&spec=1.1"],
+        [/^1\.2\b/, "1b&spec=1.2"],
+        [/^1\.3\b/, "1b&spec=1.3"],
+        [/^1\.4\b/, "1b&spec=1.4"],
+        [/^2\.1\b/, "2a&spec=2.1"],
+        [/^2\.[234]\b/, "2b&spec=2.2-2.4"],
+        [/^2\.[56]B?\b/, "2b&spec=2.5B-2.6B"],
+        [/^2\.[78]\b/, "2c&spec=2.7-2.8"],
+        [/^2\.9\b/, "2c&spec=2.9"],
+        [/^2\.1[0-4]B?\b/, "2c&spec=2.10-2.14B"],
+        [/^2\.15\b/, "2d&spec=2.15"],
+        [/^2\.1[67]\b/, "2d&spec=2.16-2.17"],
+        [/^2\.(1[89]|20)\b/, "2e&spec=2.18-2.20"],
+        [/^2\.21\b/, "2e&spec=2.21"],
+        [/^2\.22\b/, "2e&spec=2.22"],
+        [/^2\.23\b/, "2e&spec=2.23"],
+        [/^2\.2[456]\b/, "2e&spec=2.24-2.26"],
+        [/^2\.(2[789]|3[012])\b/, "2e&spec=2.27-2.32"],
+        [/^2\.33B?\b/, "2e&spec=2.33B"],
+        [/^2\.3[4-8]\b/, "2f&spec=2.34-2.38"],
+        [/^2\.39\b/, "2f&spec=2.39"],
+        [/^2\.4[0-5]B?\b/, "2g&spec=2.40B-2.45B"],
+        [/^2\.4[678]\b/, "2g&spec=2.46-2.48"],
+        [/^2\.49\b/, "2g&spec=2.49"],
+        [/^2\.50\b/, "2g&spec=2.50"],
+        [/^2\.5[12]\b/, "2h&spec=2.51-2.52"],
+        [/^2\.5[34]\b/, "2h&spec=2.53-2.54"],
+        [/^2\.5[5-8]B?\b/, "2h&spec=2.55B-2.58B"],
+        [/^2\.(59|6[01])\b/, "2h&spec=2.59-2.61"],
+        [/^2\.6[234]B?\b/, "2h&spec=2.62-2.64B"],
+        [/^2\.6[5-9]\b/, "2h&spec=2.65-2.69"],
+        [/^2\.(7[01]|73B?)\b/, "2i&spec=2.70-2.71"],
+        [/^2\.7[24-9]B?\b/, "2i&spec=2.72B-2.79B"],
+        [/^2\.8[012]\b/, "2j&spec=2.80-2.82"],
+        [/^2\.8[345]\b/, "2j&spec=2.83-2.85"],
+        [/^2\.(8[6-9]|90)\b/, "2j&spec=2.86-2.90"],
+        [/^2\.9[12]\b/, "2j&spec=2.91-2.92"],
+        [/^2\.93\b/, "2j&spec=2.93"],
+        [/^2\.9[45]B?\b/, "2j&spec=2.94-2.95B"],
+        [/^3\.[12]\b/, "3a&spec=3.1-3.2"],
+        [/^3\.[34]\b/, "3a&spec=3.3-3.4"],
+        [/^3\.[567]\b/, "3a&spec=3.5-3.7"],
+        [/^3\.([89]|1[0-3])B?\b/, "3a&spec=3.8-3.13"],
+        [/^3\.1[4-8]B?\b/, "3b&spec=3.14-3.18B"],
+        [/^3\.(19|2[0-7])\b/, "3b&spec=3.19-3.27"],
+        [/^3\.(2[89]|3[0-3])\b/, "3b&spec=3.28-3.33"],
+        [/^3\.3[4-9]B?\b/, "3b&spec=3.34-3.39"],
+        [/^4\.(1|3B?|5)\b/, "4a&spec=4.1,4.3B,4.5"],
+        [/^4\.[24]B?\b/, "4a&spec=4.2,4.4B"],
+        [/^4\.[67]\b/, "4b&spec=4.6-4.7"],
+        [/^4\.[89]\b/, "4b&spec=4.8-4.9"],
+        [/^4\.10\b/, "4c&spec=4.10"],
+        [/^4\.11B?\b/, "4c&spec=4.11B"],
+        [/^4\.12\b/, "4d&spec=4.12"],
+        [/^4\.1[345]\b/, "4d&spec=4.13-4.15"],
+        [/^4\.1[67]\b/, "4d&spec=4.16-4.17"],
+        [/^4\.18B?\b/, "4d&spec=4.18B"],
+        [/^5\.[12]\b/, "5a&spec=5.1-5.2"],
+        [/^5\.[34]\b/, "5a&spec=5.3-5.4"],
+        [/^5\.[5-8]\b/, "5a&spec=5.5-5.8"],
+        [/^5\.9B?\b/, "5a&spec=5.9B"],
+        [/^5\.1[01]\b/, "5bc&spec=5.10-5.11"],
+        [/^5\.1[2-6]\b/, "5bc&spec=5.12-5.16"],
+        [/^5\.1[78]B?\b/, "5d&spec=5.17B-5.18B"],
+        [/^5\.(19|20)B?\b/, "5d&spec=5.19B-5.20B"],
+      ];
+
+      function routeForSpecId(specId) {
+        for (const [rx, route] of SPEC_ROUTE_MAP) {
+          if (rx.test(specId)) return route;
+        }
+        return null;
+      }
+
+      function parseHeadSpecInfo(txt) {
+        const clean = (txt || "").replace(/\s+/g, " ").trim();
+        const mRange = clean.match(/^(\d+\.\d+B?\s*(?:to|&|-)\s*\d+\.\d+B?)/i);
+        const mParen = clean.match(/\((\d+\.\d+B?(?:\s*,\s*\d+\.\d+B?)*(?:\s*&\s*\d+\.\d+B?)?)\)/);
+        const mFirst = clean.match(/\b(\d+\.\d+B?)/);
+        if (!mFirst) return null;
+        let lbl = mFirst[1];
+        if (mRange) lbl = mRange[1].replace(/\s+to\s+/i, "–").replace(/\s*&\s*/g, " & ");
+        else if (mParen) lbl = mParen[1];
+        return {
+          specNum: mFirst[1],
+          label: lbl,
+          route: routeForSpecId(mFirst[1]),
+        };
+      }
+
+      function createPracticeBar(label, route) {
+        const bar = document.createElement("div");
+        bar.className = "inline-practice-bar";
+        bar.innerHTML = `<a class="btn-inline-practice" href="past_papers/index.html#topic=${route}">Practice ${escapeHtml(label)} Questions &rarr;</a>`;
+        return bar;
+      }
+
+      function injectInlinePracticeButtons(lesson) {
+        const wrap = elLessonSheet.querySelector(".page-wrap") || elLessonSheet;
+        const heads = Array.from(wrap.querySelectorAll("h3.subtopic-head"));
+        let activeSpec = null;
+        for (const h of heads) {
+          const info = parseHeadSpecInfo(h.textContent);
+          if (!info || !info.route) continue;
+          if (activeSpec && activeSpec.specNum !== info.specNum) {
+            h.insertAdjacentElement("beforebegin", createPracticeBar(activeSpec.label, activeSpec.route));
+          }
+          activeSpec = info;
+        }
+        if (activeSpec && activeSpec.route) {
+          wrap.appendChild(createPracticeBar(activeSpec.label, activeSpec.route));
+        } else {
+          const m = (lesson.title || "").match(/\b(\d+\.\d+B?)/);
+          const rt = m ? routeForSpecId(m[1]) : null;
+          if (rt) wrap.appendChild(createPracticeBar(m[1], rt));
+        }
+      }
 
       const checkSvg = '<svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="2 6.5 4.8 9.2 10 3"/></svg>';
 
@@ -1097,7 +1263,28 @@
         }
       }
 
-      function selectLesson(idx, scrollToTop = true) {
+      function scrollToSpecHeading(targetSpec) {
+        if (!targetSpec) return false;
+        const heads = Array.from(elLessonSheet.querySelectorAll("h3.subtopic-head"));
+        for (const h of heads) {
+          const info = parseHeadSpecInfo(h.textContent);
+          if (info && info.route && info.route.endsWith("&spec=" + targetSpec)) {
+            h.scrollIntoView({ behavior: "smooth", block: "start" });
+            return true;
+          }
+        }
+        const firstToken = targetSpec.split(/[-,]/)[0].trim();
+        for (const h of heads) {
+          const info = parseHeadSpecInfo(h.textContent);
+          if (info && info.specNum === firstToken) {
+            h.scrollIntoView({ behavior: "smooth", block: "start" });
+            return true;
+          }
+        }
+        return false;
+      }
+
+      function selectLesson(idx, scrollToTop = true, targetSpec = null) {
         if (idx < 0 || idx >= lessons.length) return;
         currentIdx = idx;
         const l = lessons[currentIdx];
@@ -1111,10 +1298,24 @@
         elBreadcrumb.innerHTML = `Chapter ${l.chapterNum} &rsaquo; ${escapeHtml(l.subchapterTitle)} &rsaquo; <strong>${escapeHtml(l.title)}</strong>`;
         elOpenPdfLink.href = l.pdf;
 
+        const firstM = (l.title || "").match(/\b(\d+\.\d+B?)/);
+        const topRoute = firstM ? routeForSpecId(firstM[1]) : null;
+        if (elPracticeBtn) {
+          if (topRoute) {
+            elPracticeBtn.href = `past_papers/index.html#topic=${topRoute}`;
+            elPracticeBtn.style.display = "inline-flex";
+          } else {
+            elPracticeBtn.style.display = "none";
+          }
+        }
+
         elLessonStyle.textContent = l.css || "";
         elLessonSheet.innerHTML = l.html || "";
+        injectInlinePracticeButtons(l);
 
-        if (scrollToTop) {
+        if (targetSpec && scrollToSpecHeading(targetSpec)) {
+          // Scrolled directly to matching spec heading
+        } else if (scrollToTop) {
           elReaderScroll.scrollTop = 0;
         }
 
@@ -1204,7 +1405,8 @@
         elShell.classList.add("sidebar-collapsed");
       }
 
-      selectLesson(currentIdx);
+      selectLesson(currentIdx, true, initialSpecTarget);
+      initialSpecTarget = null;
     })();
   </script>
 </body>

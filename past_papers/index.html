@@ -1,0 +1,2603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edexcel IGCSE Biology (4BI1) - Past Papers &amp; Mark Schemes</title>
+  <style>
+    :root {
+      --bg-app: #f4f6f9;
+      --bg-surface: #ffffff;
+      --bg-subtle: #f8fafc;
+      --bg-hover: #f1f5f9;
+      --bg-active: #ecfdf5;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --text-main: #1e293b;
+      --text-muted: #64748b;
+      --coursera-blue: #15803d;
+      --coursera-blue-hover: #166534;
+      --ok-green: #15803d;
+      --ok-bg: #f0fdf4;
+      --ok-border: #86efac;
+      --bad-red: #b91c1c;
+      --bad-bg: #fef2f2;
+      --bad-border: #fca5a5;
+      --sidebar-w: 344px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      background: var(--bg-app);
+      color: var(--text-main);
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+      overflow: hidden;
+    }
+
+    .app-shell {
+      display: flex;
+      height: 100vh;
+      width: 100vw;
+      overflow: hidden;
+    }
+
+    /* ---------------- Left Coursera-style Sidebar ---------------- */
+    .sidebar {
+      width: var(--sidebar-w);
+      min-width: var(--sidebar-w);
+      height: 100%;
+      background: var(--bg-surface);
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      transition: margin-left 0.22s ease;
+      z-index: 20;
+    }
+
+    .app-shell.sidebar-collapsed .sidebar {
+      margin-left: calc(-1 * var(--sidebar-w));
+    }
+
+    .sidebar-header {
+      padding: 16px 18px 14px 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .course-kicker {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--coursera-blue);
+      margin-bottom: 4px;
+    }
+
+    .course-title {
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.3;
+      margin: 0 0 10px 0;
+    }
+
+    .progress-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 7px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 11px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #15803d, #22c55e);
+      border-radius: 999px;
+      transition: width 0.28s ease;
+    }
+
+    .search-wrap { position: relative; display: flex; align-items: center; }
+
+    .search-input {
+      width: 100%;
+      padding: 7px 28px 7px 11px;
+      font-size: 12.5px;
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      outline: none;
+      color: var(--text-main);
+      background: var(--bg-subtle);
+      font-family: inherit;
+    }
+
+    .search-input:focus {
+      border-color: var(--coursera-blue);
+      background: #ffffff;
+      box-shadow: 0 0 0 2px rgba(0, 86, 210, 0.12);
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 7px;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      cursor: pointer;
+      font-size: 15px;
+      display: none;
+    }
+    .search-clear.visible { display: inline-block; }
+
+    .course-tree {
+      flex: 1;
+      overflow-y: auto;
+      padding: 6px 0 18px 0;
+    }
+
+    .year-group { border-bottom: 1px solid #f1f5f9; }
+
+    .year-btn {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: none;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .year-btn:hover { background: var(--bg-hover); }
+
+    .year-badge {
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: #e2e8f0;
+      color: #334155;
+      font-size: 12px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .year-badge.active { background: var(--coursera-blue); color: #ffffff; }
+    .year-badge.done { background: #dcfce7; color: var(--ok-green); }
+
+    .year-meta { flex: 1; min-width: 0; }
+    .year-name { font-size: 13px; font-weight: 700; display: block; }
+    .year-stats { font-size: 11.5px; color: var(--text-muted); display: block; }
+
+    .chev {
+      font-size: 12px;
+      color: var(--text-muted);
+      transition: transform 0.18s ease;
+    }
+    .year-group.open > .year-btn .chev,
+    .paper-group.open > .paper-btn .chev { transform: rotate(90deg); }
+
+    .year-body { display: none; padding: 2px 0 8px 0; background: #fafbfc; }
+    .year-group.open > .year-body { display: block; }
+
+    .paper-btn {
+      width: 100%;
+      border: none;
+      border-left: 3px solid transparent;
+      background: transparent;
+      text-align: left;
+      padding: 8px 14px 8px 18px;
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .paper-btn:hover { background: var(--bg-hover); }
+    .paper-group.active > .paper-btn {
+      background: var(--bg-active);
+      border-left-color: var(--coursera-blue);
+    }
+
+    .status-dot {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      border: 1.5px solid #94a3b8;
+      background: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .paper-group.active > .paper-btn .status-dot:not(.read) {
+      border-color: var(--coursera-blue);
+      box-shadow: inset 0 0 0 3px #ffffff;
+      background: var(--coursera-blue);
+    }
+    .status-dot.read {
+      background: var(--ok-green);
+      border-color: var(--ok-green);
+      color: #ffffff;
+    }
+
+    .paper-info { flex: 1; min-width: 0; }
+    .paper-title { font-size: 12.6px; font-weight: 600; color: var(--text-main); display: block; line-height: 1.35; }
+    .paper-group.active > .paper-btn .paper-title { color: var(--coursera-blue); }
+    .paper-sub { font-size: 11px; color: var(--text-muted); display: block; margin-top: 1px; }
+
+    .q-pills-nav {
+      display: none;
+      padding: 4px 14px 8px 42px;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+    .paper-group.open > .q-pills-nav { display: flex; }
+
+    .q-nav-chip {
+      border: 1px solid var(--border-strong);
+      background: #ffffff;
+      color: #334155;
+      border-radius: 5px;
+      padding: 2px 7px;
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .q-nav-chip:hover { border-color: var(--coursera-blue); color: var(--coursera-blue); background: #f0fdf4; }
+
+    .sidebar-footer {
+      padding: 10px 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      background: var(--bg-subtle);
+    }
+
+    .reset-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 11.5px;
+      cursor: pointer;
+      text-decoration: underline;
+      font-family: inherit;
+    }
+    .reset-btn:hover { color: #dc2626; }
+
+    /* ---------------- Main Reading Workspace ---------------- */
+    .workspace {
+      flex: 1;
+      min-width: 0;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      background: #ffffff;
+    }
+
+    .topbar {
+      height: 54px;
+      min-height: 54px;
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border);
+      padding: 0 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .topbar-left { display: flex; align-items: center; gap: 12px; min-width: 0; }
+
+    .icon-btn {
+      border: 1px solid var(--border-strong);
+      background: #ffffff;
+      color: var(--text-main);
+      border-radius: 6px;
+      padding: 6px 10px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+      white-space: nowrap;
+    }
+    .icon-btn:hover { background: var(--bg-hover); }
+    .icon-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .icon-btn.active-toggle { background: #ecfdf5; border-color: var(--coursera-blue); color: var(--coursera-blue); }
+
+    .breadcrumb {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .breadcrumb strong { color: var(--text-main); }
+
+    .topbar-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+
+    .mcq-score-pill {
+      background: #f1f5f9;
+      color: #334155;
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 11.5px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .reader-scroll {
+      flex: 1;
+      overflow-y: auto;
+      padding: 28px 48px 56px 48px;
+      scroll-behavior: smooth;
+      background: #ffffff;
+    }
+
+    .reader-container {
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    /* Native seamless web reading canvas with 2x line spacing */
+    #paper-sheet {
+      background: transparent;
+      border: none;
+      border-radius: 0;
+      padding: 0;
+      box-shadow: none;
+      font-size: 10.6pt;
+      line-height: 2;
+      color: #231f20;
+    }
+
+    .paper-header-box {
+      border-bottom: 2px solid #1e293b;
+      padding-bottom: 12pt;
+      margin-bottom: 20pt;
+    }
+
+    .paper-board {
+      font-size: 10pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--coursera-blue);
+    }
+
+    .paper-main-title {
+      font-size: 17pt;
+      font-weight: 700;
+      margin: 4pt 0 6pt 0;
+      line-height: 1.3;
+    }
+
+    .paper-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14pt;
+      font-size: 9.5pt;
+      color: var(--text-muted);
+    }
+
+    /* Question Cards */
+    .question-block {
+      margin-bottom: 26pt;
+      padding-bottom: 18pt;
+      border-bottom: 1.5px solid #e2e8f0;
+    }
+    .question-block:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .question-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10pt;
+      padding: 6pt 10pt;
+      background: #f8fafc;
+      border-left: 4px solid var(--coursera-blue);
+      border-radius: 4px;
+    }
+
+    .question-title {
+      font-size: 12.2pt;
+      font-weight: 700;
+      color: #0f172a;
+      margin: 0;
+    }
+
+    .question-marks-total {
+      font-size: 9.5pt;
+      font-weight: 700;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .q-para {
+      margin: 0 0 8pt 0;
+    }
+
+    .q-bullet {
+      margin: 0 0 5pt 14pt;
+    }
+
+    /* Paper 2B Reading Passage with subtle left gutter & line numbers (unboxed) */
+    .passage-para {
+      margin: 8pt 0 10pt 0;
+      padding: 2pt 12pt;
+      border-left: 3px solid #cbd5e1;
+    }
+    .inline-blank {
+      border: none;
+      border-bottom: 1.5px solid var(--coursera-blue);
+      background: #f4fbf6;
+      padding: 1pt 6pt;
+      margin: 0 2pt;
+      min-width: 90pt;
+      font-size: 9.8pt;
+      font-family: inherit;
+      color: var(--text-main);
+      border-radius: 3px 3px 0 0;
+    }
+    .inline-blank:focus { outline: none; background: #f0fdf4; }
+    .passage-line {
+      display: flex;
+      gap: 10pt;
+      line-height: 2;
+    }
+    .passage-lnum {
+      width: 22pt;
+      min-width: 22pt;
+      text-align: right;
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #94a3b8;
+      user-select: none;
+      padding-top: 1pt;
+    }
+    .passage-text { flex: 1; }
+
+    /* Extracted Diagrams (SVGs) */
+    .qp-diagram {
+      margin: 14pt 0 16pt 0;
+      text-align: center;
+    }
+    .qp-diagram img {
+      display: inline-block;
+      max-width: 100%;
+      height: auto;
+      border-radius: 4px;
+    }
+
+    /* Extracted Data Tables */
+    .qp-table-wrap {
+      margin: 12pt 0 14pt 0;
+      overflow-x: auto;
+    }
+    table.qp-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 9.8pt;
+      line-height: 2;
+    }
+    table.qp-table th, table.qp-table td {
+      border: 1px solid #64748b;
+      padding: 6pt 8pt;
+      text-align: left;
+      vertical-align: middle;
+    }
+    table.qp-table th {
+      background: #f1f5f9;
+      font-weight: 700;
+      color: #0f172a;
+    }
+    table.qp-table th[colspan] {
+      text-align: center;
+    }
+    table.qp-table th.empty-corner {
+      background: transparent;
+      border-top-color: transparent;
+      border-left-color: transparent;
+      border-bottom-color: transparent;
+    }
+    table.qp-table td.blank-cell {
+      background: #fcfdfe;
+      padding: 4pt 6pt;
+    }
+    .tbl-input {
+      width: 100%;
+      border: 1px dashed #94a3b8;
+      border-radius: 4px;
+      padding: 4pt 6pt;
+      font-size: 9.5pt;
+      font-family: inherit;
+      background: #ffffff;
+      color: var(--text-main);
+    }
+    .tbl-input:focus {
+      outline: none;
+      border: 1px solid var(--coursera-blue);
+    }
+
+    /* Subparts */
+    .part-stem {
+      margin: 12pt 0 6pt 0;
+      display: flex;
+      gap: 8pt;
+    }
+    .part-code {
+      font-weight: 700;
+      color: #0f172a;
+      min-width: 34pt;
+      flex-shrink: 0;
+    }
+    .part-body { flex: 1; min-width: 0; }
+
+    .answerable-part {
+      margin: 10pt 0 16pt 0;
+      padding: 10pt 12pt 12pt 12pt;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      background: #ffffff;
+    }
+
+    .part-top-row {
+      display: flex;
+      gap: 8pt;
+      align-items: flex-start;
+    }
+
+    .marks-badge {
+      font-size: 9pt;
+      font-weight: 700;
+      color: #475569;
+      background: #f1f5f9;
+      border-radius: 999px;
+      padding: 2pt 8pt;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* Interactive MCQ Options */
+    .mcq-list {
+      margin: 10pt 0 8pt 34pt;
+      display: flex;
+      flex-direction: column;
+      gap: 6pt;
+    }
+    .mcq-list.mcq-bare-list {
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: 8pt;
+    }
+    .mcq-list.mcq-bare-list .mcq-option {
+      min-width: 82pt;
+      justify-content: center;
+      padding: 6pt 12pt;
+    }
+
+    .mcq-table-wrap {
+      margin: 10pt 0 8pt 34pt;
+      overflow-x: auto;
+    }
+    table.mcq-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 9.8pt;
+      border: 1px solid var(--border-strong);
+      border-radius: 7px;
+      overflow: hidden;
+    }
+    table.mcq-table th, table.mcq-table td {
+      border: 1px solid #cbd5e1;
+      padding: 7pt 10pt;
+      text-align: left;
+      vertical-align: middle;
+    }
+    table.mcq-table th {
+      background: #f1f5f9;
+      font-weight: 700;
+      color: #0f172a;
+    }
+    table.mcq-table th[colspan] { text-align: center; }
+    table.mcq-table th.empty-corner {
+      background: #f8fafc;
+    }
+    table.mcq-table th.mcq-opt-col {
+      width: 46pt;
+      text-align: center;
+    }
+    tr.mcq-option-row {
+      display: table-row;
+      cursor: pointer;
+      background: #ffffff;
+      border: none;
+      border-radius: 0;
+      padding: 0;
+      transition: background 0.14s ease;
+    }
+    tr.mcq-option-row:hover { background: #f8fafc; }
+    tr.mcq-option-row:hover td { background: #f8fafc; }
+    tr.mcq-option-row.selected td { background: #f0fdf4; border-color: #86efac; }
+    tr.mcq-option-row.correct td { background: var(--ok-bg); color: #14532d; font-weight: 600; border-color: var(--ok-border); }
+    tr.mcq-option-row.wrong td { background: var(--bad-bg); color: #7f1d1d; border-color: var(--bad-border); }
+    tr.mcq-option-row td:first-child { text-align: center; width: 48pt; }
+    tr.mcq-option-row .mcq-letter { margin: 0 auto; }
+
+    .mcq-option {
+      display: flex;
+      align-items: flex-start;
+      gap: 9pt;
+      padding: 7pt 10pt;
+      border: 1px solid var(--border-strong);
+      border-radius: 7px;
+      cursor: pointer;
+      background: #ffffff;
+      transition: all 0.14s ease;
+    }
+    .mcq-option:hover { background: #f8fafc; border-color: var(--coursera-blue); }
+    .mcq-option.selected { background: #f0fdf4; border-color: var(--coursera-blue); }
+    .mcq-option.correct { background: var(--ok-bg); border-color: var(--ok-border); color: #14532d; }
+    .mcq-option.wrong { background: var(--bad-bg); border-color: var(--bad-border); color: #7f1d1d; }
+
+    .mcq-letter {
+      font-weight: 700;
+      width: 18pt;
+      height: 18pt;
+      border-radius: 50%;
+      background: #e2e8f0;
+      color: #1e293b;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 9pt;
+      flex-shrink: 0;
+      margin-top: 1pt;
+    }
+    .mcq-option.selected .mcq-letter { background: var(--coursera-blue); color: #ffffff; }
+    .mcq-option.correct .mcq-letter { background: var(--ok-green); color: #ffffff; }
+    .mcq-option.wrong .mcq-letter { background: var(--bad-red); color: #ffffff; }
+
+    /* Written Answer Area */
+    .written-box-wrap {
+      margin: 8pt 0 6pt 34pt;
+    }
+    .written-input {
+      width: 100%;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 7pt 10pt;
+      font-size: 9.8pt;
+      line-height: 2;
+      font-family: inherit;
+      resize: vertical;
+      background: #fcfdfe;
+      color: var(--text-main);
+    }
+    .written-input:focus {
+      outline: none;
+      border-color: var(--coursera-blue);
+      background: #ffffff;
+      box-shadow: 0 0 0 2px rgba(0, 86, 210, 0.1);
+    }
+
+    /* Mark Scheme Toggle + Drawer */
+    .part-controls {
+      margin: 6pt 0 0 34pt;
+      display: flex;
+      align-items: center;
+      gap: 8pt;
+      flex-wrap: wrap;
+    }
+
+    .btn-check-mcq {
+      border: none;
+      background: var(--coursera-blue);
+      color: #ffffff;
+      border-radius: 6px;
+      padding: 5pt 11pt;
+      font-size: 9.2pt;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .btn-check-mcq:hover { background: var(--coursera-blue-hover); }
+
+    .btn-ms {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      color: #334155;
+      border-radius: 6px;
+      padding: 5pt 11pt;
+      font-size: 9.2pt;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .btn-ms:hover { background: #e2e8f0; }
+    .btn-ms.open {
+      background: var(--ok-bg);
+      border-color: var(--ok-border);
+      color: var(--ok-green);
+    }
+
+    .mcq-feedback {
+      font-size: 9.2pt;
+      font-weight: 700;
+    }
+    .mcq-feedback.ok { color: var(--ok-green); }
+    .mcq-feedback.bad { color: var(--bad-red); }
+
+    .btn-check-written {
+      border: none;
+      background: var(--coursera-blue);
+      color: #ffffff;
+      border-radius: 6px;
+      padding: 5pt 11pt;
+      font-size: 9.2pt;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .btn-check-written:hover { background: var(--coursera-blue-hover); }
+
+    .written-feedback {
+      margin: 7pt 0 0 34pt;
+      padding: 8pt 11pt;
+      border-radius: 7px;
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      font-size: 9.2pt;
+      line-height: 2;
+      color: #1e293b;
+    }
+    .written-feedback.full { background: #f0fdf4; border-color: #86efac; }
+    .written-feedback.part { background: #fffbeb; border-color: #fcd34d; }
+    .written-feedback.zero { background: #fef2f2; border-color: #fecaca; }
+
+    .wf-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8pt;
+      font-weight: 700;
+      margin-bottom: 5pt;
+    }
+    .written-feedback.full .wf-score { color: var(--ok-green); }
+    .written-feedback.part .wf-score { color: #b45309; }
+    .written-feedback.zero .wf-score { color: var(--bad-red); }
+
+    .wf-list {
+      margin: 4pt 0 0 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 3pt;
+    }
+    .wf-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 6pt;
+      font-size: 8.9pt;
+    }
+    .wf-item.hit { color: #166534; }
+    .wf-item.miss { color: #64748b; }
+    .wf-icon { font-weight: 700; flex-shrink: 0; width: 12pt; }
+
+    .ms-drawer {
+      display: none;
+      margin: 8pt 0 0 34pt;
+      padding: 10pt 12pt;
+      background: var(--ok-bg);
+      border: 1px solid var(--ok-border);
+      border-radius: 7px;
+      font-size: 9.6pt;
+      line-height: 2;
+      color: #14532d;
+    }
+    .ms-drawer.open { display: block; }
+
+    .ms-intro { margin: 0 0 5pt 0; font-weight: 600; color: #166534; }
+    .ms-bullets, .ms-guid-list, .ms-distractors {
+      margin: 3pt 0 2pt 16pt;
+      padding: 0;
+    }
+    .ms-bullets li, .ms-guid-list li { margin-bottom: 3pt; }
+    .ms-distractors {
+      margin-top: 6pt;
+      font-size: 8.8pt;
+      color: #3f6212;
+      opacity: 0.9;
+    }
+    .ms-distractors li { margin-bottom: 2pt; }
+    .ms-mcq-ans { font-size: 10pt; margin-bottom: 2pt; }
+    .ms-pt-mark {
+      font-size: 8.6pt;
+      font-weight: 700;
+      color: #15803d;
+      margin-left: 3pt;
+    }
+
+    .ms-heading {
+      font-size: 8.8pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ok-green);
+      margin-bottom: 4pt;
+    }
+    .ms-guidance {
+      margin-top: 7pt;
+      padding-top: 6pt;
+      border-top: 1px dashed #86efac;
+      font-size: 9.1pt;
+      color: #166534;
+    }
+
+    /* Bottom Navigation Bar */
+    .paper-footer {
+      margin-top: 28px;
+      background: transparent;
+      border: none;
+      border-top: 1px solid var(--border);
+      border-radius: 0;
+      padding: 18px 0 4px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .footer-right { display: flex; align-items: center; gap: 10px; }
+
+    .btn-secondary {
+      border: 1px solid var(--border-strong);
+      background: #ffffff;
+      color: var(--text-main);
+      border-radius: 6px;
+      padding: 9px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .btn-secondary:hover:not(:disabled) { background: var(--bg-hover); }
+    .btn-secondary:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    .btn-status {
+      border: 1px solid var(--border-strong);
+      background: #ffffff;
+      color: var(--text-main);
+      border-radius: 6px;
+      padding: 8px 13px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .btn-status.is-read {
+      background: #dcfce7;
+      border-color: var(--ok-border);
+      color: var(--ok-green);
+    }
+
+    .btn-primary {
+      border: none;
+      background: var(--coursera-blue);
+      color: #ffffff;
+      border-radius: 6px;
+      padding: 10px 18px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .btn-primary:hover { background: var(--coursera-blue-hover); }
+    .btn-primary.completed-mode { background: var(--ok-green); }
+
+    /* Mode tabs (By Year / By Topic) */
+    .mode-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px;
+      background: #e2e8f0;
+      padding: 3px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+    .mode-tab {
+      border: none;
+      background: transparent;
+      color: #475569;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 8px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-family: inherit;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .mode-tab:hover { color: #0f172a; }
+    .mode-tab.active {
+      background: #ffffff;
+      color: var(--coursera-blue);
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
+    }
+
+    /* Topic tree & filter UI */
+    .topic-sub-btn {
+      width: 100%;
+      border: none;
+      border-left: 3px solid transparent;
+      background: transparent;
+      text-align: left;
+      padding: 9px 14px 9px 18px;
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .topic-sub-btn:hover { background: var(--bg-hover); }
+    .topic-sub-btn.active {
+      background: var(--bg-active);
+      border-left-color: var(--coursera-blue);
+    }
+    .topic-sub-btn.active .paper-title { color: var(--coursera-blue); }
+
+    .topic-sub-header {
+      width: 100%;
+      border: none;
+      background: transparent;
+      text-align: left;
+      padding: 7px 14px 7px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      color: #475569;
+    }
+    .topic-sub-header:hover { background: #eef2f6; color: var(--text-main); }
+    .topic-sub-header.has-active { color: var(--coursera-blue); }
+    .topic-sub-group.open > .topic-sub-header .chev { transform: rotate(90deg); }
+    .topic-sub-body { display: none; padding: 2px 0 6px 0; }
+    .topic-sub-group.open > .topic-sub-body { display: block; }
+
+    .topic-spec-btn {
+      width: 100%;
+      border: none;
+      border-left: 3px solid transparent;
+      background: transparent;
+      text-align: left;
+      padding: 7px 14px 7px 32px;
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .topic-spec-btn:hover { background: var(--bg-hover); }
+    .topic-spec-btn.active {
+      background: var(--bg-active);
+      border-left-color: var(--coursera-blue);
+    }
+    .topic-spec-btn.active .paper-title { color: var(--coursera-blue); font-weight: 700; }
+
+    .topic-coming-note {
+      padding: 12px 16px;
+      font-size: 11.5px;
+      color: #64748b;
+      border-top: 1px dashed #e2e8f0;
+      margin-top: 6px;
+      line-height: 1.5;
+    }
+
+    .topic-filters-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-top: 12px;
+    }
+    .topic-filter-sep {
+      width: 1px;
+      height: 18px;
+      background: #cbd5e1;
+      margin: 0 4px;
+    }
+    .filter-chip {
+      border: 1px solid #cbd5e1;
+      background: #ffffff;
+      color: #334155;
+      border-radius: 999px;
+      padding: 3px 11px;
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .filter-chip:hover { border-color: var(--coursera-blue); color: var(--coursera-blue); background: #f4fbf6; }
+    .filter-chip.active {
+      background: var(--coursera-blue);
+      border-color: var(--coursera-blue);
+      color: #ffffff;
+    }
+
+    .notes-link-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 11px;
+      border-radius: 999px;
+      border: 1px solid #bbf7d0;
+      background: #f0fdf4;
+      color: var(--coursera-blue);
+      font-size: 11.5px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .notes-link-pill:hover { background: #dcfce7; }
+
+    .part-notes-wrap {
+      margin-left: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .btn-revision-notes {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4pt 10pt;
+      border-radius: 999px;
+      border: 1px solid #86efac;
+      background: #f0fdf4;
+      color: var(--coursera-blue);
+      font-size: 8.8pt;
+      font-weight: 700;
+      text-decoration: none;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn-revision-notes:hover {
+      background: #dcfce7;
+      border-color: var(--coursera-blue);
+    }
+    .topic-notes-bottom-bar {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      margin: 14pt 0 6pt 0;
+      padding-top: 10pt;
+      border-top: 1px dashed #cbd5e1;
+    }
+
+    .topic-item {
+      padding: 4px 0 26px 0;
+      margin-bottom: 24px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .topic-item:last-child { border-bottom: none; margin-bottom: 4px; }
+    .topic-item-head {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 8pt;
+    }
+    .source-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      color: #0f172a;
+      border-radius: 6px;
+      padding: 2px 9px;
+      font-size: 8.8pt;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      line-height: 1.5;
+    }
+    .source-pill:hover { border-color: var(--coursera-blue); color: var(--coursera-blue); background: #f0fdf4; }
+    .spec-pill {
+      display: inline-block;
+      background: #ecfdf5;
+      color: var(--coursera-blue);
+      border: 1px solid #bbf7d0;
+      border-radius: 6px;
+      padding: 1px 8px;
+      font-size: 8.4pt;
+      font-weight: 700;
+      line-height: 1.5;
+    }
+    .topic-item-head .marks-badge { margin-left: auto; }
+    .topic-ctx {
+      margin: 4pt 0 12pt 0;
+      padding: 2pt 0 2pt 14pt;
+      border-left: 3px solid #cbd5e1;
+      color: #334155;
+      line-height: 2;
+    }
+    .topic-ctx .part-stem { margin-left: 0; margin-top: 6pt; padding-top: 6pt; border-top: 1px dashed #e2e8f0; }
+    details.ctx-passage summary {
+      cursor: pointer;
+      font-size: 9.2pt;
+      font-weight: 700;
+      color: var(--coursera-blue);
+      list-style: none;
+    }
+    details.ctx-passage summary::-webkit-details-marker { display: none; }
+    details.ctx-passage summary::before { content: "▸ "; }
+    details.ctx-passage[open] summary::before { content: "▾ "; }
+
+    @media (max-width: 900px) {
+      .sidebar { position: fixed; top: 0; left: 0; bottom: 0; box-shadow: 4px 0 18px rgba(15,23,42,0.14); }
+      .reader-scroll { padding: 18px 18px 40px 18px; }
+      #paper-sheet { padding: 0; }
+      .breadcrumb { display: none; }
+      .mcq-list, .mcq-table-wrap, .written-box-wrap, .part-controls, .ms-drawer, .written-feedback { margin-left: 12pt; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell" id="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Past papers by year and question">
+      <div class="sidebar-header">
+        <div class="course-kicker">Edexcel IGCSE (4BI1)</div>
+        <h1 class="course-title">Past Papers &amp; Mark Schemes</h1>
+        <div class="progress-row">
+          <span id="progress-text">0 / 0 papers completed</span>
+          <span id="progress-pct">0%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <div class="mode-tabs" role="tablist" aria-label="Browse mode">
+          <button type="button" class="mode-tab active" id="tab-mode-year" data-mode="year" role="tab" aria-selected="true">By Year</button>
+          <button type="button" class="mode-tab" id="tab-mode-topic" data-mode="topic" role="tab" aria-selected="false">By Topic</button>
+        </div>
+        <div class="search-wrap">
+          <input type="text" class="search-input" id="search-input" placeholder="Search year, session, topic (e.g. 2025, Euglena)..." />
+          <button type="button" class="search-clear" id="search-clear" title="Clear search">&times;</button>
+        </div>
+      </div>
+
+      <nav class="course-tree" id="course-tree"></nav>
+
+      <div class="sidebar-footer">
+        <span id="footer-edition">2023–2025 Papers</span>
+        <button type="button" class="reset-btn" id="reset-progress-btn">Reset all progress</button>
+      </div>
+    </aside>
+
+    <main class="workspace">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" class="icon-btn" id="toggle-sidebar-btn">&#9776; Papers</button>
+          <div class="breadcrumb" id="breadcrumb"></div>
+        </div>
+        <div class="topbar-actions">
+          <a class="icon-btn" id="notes-nav-link" href="../index.html" style="text-decoration:none;">Notes</a>
+          <span class="mcq-score-pill" id="mcq-score-pill">Score: 0 / 0</span>
+          <button type="button" class="icon-btn" id="toggle-all-ms-btn">Show All Answers</button>
+          <button type="button" class="icon-btn" id="top-prev-btn">&lsaquo; Prev</button>
+          <button type="button" class="icon-btn" id="top-next-btn">Next &rsaquo;</button>
+        </div>
+      </header>
+
+      <div class="reader-scroll" id="reader-scroll">
+        <div class="reader-container">
+          <div id="paper-sheet"></div>
+          <div class="paper-footer">
+            <button type="button" class="btn-secondary" id="footer-prev-btn">&larr; Previous</button>
+            <div class="footer-right">
+              <button type="button" class="btn-status" id="footer-done-btn"></button>
+              <button type="button" class="btn-primary" id="footer-next-btn"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="papers_data.js"></script>
+  <script>
+    (function () {
+      const bundle = window.EDEXCEL_BIOLOGY_PAPERS;
+      if (!bundle || !Array.isArray(bundle.papers) || bundle.papers.length === 0) {
+        document.getElementById("paper-sheet").innerHTML = "<p>Could not load papers_data.js.</p>";
+        return;
+      }
+
+      const papers = bundle.papers;
+      const topicsCatalog = Array.isArray(bundle.topicsCatalog) ? bundle.topicsCatalog : [];
+      const paperById = new Map(papers.map((p) => [p.id, p]));
+      const flatSubchapters = [];
+      const flatSpecs = [];
+      const subById = new Map();
+      const chapterBySubId = new Map();
+      const specMetaById = new Map();
+      for (const ch of topicsCatalog) {
+        for (const sc of (ch.subchapters || [])) {
+          flatSubchapters.push(sc);
+          subById.set(sc.id, sc);
+          chapterBySubId.set(sc.id, ch);
+          for (const sp of (sc.specs || [])) {
+            flatSpecs.push({ subId: sc.id, specId: sp.id, title: sp.title, chapterNum: ch.chapterNum });
+            specMetaById.set(sp.id, sp);
+          }
+        }
+      }
+
+      const STORAGE_DONE = "edexcel_4bi1_pp_done_v1";
+      const STORAGE_ANS = "edexcel_4bi1_pp_answers_v1";
+      const STORAGE_LAST = "edexcel_4bi1_pp_last_v1";
+
+      function loadJSON(key, fallback) {
+        try {
+          const raw = localStorage.getItem(key);
+          return raw ? JSON.parse(raw) : fallback;
+        } catch (e) {
+          return fallback;
+        }
+      }
+      function saveJSON(key, val) {
+        try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {}
+      }
+
+      let doneMap = loadJSON(STORAGE_DONE, {});
+      let ansMap = loadJSON(STORAGE_ANS, {});
+      let currentIdx = 0;
+      let viewMode = "year";
+      let activeTopicSubId = flatSubchapters.length > 0 ? flatSubchapters[0].id : null;
+      let activeSpecFilter = "ALL";
+      let activePaperFilter = "ALL";
+      let showAllMs = false;
+      let searchQuery = "";
+
+      function parseHashState() {
+        const h = window.location.hash || "";
+        const topicM = h.match(/topic=([^&]+)/);
+        const specM = h.match(/spec=([^&]+)/);
+        const paperM = h.match(/paper=([^&]+)/);
+        if (topicM && subById.has(decodeURIComponent(topicM[1]))) {
+          viewMode = "topic";
+          activeTopicSubId = decodeURIComponent(topicM[1]);
+          activeSpecFilter = specM ? decodeURIComponent(specM[1]) : "ALL";
+          return true;
+        }
+        if (paperM) {
+          const found = papers.findIndex((p) => p.id === decodeURIComponent(paperM[1]));
+          if (found >= 0) {
+            viewMode = "year";
+            currentIdx = found;
+            return true;
+          }
+        }
+        return false;
+      }
+
+      if (!parseHashState()) {
+        const lastId = loadJSON(STORAGE_LAST, null);
+        if (lastId) {
+          const found = papers.findIndex((p) => p.id === lastId);
+          if (found >= 0) currentIdx = found;
+        }
+      }
+
+      // Group papers by year
+      const yearsMap = new Map();
+      for (const p of papers) {
+        if (!yearsMap.has(p.year)) yearsMap.set(p.year, []);
+        yearsMap.get(p.year).push(p);
+      }
+      const yearsList = Array.from(yearsMap.entries()).sort((a, b) => b[0] - a[0]);
+
+      const openYears = new Set([papers[currentIdx].year]);
+      const openPapers = new Set([papers[currentIdx].id]);
+      const initTopicCh = chapterBySubId.get(activeTopicSubId);
+      const openTopicChapters = new Set([initTopicCh ? initTopicCh.chapterNum : 1]);
+      const openTopicSubchapters = new Set();
+      function ensureTopicExpanded(sub) {
+        if (!sub) return;
+        const ch = chapterBySubId.get(sub.id);
+        if (ch) {
+          openTopicChapters.add(ch.chapterNum);
+          if (ch.subchapters.length <= 4) {
+            for (const s of ch.subchapters) openTopicSubchapters.add(s.id);
+          } else {
+            openTopicSubchapters.add(sub.id);
+          }
+        } else {
+          openTopicSubchapters.add(sub.id);
+        }
+      }
+      ensureTopicExpanded(subById.get(activeTopicSubId));
+
+      const SESSION_RANK = { November: 4, June: 3, May: 2, January: 1 };
+      function getSubchapterItems(sub, specFilter = "ALL", tierFilter = "ALL") {
+        if (!sub) return [];
+        const allowedSpecs = new Set(sub.specIds || []);
+        const items = [];
+        for (const p of papers) {
+          const tier = (p.paperCode || "").includes("2B") ? "2B" : "1B";
+          if (tierFilter !== "ALL" && tier !== tierFilter) continue;
+          for (const q of p.questions) {
+            const stemMap = new Map();
+            for (const st of q.parts) {
+              if (st.kind === "stem") stemMap.set(st.key, st);
+            }
+            for (const pt of q.parts) {
+              if (pt.kind !== "answerable" || !Array.isArray(pt.specIds)) continue;
+              const matchedSpecs = pt.specIds.filter((s) => allowedSpecs.has(s));
+              if (matchedSpecs.length === 0) continue;
+              if (specFilter !== "ALL" && !matchedSpecs.includes(specFilter)) continue;
+              const ctxStems = (pt.ctxStemKeys || []).map((k) => stemMap.get(k)).filter(Boolean);
+              items.push({ paper: p, q, pt, matchedSpecs, ctxStems, tier });
+            }
+          }
+        }
+        items.sort((a, b) => {
+          if (b.paper.year !== a.paper.year) return b.paper.year - a.paper.year;
+          const sa = SESSION_RANK[a.paper.session] || 0;
+          const sb = SESSION_RANK[b.paper.session] || 0;
+          if (sb !== sa) return sb - sa;
+          if (a.paper.paperCode !== b.paper.paperCode) return a.paper.paperCode.localeCompare(b.paper.paperCode);
+          return a.q.num - b.q.num;
+        });
+        return items;
+      }
+
+      const elTree = document.getElementById("course-tree");
+      const elProgressText = document.getElementById("progress-text");
+      const elProgressPct = document.getElementById("progress-pct");
+      const elProgressFill = document.getElementById("progress-fill");
+      const elBreadcrumb = document.getElementById("breadcrumb");
+      const elMcqScorePill = document.getElementById("mcq-score-pill");
+      const elToggleAllMs = document.getElementById("toggle-all-ms-btn");
+      const elPaperSheet = document.getElementById("paper-sheet");
+      const elReaderScroll = document.getElementById("reader-scroll");
+      const elFooterPrev = document.getElementById("footer-prev-btn");
+      const elFooterDone = document.getElementById("footer-done-btn");
+      const elFooterNext = document.getElementById("footer-next-btn");
+      const elTopPrev = document.getElementById("top-prev-btn");
+      const elTopNext = document.getElementById("top-next-btn");
+      const elSearchInput = document.getElementById("search-input");
+      const elSearchClear = document.getElementById("search-clear");
+      const elShell = document.getElementById("app-shell");
+      const elTabYear = document.getElementById("tab-mode-year");
+      const elTabTopic = document.getElementById("tab-mode-topic");
+      const elNotesLink = document.getElementById("notes-nav-link");
+
+      function getSpecNotesHref(specId) {
+        const notesBase = elNotesLink ? elNotesLink.getAttribute("href").split("#")[0] : "../notes/index.html";
+        if (!specId) return notesBase;
+        const sp = specMetaById.get(specId);
+        if (!sp || !sp.lessonId) return notesBase;
+        return `${notesBase}#lesson=${encodeURIComponent(sp.lessonId)}&spec=${encodeURIComponent(sp.id)}`;
+      }
+
+      const checkSvg = '<svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="2 6.5 4.8 9.2 10 3"/></svg>';
+      document.getElementById("footer-edition").textContent = `${papers.length} Edexcel 4BI1 Papers`;
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function ansKey(paperId, partKey) {
+        return `${paperId}::${partKey}`;
+      }
+
+      function isPartChecked(paperId, pt) {
+        const st = ansMap[ansKey(paperId, pt.key)];
+        if (!st) return false;
+        if (pt.mcqOptions && pt.mcqOptions.length > 0) return Boolean(st.checked);
+        return Boolean(st.writtenChecked);
+      }
+
+      function updateProgressUI() {
+        if (viewMode === "topic") {
+          const allUnique = new Map();
+          for (const sc of flatSubchapters) {
+            for (const it of getSubchapterItems(sc, "ALL", "ALL")) {
+              allUnique.set(ansKey(it.paper.id, it.pt.key), it);
+            }
+          }
+          const total = allUnique.size;
+          let done = 0;
+          for (const [k, it] of allUnique.entries()) {
+            if (isPartChecked(it.paper.id, it.pt)) done++;
+          }
+          const pct = total ? Math.round((done / total) * 100) : 0;
+          elProgressText.textContent = `${done} / ${total} topic Qs checked`;
+          elProgressPct.textContent = `${pct}%`;
+          elProgressFill.style.width = `${pct}%`;
+          updateMcqScore();
+          return;
+        }
+        const total = papers.length;
+        const done = papers.filter((p) => Boolean(doneMap[p.id])).length;
+        const pct = total ? Math.round((done / total) * 100) : 0;
+        elProgressText.textContent = `${done} / ${total} papers completed`;
+        elProgressPct.textContent = `${pct}%`;
+        elProgressFill.style.width = `${pct}%`;
+        updateMcqScore();
+      }
+
+      const NEG_WORDS = new Set(["not", "no", "never", "neither", "nor", "without", "lack", "lacks", "lacking", "prevent", "prevents", "stop", "stops", "cant", "cannot", "dont", "doesnt", "didnt", "wont", "isnt", "arent", "wasnt", "werent"]);
+      const SYN_CANON = {
+        "higher": "more", "greater": "more", "larger": "more", "bigger": "more",
+        "increase": "more", "increases": "more", "increased": "more", "increasing": "more",
+        "faster": "fast", "quicker": "fast", "rapid": "fast", "rapidly": "fast", "quickly": "fast",
+        "lower": "less", "smaller": "less", "fewer": "less",
+        "decrease": "less", "decreases": "less", "decreased": "less", "decreasing": "less", "reduce": "less", "reduces": "less", "reduced": "less",
+        "slower": "slow", "slowly": "slow",
+        "sugar": "glucose", "sugars": "glucose",
+        "o2": "oxygen", "co2": "carbon dioxide", "h2o": "water",
+        "rbc": "red blood cell", "rbcs": "red blood cell",
+        "wbc": "white blood cell", "wbcs": "white blood cell",
+        "respire": "respir", "respires": "respir", "respiring": "respir", "respiration": "respir",
+        "photosynthesise": "photosynth", "photosynthesize": "photosynth", "photosynthesis": "photosynth",
+        "breathe": "inhal", "breathes": "inhal", "inhaled": "inhal", "inhale": "inhal",
+        "exhaled": "exhal", "exhale": "exhal",
+        "warm": "temp", "warmer": "temp", "hot": "temp", "hotter": "temp", "heat": "temp", "temperature": "temp",
+        "energy": "energi", "atp": "energi", "calories": "energi", "kilojoules": "energi",
+        "protein": "protein", "proteins": "protein", "polypeptide": "protein", "polypeptides": "protein"
+      };
+
+      function stemWord(w) {
+        w = w.toLowerCase().trim();
+        if (!w) return "";
+        if (SYN_CANON[w]) w = SYN_CANON[w];
+        const sufs = ["ations", "ation", "ments", "ment", "ness", "ities", "ity", "ings", "ing", "ies", "ied", "ed", "es", "s"];
+        for (const suf of sufs) {
+          if ((suf === "es" || suf === "s") && w.endsWith("ss")) continue;
+          if (w.length > suf.length + 2 && w.endsWith(suf)) {
+            if (suf === "ies" || suf === "ied") w = w.slice(0, -3) + "y";
+            else if (suf === "ing" && w.length >= 5 && ["us", "produc", "releas", "respir", "increas", "decreas", "reduc"].includes(w.slice(0, -3))) {
+              w = w.slice(0, -3) + "e";
+            } else {
+              w = w.slice(0, -suf.length);
+            }
+            break;
+          } else if (suf === "ed" && w.length === 4 && w.endsWith("ed")) {
+            w = w.slice(0, -1);
+            break;
+          }
+        }
+        if (SYN_CANON[w]) w = SYN_CANON[w];
+        return w;
+      }
+
+      function normalizeAnswerTokens(rawText) {
+        let txt = String(rawText || "").toLowerCase().replace(/['’]/g, "");
+        txt = txt
+          .replace(/\bco2\b/g, "carbon dioxide")
+          .replace(/\bo2\b/g, "oxygen")
+          .replace(/\bh2o\b/g, "water")
+          .replace(/\brbcs?\b/g, "red blood cell")
+          .replace(/\bwbcs?\b/g, "white blood cell");
+        const words = txt.match(/[a-z0-9%]+/g) || [];
+        const stemSet = new Set();
+        const clauses = txt.split(/[\n.;,]+/).map((c) => c.trim()).filter(Boolean);
+        const clauseStemSets = clauses.map((c) => {
+          const cw = c.match(/[a-z0-9%]+/g) || [];
+          const s = new Set();
+          for (const w of cw) {
+            if (NEG_WORDS.has(w)) s.add("not");
+            s.add(stemWord(w));
+          }
+          return s;
+        });
+        for (const w of words) {
+          if (NEG_WORDS.has(w)) stemSet.add("not");
+          const st = stemWord(w);
+          if (st) {
+            for (const part of st.split(/\s+/)) stemSet.add(part);
+          }
+        }
+        return { stemSet, clauseStemSets };
+      }
+
+      function extractUserNumbers(rawText) {
+        const work = String(rawText || "").replace(/\u2212/g, "-");
+        const nums = [];
+        // Scientific notation: 9.2 x 10^-3 / 9.2e-3
+        const cleanedSci = work.replace(/(\d+(?:\.\d+)?)\s*(?:[×x*]\s*10\s*\^?\s*(-?\d+)|[eE]([+-]?\d+))/g, (_, a, b1, b2) => {
+          const exp = parseInt(b1 !== undefined ? b1 : b2, 10);
+          const v = parseFloat(a) * Math.pow(10, exp);
+          if (!Number.isNaN(v)) nums.push(v);
+          return " ";
+        });
+        // Fractions: 3/8
+        const cleanedFrac = cleanedSci.replace(/\b(\d+)\s*\/\s*(\d+)\b/g, (_, a, b) => {
+          const den = parseFloat(b);
+          if (den !== 0) nums.push(parseFloat(a) / den);
+          return " ";
+        });
+        const cleanCommas = cleanedFrac.replace(/(\d)\s*,\s*(\d{3}\b)/g, "$1$2").replace(/(\d)\s+(\d{3}\b)/g, "$1$2");
+        const matches = cleanCommas.match(/-?\d+(?:\.\d+)?/g) || [];
+        for (const m of matches) {
+          const v = parseFloat(m);
+          if (!Number.isNaN(v)) nums.push(v);
+        }
+        return nums;
+      }
+
+      function numMatchesTarget(userNums, target) {
+        if (Array.isArray(target)) {
+          const [lo, hi] = target;
+          return userNums.some((u) => u >= lo - 1e-6 && u <= hi + 1e-6);
+        }
+        const tol = Math.max(1e-5, Math.abs(target) * 0.005);
+        return userNums.some((u) => Math.abs(u - target) <= tol);
+      }
+
+      function scoreWrittenPart(pt, userText) {
+        const ms = pt.ms || {};
+        const maxMarks = ms.marks || pt.marks || 1;
+        const text = String(userText || "").trim();
+        if (!text) return { awarded: 0, maxMarks, items: [], empty: true };
+
+        // Case 1: grid/text-input MCQ without radio cards
+        if (ms.correctOption && (!pt.mcqOptions || pt.mcqOptions.length === 0)) {
+          const m = text.toUpperCase().match(/\b([ABCD])\b/);
+          const ok = m && m[1] === ms.correctOption;
+          return {
+            awarded: ok ? maxMarks : 0,
+            maxMarks,
+            items: [{ hit: Boolean(ok), label: `Correct option: ${ms.correctOption}` }]
+          };
+        }
+
+        const mps = ms.markPoints || [];
+        if (mps.length === 0) {
+          return { awarded: null, maxMarks, items: [], manualOnly: true };
+        }
+
+        const { stemSet, clauseStemSets } = normalizeAnswerTokens(text);
+        const userNums = extractUserNumbers(text);
+        const usedPlaceholders = new Set();
+        let rawScore = 0;
+        const items = [];
+
+        for (const mp of mps) {
+          let hit = false;
+          if (mp.nums && mp.nums.length > 0 && userNums.length > 0) {
+            if (mp.nums.some((t) => numMatchesTarget(userNums, t))) hit = true;
+          }
+          if (!hit && mp.alts && mp.alts.length > 0) {
+            if (mp.placeholderGroup) {
+              for (const alt of mp.alts) {
+                const kw = alt[0];
+                if (usedPlaceholders.has(mp.placeholderGroup + "::" + kw)) continue;
+                if (alt.every((tok) => stemSet.has(tok))) {
+                  hit = true;
+                  usedPlaceholders.add(mp.placeholderGroup + "::" + kw);
+                  break;
+                }
+              }
+            } else {
+              for (const alt of mp.alts) {
+                const req = alt.length <= 2 ? alt.length : Math.ceil(alt.length * 0.67);
+                const needsNeg = alt.includes("not");
+                const matchInSet = (s) => {
+                  if (needsNeg && !s.has("not")) return false;
+                  let cnt = 0;
+                  for (const tok of alt) if (s.has(tok)) cnt++;
+                  return cnt >= req;
+                };
+                if (needsNeg) {
+                  // Negation must appear in the same sentence/clause as the concept
+                  if (clauseStemSets.some(matchInSet) || (clauseStemSets.length <= 1 && matchInSet(stemSet))) {
+                    hit = true;
+                    break;
+                  }
+                } else if (matchInSet(stemSet)) {
+                  hit = true;
+                  break;
+                }
+              }
+            }
+          }
+          if (hit) rawScore += (mp.marks || 1);
+          items.push({ hit, label: mp.label });
+        }
+
+        const awarded = Math.min(maxMarks, rawScore);
+        return { awarded, maxMarks, items };
+      }
+
+      function renderWrittenFeedbackHtml(res) {
+        if (!res) return "";
+        if (res.empty) {
+          return `<div class="written-feedback zero"><div class="wf-header"><span class="wf-score">Score: 0 / ${res.maxMarks} marks</span></div><div style="font-size:8.8pt;color:#7f1d1d;">Type an answer in the box above first, then click Check Answer.</div></div>`;
+        }
+        if (res.manualOnly) {
+          return `<div class="written-feedback part"><div class="wf-header"><span class="wf-score">Diagram / self-check task (${res.maxMarks} mark${res.maxMarks === 1 ? "" : "s"})</span></div><div style="font-size:8.8pt;">Compare your answer with the Official Mark Scheme below.</div></div>`;
+        }
+        const cls = res.awarded >= res.maxMarks ? "full" : (res.awarded > 0 ? "part" : "zero");
+        let h = `<div class="written-feedback ${cls}">`;
+        h += `<div class="wf-header"><span class="wf-score">Estimated Score: ${res.awarded} / ${res.maxMarks} mark${res.maxMarks === 1 ? "" : "s"}</span><span style="font-size:8.2pt;font-weight:500;color:#64748b;">Keyword &amp; value match</span></div>`;
+        h += `<ul class="wf-list">`;
+        for (const it of res.items) {
+          h += `<li class="wf-item ${it.hit ? "hit" : "miss"}"><span class="wf-icon">${it.hit ? "&#10003;" : "&#9675;"}</span><span>${escapeHtml(it.label)}</span></li>`;
+        }
+        h += `</ul></div>`;
+        return h;
+      }
+
+      function updateMcqScore() {
+        let entries = [];
+        let fallbackTotal = 0;
+        if (viewMode === "topic" && activeTopicSubId) {
+          const sub = subById.get(activeTopicSubId);
+          entries = getSubchapterItems(sub, activeSpecFilter, activePaperFilter).map((it) => ({ paper: it.paper, pt: it.pt }));
+        } else {
+          const p = papers[currentIdx];
+          fallbackTotal = p.totalMarks;
+          for (const q of p.questions) {
+            for (const pt of q.parts) {
+              entries.push({ paper: p, pt });
+            }
+          }
+        }
+        let totalMarks = 0;
+        let scoredMarks = 0;
+        let checkedCount = 0;
+        for (const { paper: p, pt } of entries) {
+          if (pt.kind !== "answerable" || !pt.ms) continue;
+          const m = pt.marks || pt.ms.marks || 0;
+          totalMarks += m;
+          const st = ansMap[ansKey(p.id, pt.key)];
+          if (!st) continue;
+          if (pt.mcqOptions && pt.mcqOptions.length > 0 && pt.ms.correctOption) {
+            if (st.checked) {
+              checkedCount++;
+              if (st.choice === pt.ms.correctOption) scoredMarks += m;
+            }
+          } else if (st.writtenChecked && typeof st.awarded === "number") {
+            checkedCount++;
+            scoredMarks += Math.min(m, st.awarded);
+          }
+        }
+        elMcqScorePill.textContent = checkedCount > 0 ? `Score: ${scoredMarks} / ${totalMarks}` : `Score: 0 / ${totalMarks || fallbackTotal}`;
+      }
+
+      function renderTopicTree() {
+        const q = searchQuery.trim().toLowerCase();
+        elTree.innerHTML = "";
+        let anyVisible = false;
+
+        for (const ch of topicsCatalog) {
+          const matchedSpecsBySub = new Map();
+          for (const sc of (ch.subchapters || [])) {
+            const specs = (sc.specs || []).filter((sp) => {
+              if (!q) return true;
+              if (ch.title.toLowerCase().includes(q) || sc.title.toLowerCase().includes(q)) return true;
+              if (sp.id.toLowerCase().includes(q) || sp.title.toLowerCase().includes(q)) return true;
+              return getSubchapterItems(sc, sp.id, "ALL").some((it) =>
+                (it.pt.html || "").toLowerCase().includes(q) || (it.q.introHtml || "").toLowerCase().includes(q)
+              );
+            });
+            if (specs.length > 0) matchedSpecsBySub.set(sc.id, specs);
+          }
+          const matchingSubs = (ch.subchapters || []).filter((sc) => matchedSpecsBySub.has(sc.id));
+          if (matchingSubs.length === 0) continue;
+          anyVisible = true;
+
+          const chHasActive = matchingSubs.some((sc) => sc.id === activeTopicSubId);
+          const chOpen = q ? true : openTopicChapters.has(ch.chapterNum);
+          const chTotalSpecs = (ch.subchapters || []).reduce((a, s) => a + (s.specs || []).length, 0);
+
+          const chEl = document.createElement("div");
+          chEl.className = "year-group" + (chOpen ? " open" : "");
+
+          const chBtn = document.createElement("button");
+          chBtn.type = "button";
+          chBtn.className = "year-btn";
+          chBtn.innerHTML = `
+            <span class="year-badge ${chHasActive ? "active" : ""}">Ch ${ch.chapterNum}</span>
+            <span class="year-meta">
+              <span class="year-name">${escapeHtml(ch.title.replace(/^Chapter \d+:\s*/, ""))}</span>
+              <span class="year-stats">${ch.subchapters.length} subchapters &middot; ${chTotalSpecs} topics</span>
+            </span>
+            <span class="chev">&#9656;</span>
+          `;
+          chBtn.addEventListener("click", () => {
+            if (openTopicChapters.has(ch.chapterNum)) {
+              openTopicChapters.delete(ch.chapterNum);
+            } else {
+              openTopicChapters.add(ch.chapterNum);
+              if (ch.subchapters.length <= 4) {
+                for (const s of ch.subchapters) openTopicSubchapters.add(s.id);
+              }
+            }
+            renderTree();
+          });
+          chEl.appendChild(chBtn);
+
+          const chBody = document.createElement("div");
+          chBody.className = "year-body";
+
+          for (const sc of matchingSubs) {
+            const subOpen = q ? true : openTopicSubchapters.has(sc.id);
+            const subHasActive = sc.id === activeTopicSubId;
+            const visibleSpecs = matchedSpecsBySub.get(sc.id) || [];
+
+            const subEl = document.createElement("div");
+            subEl.className = "topic-sub-group" + (subOpen ? " open" : "");
+
+            const subHdr = document.createElement("button");
+            subHdr.type = "button";
+            subHdr.className = "topic-sub-header" + (subHasActive ? " has-active" : "");
+            subHdr.innerHTML = `
+              <span style="flex:1;min-width:0;line-height:1.35;">${escapeHtml(sc.title)}</span>
+              <span style="display:inline-flex;align-items:center;gap:5px;flex-shrink:0;">
+                <span style="font-size:11px;font-weight:500;color:var(--text-muted);">${(sc.specs || []).length}</span>
+                <span class="chev" style="margin-top:0;">&#9656;</span>
+              </span>
+            `;
+            subHdr.addEventListener("click", () => {
+              if (openTopicSubchapters.has(sc.id)) openTopicSubchapters.delete(sc.id);
+              else openTopicSubchapters.add(sc.id);
+              renderTree();
+            });
+            subEl.appendChild(subHdr);
+
+            const subBody = document.createElement("div");
+            subBody.className = "topic-sub-body";
+
+            for (const sp of visibleSpecs) {
+              const items = getSubchapterItems(sc, sp.id, "ALL");
+              const doneCount = items.filter((it) => isPartChecked(it.paper.id, it.pt)).length;
+              const allDone = items.length > 0 && doneCount === items.length;
+              const isActive = sc.id === activeTopicSubId && activeSpecFilter === sp.id;
+
+              const spBtn = document.createElement("button");
+              spBtn.type = "button";
+              spBtn.className = "topic-spec-btn" + (isActive ? " active" : "");
+
+              const dot = document.createElement("span");
+              dot.className = "status-dot" + (allDone ? " read" : "");
+              if (allDone) dot.innerHTML = checkSvg;
+              else if (isActive) {
+                dot.style.borderColor = "var(--coursera-blue)";
+                dot.style.boxShadow = "inset 0 0 0 3px #ffffff";
+                dot.style.background = "var(--coursera-blue)";
+              }
+
+              const spInfo = document.createElement("span");
+              spInfo.className = "paper-info";
+              spInfo.innerHTML = `
+                <span class="paper-title">${escapeHtml(sp.title)}</span>
+                <span class="paper-sub">${items.length} Qs${doneCount ? ` &middot; ${doneCount} checked` : ""}</span>
+              `;
+
+              spBtn.appendChild(dot);
+              spBtn.appendChild(spInfo);
+              spBtn.addEventListener("click", () => {
+                selectTopic(sc.id, sp.id, "ALL");
+                if (window.innerWidth <= 900) elShell.classList.add("sidebar-collapsed");
+              });
+              subBody.appendChild(spBtn);
+            }
+
+            subEl.appendChild(subBody);
+            chBody.appendChild(subEl);
+          }
+
+          chEl.appendChild(chBody);
+          elTree.appendChild(chEl);
+        }
+
+        if (!anyVisible) {
+          elTree.innerHTML = `<div style="padding:20px;text-align:center;color:#64748b;font-size:13px;">No topics matched "${escapeHtml(searchQuery)}".</div>`;
+        }
+      }
+
+      function renderTree() {
+        elTabYear.classList.toggle("active", viewMode === "year");
+        elTabYear.setAttribute("aria-selected", String(viewMode === "year"));
+        elTabTopic.classList.toggle("active", viewMode === "topic");
+        elTabTopic.setAttribute("aria-selected", String(viewMode === "topic"));
+
+        if (viewMode === "topic") {
+          renderTopicTree();
+          return;
+        }
+        const q = searchQuery.trim().toLowerCase();
+        const activePaper = papers[currentIdx];
+        elTree.innerHTML = "";
+        let anyVisible = false;
+
+        for (const [yr, plist] of yearsList) {
+          const matchingPapers = q
+            ? plist.filter((p) => {
+                if (p.title.toLowerCase().includes(q) || String(yr).includes(q) || p.paperCode.toLowerCase().includes(q)) return true;
+                return p.questions.some((qu) => (qu.introHtml || "").toLowerCase().includes(q) || qu.parts.some((pt) => (pt.html || "").toLowerCase().includes(q)));
+              })
+            : plist;
+          if (matchingPapers.length === 0) continue;
+          anyVisible = true;
+
+          const yrDoneCount = plist.filter((p) => Boolean(doneMap[p.id])).length;
+          const yrDone = yrDoneCount === plist.length;
+          const yrHasActive = activePaper.year === yr;
+          const yrOpen = q ? true : openYears.has(yr);
+
+          const yrEl = document.createElement("div");
+          yrEl.className = "year-group" + (yrOpen ? " open" : "");
+
+          const yrBtn = document.createElement("button");
+          yrBtn.type = "button";
+          yrBtn.className = "year-btn";
+          yrBtn.innerHTML = `
+            <span class="year-badge ${yrDone ? "done" : yrHasActive ? "active" : ""}">${yr}</span>
+            <span class="year-meta">
+              <span class="year-name">${yr} Past Papers</span>
+              <span class="year-stats">${yrDoneCount}/${plist.length} completed</span>
+            </span>
+            <span class="chev">&#9656;</span>
+          `;
+          yrBtn.addEventListener("click", () => {
+            if (openYears.has(yr)) openYears.delete(yr);
+            else openYears.add(yr);
+            renderTree();
+          });
+          yrEl.appendChild(yrBtn);
+
+          const yrBody = document.createElement("div");
+          yrBody.className = "year-body";
+
+          for (const p of matchingPapers) {
+            const isActive = p.index === currentIdx;
+            const isDone = Boolean(doneMap[p.id]);
+            const isOpen = isActive || openPapers.has(p.id);
+
+            const pEl = document.createElement("div");
+            pEl.className = "paper-group" + (isActive ? " active" : "") + (isOpen ? " open" : "");
+
+            const pBtn = document.createElement("button");
+            pBtn.type = "button";
+            pBtn.className = "paper-btn";
+
+            const dot = document.createElement("span");
+            dot.className = "status-dot" + (isDone ? " read" : "");
+            dot.title = isDone ? "Mark uncompleted" : "Mark completed";
+            dot.innerHTML = isDone ? checkSvg : "";
+            dot.addEventListener("click", (ev) => {
+              ev.stopPropagation();
+              if (doneMap[p.id]) delete doneMap[p.id];
+              else doneMap[p.id] = true;
+              saveJSON(STORAGE_DONE, doneMap);
+              updateProgressUI();
+              renderFooterControls();
+              renderTree();
+            });
+
+            const pInfo = document.createElement("span");
+            pInfo.className = "paper-info";
+            pInfo.innerHTML = `
+              <span class="paper-title">${escapeHtml(p.title)}</span>
+              <span class="paper-sub">${escapeHtml(p.paperCode)} &middot; ${p.questions.length} Qs &middot; ${p.totalMarks} marks</span>
+            `;
+
+            const chev = document.createElement("span");
+            chev.className = "chev";
+            chev.innerHTML = "&#9656;";
+
+            pBtn.appendChild(dot);
+            pBtn.appendChild(pInfo);
+            pBtn.appendChild(chev);
+            pBtn.addEventListener("click", () => {
+              if (p.index === currentIdx) {
+                if (openPapers.has(p.id)) openPapers.delete(p.id);
+                else openPapers.add(p.id);
+                renderTree();
+              } else {
+                openPapers.add(p.id);
+                selectPaper(p.index);
+              }
+            });
+            pEl.appendChild(pBtn);
+
+            // Question quick-jump chips inside paper
+            const qNav = document.createElement("div");
+            qNav.className = "q-pills-nav";
+            for (const qu of p.questions) {
+              const chip = document.createElement("button");
+              chip.type = "button";
+              chip.className = "q-nav-chip";
+              chip.textContent = `Q${qu.num}`;
+              chip.title = `Jump to Question ${qu.num} (${qu.expectedMarks || "?"} marks)`;
+              chip.addEventListener("click", (ev) => {
+                ev.stopPropagation();
+                if (p.index !== currentIdx) {
+                  selectPaper(p.index, false);
+                }
+                setTimeout(() => {
+                  const target = document.getElementById(`q-${p.id}-${qu.num}`);
+                  if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+                }, 30);
+                if (window.innerWidth <= 900) elShell.classList.add("sidebar-collapsed");
+              });
+              qNav.appendChild(chip);
+            }
+            pEl.appendChild(qNav);
+            yrBody.appendChild(pEl);
+          }
+
+          yrEl.appendChild(yrBody);
+          elTree.appendChild(yrEl);
+        }
+
+        if (!anyVisible) {
+          elTree.innerHTML = `<div style="padding:20px;text-align:center;color:#64748b;font-size:13px;">No papers matched "${escapeHtml(searchQuery)}".</div>`;
+        }
+      }
+
+      function activeTopicSpecIndex() {
+        const idx = flatSpecs.findIndex((x) => x.subId === activeTopicSubId && x.specId === activeSpecFilter);
+        if (idx >= 0) return idx;
+        return flatSpecs.findIndex((x) => x.subId === activeTopicSubId);
+      }
+
+      function renderFooterControls() {
+        if (viewMode === "topic") {
+          const idx = activeTopicSpecIndex();
+          elTopPrev.disabled = idx <= 0;
+          elFooterPrev.disabled = idx <= 0;
+          elTopNext.disabled = idx < 0 || idx >= flatSpecs.length - 1;
+          elFooterDone.style.display = "none";
+
+          if (idx >= 0 && idx < flatSpecs.length - 1) {
+            const nxt = flatSpecs[idx + 1];
+            elFooterNext.className = "btn-primary";
+            elFooterNext.textContent = "Next Topic: " + nxt.title + " \u2192";
+            elFooterNext.disabled = false;
+          } else {
+            elFooterNext.className = "btn-primary completed-mode";
+            elFooterNext.textContent = "All 65 Topics Completed!";
+            elFooterNext.disabled = true;
+          }
+          return;
+        }
+
+        elFooterDone.style.display = "";
+        elFooterNext.disabled = false;
+        const p = papers[currentIdx];
+        const done = Boolean(doneMap[p.id]);
+        elTopPrev.disabled = currentIdx === 0;
+        elFooterPrev.disabled = currentIdx === 0;
+        elTopNext.disabled = currentIdx === papers.length - 1;
+
+        elFooterDone.className = "btn-status" + (done ? " is-read" : "");
+        elFooterDone.innerHTML = done ? `${checkSvg} Completed` : `&#9675; Mark Completed`;
+
+        if (currentIdx < papers.length - 1) {
+          const nxt = papers[currentIdx + 1];
+          elFooterNext.className = "btn-primary" + (done ? " completed-mode" : "");
+          elFooterNext.textContent = (done ? "Next: " : "Mark Done & Next: ") + nxt.title + " \u2192";
+          elFooterNext.disabled = false;
+        } else {
+          elFooterNext.className = "btn-primary completed-mode";
+          elFooterNext.textContent = done ? "All Papers Completed!" : "Mark Final Paper Completed";
+        }
+      }
+
+      function renderAnswerablePartHtml(p, q, pt, { topicMode = false } = {}) {
+        const aKey = ansKey(p.id, pt.key);
+        const saved = ansMap[aKey] || {};
+        const hasMcq = pt.mcqOptions && pt.mcqOptions.length > 0;
+        const ms = pt.ms;
+        const msOpen = showAllMs || Boolean(saved.msOpen);
+        const partCodeText = escapeHtml(pt.label || `Q${q.num}`);
+
+        let html = `<div class="answerable-part" data-akey="${escapeHtml(aKey)}">`;
+        html += `
+          <div class="part-top-row">
+            <div class="part-code">${partCodeText}</div>
+            <div class="part-body">${pt.html}</div>
+            ${topicMode ? "" : `<span class="marks-badge">[${pt.marks}]</span>`}
+          </div>
+        `;
+
+        if (hasMcq && pt.mcqTableHeaders) {
+          html += `<div class="mcq-table-wrap"><table class="mcq-table"><thead>${pt.mcqTableHeaders}</thead><tbody>`;
+          for (const opt of pt.mcqOptions) {
+            const isSel = saved.choice === opt.key;
+            let cls = "mcq-option mcq-option-row";
+            if (saved.checked && ms && ms.correctOption) {
+              if (opt.key === ms.correctOption) cls += " correct";
+              else if (isSel && opt.key !== ms.correctOption) cls += " wrong";
+            } else if (isSel) {
+              cls += " selected";
+            }
+            html += `<tr class="${cls}" data-opt="${opt.key}"><td><span class="mcq-letter">${opt.key}</span></td>`;
+            for (const cellHtml of (opt.cells || [opt.html])) {
+              html += `<td>${cellHtml}</td>`;
+            }
+            html += `</tr>`;
+          }
+          html += `</tbody></table></div>`;
+        } else if (hasMcq) {
+          html += `<div class="mcq-list${pt.mcqBare ? " mcq-bare-list" : ""}">`;
+          for (const opt of pt.mcqOptions) {
+            const isSel = saved.choice === opt.key;
+            let cls = "mcq-option";
+            if (saved.checked && ms && ms.correctOption) {
+              if (opt.key === ms.correctOption) cls += " correct";
+              else if (isSel && opt.key !== ms.correctOption) cls += " wrong";
+            } else if (isSel) {
+              cls += " selected";
+            }
+            html += `
+              <div class="${cls}" data-opt="${opt.key}">
+                <span class="mcq-letter">${opt.key}</span>
+                <span>${opt.html}</span>
+              </div>
+            `;
+          }
+          html += `</div>`;
+        } else if (!pt.hasBlankTable && !pt.html.includes("inline-blank") && !pt.html.includes("tbl-input")) {
+          const rows = Math.min(7, Math.max(2, pt.marks || 2));
+          html += `
+            <div class="written-box-wrap">
+              <textarea class="written-input" rows="${rows}" placeholder="Type your answer / working here...">${escapeHtml(saved.text || "")}</textarea>
+            </div>
+          `;
+        }
+
+        html += `<div class="part-controls">`;
+        if (hasMcq) {
+          html += `<button type="button" class="btn-check-mcq">Check Answer</button>`;
+          if (saved.checked && ms && ms.correctOption) {
+            const ok = saved.choice === ms.correctOption;
+            html += `<span class="mcq-feedback ${ok ? "ok" : "bad"}">${ok ? "Correct!" : "Incorrect \u2014 Correct answer: " + ms.correctOption}</span>`;
+          }
+        } else if (ms) {
+          html += `<button type="button" class="btn-check-written">Check Answer</button>`;
+        }
+        if (ms) {
+          html += `<button type="button" class="btn-ms ${msOpen ? "open" : ""}">${msOpen ? "Hide Mark Scheme" : "Show Mark Scheme"}</button>`;
+        } else {
+          html += `<span style="font-size:8.8pt;color:#94a3b8;">(No separate MS entry matched for ${escapeHtml(pt.key)})</span>`;
+        }
+        if (Array.isArray(pt.specIds) && pt.specIds.length > 0) {
+          html += `<span class="part-notes-wrap">`;
+          for (const sid of pt.specIds) {
+            html += `<a class="btn-revision-notes" href="${escapeHtml(getSpecNotesHref(sid))}" title="Open revision notes for Spec ${escapeHtml(sid)}">Revision Notes (${escapeHtml(sid)}) &rarr;</a>`;
+          }
+          html += `</span>`;
+        }
+        html += `</div>`;
+
+        if (!hasMcq && saved.writtenChecked && ms) {
+          const combinedText = [saved.text || "", ...(saved.blanks || [])].filter(Boolean).join(" | ");
+          html += renderWrittenFeedbackHtml(scoreWrittenPart(pt, combinedText));
+        }
+
+        if (ms) {
+          html += `
+            <div class="ms-drawer ${msOpen ? "open" : ""}">
+              <div class="ms-heading">Official Mark Scheme &middot; ${escapeHtml(pt.key)} (${ms.marks || pt.marks} mark${(ms.marks || pt.marks) === 1 ? "" : "s"})</div>
+              <div class="ms-ans">${ms.answerHtml || ""}</div>
+              ${ms.guidanceHtml ? `<div class="ms-guidance"><strong>Additional guidance:</strong> ${ms.guidanceHtml}</div>` : ""}
+            </div>
+          `;
+        }
+
+        html += `</div>`;
+        return html;
+      }
+
+      function stripTags(h) {
+        return String(h || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+      }
+
+      function renderTopicSheet() {
+        const sub = subById.get(activeTopicSubId);
+        const ch = chapterBySubId.get(activeTopicSubId);
+        if (!sub || !ch) {
+          elPaperSheet.innerHTML = `<p>No topic selected.</p>`;
+          return;
+        }
+
+        const allInSub = getSubchapterItems(sub, "ALL", "ALL");
+        const filtered = getSubchapterItems(sub, activeSpecFilter, activePaperFilter);
+        const totalMarks = filtered.reduce((acc, it) => acc + (it.pt.marks || 0), 0);
+
+        // Determine notes deep-link target
+        let targetSpecObj = (sub.specs || [])[0];
+        if (activeSpecFilter !== "ALL") {
+          const m = (sub.specs || []).find((s) => s.id === activeSpecFilter);
+          if (m) targetSpecObj = m;
+        }
+        const notesHref = targetSpecObj ? getSpecNotesHref(targetSpecObj.id) : getSpecNotesHref(null);
+        const notesBtnLabel = activeSpecFilter !== "ALL"
+          ? `Revision Notes (${escapeHtml(activeSpecFilter)}) &rarr;`
+          : `Open Revision Notes &rarr;`;
+
+        let html = `
+          <div class="paper-header-box">
+            <div class="paper-board">${escapeHtml(ch.title)} &middot; Topical Past Papers</div>
+            <h2 class="paper-main-title">${escapeHtml(sub.title)}</h2>
+            <div class="paper-meta-row">
+              <span><strong>Subparts shown:</strong> ${filtered.length}</span>
+              <span><strong>Total marks:</strong> ${totalMarks}</span>
+              <a class="notes-link-pill" href="${escapeHtml(notesHref)}">${notesBtnLabel}</a>
+            </div>
+            <div class="topic-filters-bar">
+              <button type="button" class="filter-chip ${activeSpecFilter === "ALL" ? "active" : ""}" data-spec-filter="ALL">All (${allInSub.length})</button>
+        `;
+
+        for (const sp of (sub.specs || [])) {
+          const spCnt = allInSub.filter((it) => it.matchedSpecs.includes(sp.id)).length;
+          html += `<button type="button" class="filter-chip ${activeSpecFilter === sp.id ? "active" : ""}" data-spec-filter="${escapeHtml(sp.id)}">${escapeHtml(sp.title)} (${spCnt})</button>`;
+        }
+
+        html += `<span class="topic-filter-sep"></span>`;
+        for (const [val, lbl] of [["ALL", "All Papers"], ["1B", "Paper 1B"], ["2B", "Paper 2B"]]) {
+          html += `<button type="button" class="filter-chip ${activePaperFilter === val ? "active" : ""}" data-tier-filter="${val}">${lbl}</button>`;
+        }
+        html += `</div></div>`;
+
+        if (filtered.length === 0) {
+          html += `<div style="padding:28px 0;color:#64748b;">No subparts match the active filter combination.</div>`;
+        } else {
+          for (const it of filtered) {
+            const p = it.paper;
+            const q = it.q;
+            const pt = it.pt;
+            const mText = pt.marks === 1 ? "1 mark" : `${pt.marks} marks`;
+            const hasLongPassage = q.introHtml && (
+              q.introHtml.includes("passage-para") ||
+              (!/<(img|svg|table)\b/i.test(q.introHtml) && stripTags(q.introHtml).length > 520)
+            );
+
+            html += `<article class="topic-item">`;
+            html += `<div class="topic-item-head">`;
+            html += `<button type="button" class="source-pill" data-jump-paper="${escapeHtml(p.id)}" data-jump-q="${q.num}" title="Open full ${escapeHtml(p.title)} Q${q.num}">${escapeHtml(p.title)} &middot; Q${escapeHtml(pt.key)}</button>`;
+            for (const sid of pt.specIds) {
+              html += `<span class="spec-pill">Spec ${escapeHtml(sid)}</span>`;
+            }
+            html += `<span class="marks-badge">[${pt.marks}]</span>`;
+            html += `</div>`;
+
+            if (q.introHtml || it.ctxStems.length > 0) {
+              html += `<div class="topic-ctx">`;
+              if (q.introHtml) {
+                if (hasLongPassage) {
+                  html += `<details class="ctx-passage"><summary>Show Source Reading Passage (${escapeHtml(p.title)} Q${q.num})</summary><div class="question-intro" style="margin-top:8pt;">${q.introHtml}</div></details>`;
+                } else {
+                  html += `<div class="question-intro" style="margin-bottom:4pt;">${q.introHtml}</div>`;
+                }
+              }
+              for (const st of it.ctxStems) {
+                html += `<div class="part-stem"><div class="part-code">${escapeHtml(st.label)}</div><div class="part-body">${st.html}</div></div>`;
+              }
+              html += `</div>`;
+            }
+
+            html += renderAnswerablePartHtml(p, q, pt, { topicMode: true });
+            html += `</article>`;
+          }
+          html += `<div class="topic-notes-bottom-bar"><a class="btn-revision-notes" href="${escapeHtml(notesHref)}">${notesBtnLabel}</a></div>`;
+        }
+
+        elPaperSheet.innerHTML = html;
+
+        for (const btn of elPaperSheet.querySelectorAll("[data-spec-filter]")) {
+          btn.addEventListener("click", () => {
+            activeSpecFilter = btn.dataset.specFilter;
+            selectTopic(activeTopicSubId, activeSpecFilter, activePaperFilter, true);
+          });
+        }
+        for (const btn of elPaperSheet.querySelectorAll("[data-tier-filter]")) {
+          btn.addEventListener("click", () => {
+            activePaperFilter = btn.dataset.tierFilter;
+            selectTopic(activeTopicSubId, activeSpecFilter, activePaperFilter, true);
+          });
+        }
+        for (const btn of elPaperSheet.querySelectorAll("[data-jump-paper]")) {
+          btn.addEventListener("click", () => {
+            const targetPid = btn.dataset.jumpPaper;
+            const targetQ = parseInt(btn.dataset.jumpQ, 10);
+            const foundIdx = papers.findIndex((x) => x.id === targetPid);
+            if (foundIdx >= 0) {
+              viewMode = "year";
+              selectPaper(foundIdx, false);
+              setTimeout(() => {
+                const el = document.getElementById(`q-${targetPid}-${targetQ}`);
+                if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+              }, 35);
+            }
+          });
+        }
+
+        wirePaperInteractions();
+      }
+
+      function renderPaperSheet() {
+        if (viewMode === "topic") {
+          renderTopicSheet();
+          return;
+        }
+        const p = papers[currentIdx];
+        let html = `
+          <div class="paper-header-box">
+            <div class="paper-board">Pearson Edexcel International GCSE Biology (${escapeHtml(p.paperCode)})</div>
+            <h2 class="paper-main-title">${escapeHtml(p.title)}</h2>
+            <div class="paper-meta-row">
+              <span><strong>Time allowed:</strong> ${escapeHtml(p.duration)}</span>
+              <span><strong>Total marks:</strong> ${p.totalMarks}</span>
+              <span><strong>Questions:</strong> ${p.questions.length}</span>
+            </div>
+          </div>
+        `;
+
+        for (const q of p.questions) {
+          const qMarkText = q.expectedMarks ? `(Total: ${q.expectedMarks} marks)` : "";
+          html += `<section class="question-block" id="q-${escapeHtml(p.id)}-${q.num}">`;
+          html += `
+            <div class="question-head">
+              <h3 class="question-title">Question ${q.num}</h3>
+              <span class="question-marks-total">${qMarkText}</span>
+            </div>
+          `;
+          if (q.introHtml) {
+            html += `<div class="question-intro">${q.introHtml}</div>`;
+          }
+
+          for (const pt of q.parts) {
+            if (pt.kind === "stem") {
+              html += `
+                <div class="part-stem">
+                  <div class="part-code">${escapeHtml(pt.label)}</div>
+                  <div class="part-body">${pt.html}</div>
+                </div>
+              `;
+              continue;
+            }
+
+            html += renderAnswerablePartHtml(p, q, pt, { topicMode: false });
+          }
+
+          html += `</section>`;
+        }
+
+        elPaperSheet.innerHTML = html;
+        wirePaperInteractions();
+      }
+
+      function wirePaperInteractions() {
+        for (const card of elPaperSheet.querySelectorAll(".answerable-part")) {
+          const aKey = card.dataset.akey;
+          const sepIdx = aKey.indexOf("::");
+          const cardPaperId = sepIdx >= 0 ? aKey.slice(0, sepIdx) : papers[currentIdx].id;
+          const cardPartKey = sepIdx >= 0 ? aKey.slice(sepIdx + 2) : aKey;
+          const cardPaper = paperById.get(cardPaperId) || papers[currentIdx];
+          const pt = findPartByKey(cardPaper, cardPartKey);
+
+          // MCQ selection
+          for (const optEl of card.querySelectorAll(".mcq-option")) {
+            optEl.addEventListener("click", () => {
+              const st = ansMap[aKey] || {};
+              st.choice = optEl.dataset.opt;
+              st.checked = false;
+              ansMap[aKey] = st;
+              saveJSON(STORAGE_ANS, ansMap);
+              for (const el of card.querySelectorAll(".mcq-option")) {
+                el.classList.remove("selected", "correct", "wrong");
+                if (el.dataset.opt === st.choice) el.classList.add("selected");
+              }
+              const fb = card.querySelector(".mcq-feedback");
+              if (fb) fb.remove();
+              updateMcqScore();
+            });
+          }
+
+          // Check MCQ button
+          const checkBtn = card.querySelector(".btn-check-mcq");
+          if (checkBtn && pt && pt.ms && pt.ms.correctOption) {
+            checkBtn.addEventListener("click", () => {
+              const st = ansMap[aKey] || {};
+              if (!st.choice) return;
+              st.checked = true;
+              ansMap[aKey] = st;
+              saveJSON(STORAGE_ANS, ansMap);
+              const corr = pt.ms.correctOption;
+              for (const el of card.querySelectorAll(".mcq-option")) {
+                el.classList.remove("selected", "correct", "wrong");
+                if (el.dataset.opt === corr) el.classList.add("correct");
+                else if (el.dataset.opt === st.choice) el.classList.add("wrong");
+              }
+              let fb = card.querySelector(".mcq-feedback");
+              if (!fb) {
+                fb = document.createElement("span");
+                checkBtn.insertAdjacentElement("afterend", fb);
+              }
+              const ok = st.choice === corr;
+              fb.className = "mcq-feedback " + (ok ? "ok" : "bad");
+              fb.textContent = ok ? "Correct!" : `Incorrect \u2014 Answer: ${corr}`;
+              updateProgressUI();
+              if (viewMode === "topic") renderTree();
+            });
+          }
+
+          // Collect saved inputs for inline blanks & tables inside this card
+          const blankInputs = Array.from(card.querySelectorAll(".inline-blank, .tbl-input"));
+          const savedInit = ansMap[aKey] || {};
+          if (blankInputs.length > 0) {
+            if (Array.isArray(savedInit.blanks)) {
+              blankInputs.forEach((inp, idx) => {
+                if (typeof savedInit.blanks[idx] === "string") inp.value = savedInit.blanks[idx];
+              });
+            }
+            blankInputs.forEach((inp) => {
+              inp.addEventListener("input", () => {
+                const st = ansMap[aKey] || {};
+                st.blanks = blankInputs.map((b) => b.value);
+                ansMap[aKey] = st;
+                saveJSON(STORAGE_ANS, ansMap);
+              });
+            });
+          }
+
+          // Written textarea autosave
+          const ta = card.querySelector(".written-input");
+          if (ta) {
+            ta.addEventListener("input", () => {
+              const st = ansMap[aKey] || {};
+              st.text = ta.value;
+              ansMap[aKey] = st;
+              saveJSON(STORAGE_ANS, ansMap);
+            });
+          }
+
+          // Check Written Answer button
+          const checkWrittenBtn = card.querySelector(".btn-check-written");
+          if (checkWrittenBtn && pt && pt.ms) {
+            checkWrittenBtn.addEventListener("click", () => {
+              const curText = ta ? ta.value : "";
+              const curBlanks = blankInputs.map((b) => b.value);
+              const combined = [curText, ...curBlanks].filter((x) => x && x.trim()).join(" | ");
+              const res = scoreWrittenPart(pt, combined);
+              const st = ansMap[aKey] || {};
+              st.text = curText;
+              if (curBlanks.length > 0) st.blanks = curBlanks;
+              st.writtenChecked = true;
+              st.awarded = typeof res.awarded === "number" ? res.awarded : 0;
+              ansMap[aKey] = st;
+              saveJSON(STORAGE_ANS, ansMap);
+
+              const oldFb = card.querySelector(".written-feedback");
+              if (oldFb) oldFb.remove();
+              const controlsEl = card.querySelector(".part-controls");
+              controlsEl.insertAdjacentHTML("afterend", renderWrittenFeedbackHtml(res));
+              updateProgressUI();
+              if (viewMode === "topic") renderTree();
+            });
+          }
+
+          // Mark Scheme toggle
+          const msBtn = card.querySelector(".btn-ms");
+          const drawer = card.querySelector(".ms-drawer");
+          if (msBtn && drawer) {
+            msBtn.addEventListener("click", () => {
+              const nextOpen = !drawer.classList.contains("open");
+              drawer.classList.toggle("open", nextOpen);
+              msBtn.classList.toggle("open", nextOpen);
+              msBtn.textContent = nextOpen ? "Hide Mark Scheme" : "Show Mark Scheme";
+              const st = ansMap[aKey] || {};
+              st.msOpen = nextOpen;
+              ansMap[aKey] = st;
+              saveJSON(STORAGE_ANS, ansMap);
+            });
+          }
+        }
+      }
+
+      function findPartByKey(paper, pkey) {
+        for (const q of paper.questions) {
+          for (const pt of q.parts) {
+            if (pt.key === pkey) return pt;
+          }
+        }
+        return null;
+      }
+
+      function selectTopic(subId, specFilter = "ALL", paperFilter = "ALL", scrollTop = true) {
+        const sub = subById.get(subId) || flatSubchapters[0];
+        if (!sub) return;
+        viewMode = "topic";
+        activeTopicSubId = sub.id;
+        activeSpecFilter = specFilter || "ALL";
+        activePaperFilter = paperFilter || "ALL";
+        const ch = chapterBySubId.get(sub.id);
+        ensureTopicExpanded(sub);
+        const newHash = activeSpecFilter !== "ALL"
+          ? `#topic=${encodeURIComponent(sub.id)}&spec=${encodeURIComponent(activeSpecFilter)}`
+          : `#topic=${encodeURIComponent(sub.id)}`;
+        if (window.location.hash !== newHash) {
+          history.replaceState(null, "", newHash);
+        }
+        const activeSp = activeSpecFilter !== "ALL" ? (sub.specs || []).find((s) => s.id === activeSpecFilter) : null;
+        elBreadcrumb.innerHTML = activeSp
+          ? `By Topic &rsaquo; Chapter ${ch.chapterNum} &rsaquo; ${escapeHtml(sub.title)} &rsaquo; <strong>${escapeHtml(activeSp.title)}</strong>`
+          : `By Topic &rsaquo; Chapter ${ch.chapterNum} &rsaquo; <strong>${escapeHtml(sub.title)}</strong>`;
+        renderPaperSheet();
+        updateProgressUI();
+        renderFooterControls();
+        renderTree();
+        if (scrollTop) elReaderScroll.scrollTop = 0;
+      }
+
+      function selectPaper(idx, scrollTop = true) {
+        if (idx < 0 || idx >= papers.length) return;
+        viewMode = "year";
+        currentIdx = idx;
+        const p = papers[currentIdx];
+        openYears.add(p.year);
+        openPapers.add(p.id);
+        saveJSON(STORAGE_LAST, p.id);
+        if (window.location.hash !== `#paper=${encodeURIComponent(p.id)}`) {
+          history.replaceState(null, "", `#paper=${encodeURIComponent(p.id)}`);
+        }
+        elBreadcrumb.innerHTML = `${p.year} &rsaquo; <strong>${escapeHtml(p.title)}</strong> (${escapeHtml(p.paperCode)})`;
+        renderPaperSheet();
+        updateProgressUI();
+        renderFooterControls();
+        renderTree();
+        if (scrollTop) elReaderScroll.scrollTop = 0;
+      }
+
+      elTabYear.addEventListener("click", () => {
+        if (viewMode === "year") return;
+        selectPaper(currentIdx, true);
+      });
+      elTabTopic.addEventListener("click", () => {
+        if (viewMode === "topic") return;
+        const firstSpec = flatSpecs[0];
+        const targetSub = activeTopicSubId || (firstSpec && firstSpec.subId);
+        const targetSpec = activeSpecFilter !== "ALL" ? activeSpecFilter : (firstSpec ? firstSpec.specId : "ALL");
+        selectTopic(targetSub, targetSpec, activePaperFilter, true);
+      });
+
+      document.getElementById("toggle-sidebar-btn").addEventListener("click", () => {
+        elShell.classList.toggle("sidebar-collapsed");
+      });
+
+      elToggleAllMs.addEventListener("click", () => {
+        showAllMs = !showAllMs;
+        elToggleAllMs.classList.toggle("active-toggle", showAllMs);
+        elToggleAllMs.textContent = showAllMs ? "Hide All Answers" : "Show All Answers";
+        renderPaperSheet();
+      });
+
+      elTopPrev.addEventListener("click", () => {
+        if (viewMode === "topic") {
+          const idx = activeTopicSpecIndex();
+          if (idx > 0) selectTopic(flatSpecs[idx - 1].subId, flatSpecs[idx - 1].specId);
+        } else {
+          selectPaper(currentIdx - 1);
+        }
+      });
+      elFooterPrev.addEventListener("click", () => {
+        if (viewMode === "topic") {
+          const idx = activeTopicSpecIndex();
+          if (idx > 0) selectTopic(flatSpecs[idx - 1].subId, flatSpecs[idx - 1].specId);
+        } else {
+          selectPaper(currentIdx - 1);
+        }
+      });
+      elTopNext.addEventListener("click", () => {
+        if (viewMode === "topic") {
+          const idx = activeTopicSpecIndex();
+          if (idx >= 0 && idx < flatSpecs.length - 1) selectTopic(flatSpecs[idx + 1].subId, flatSpecs[idx + 1].specId);
+        } else if (currentIdx < papers.length - 1) {
+          selectPaper(currentIdx + 1);
+        }
+      });
+
+      elFooterDone.addEventListener("click", () => {
+        if (viewMode === "topic") return;
+        const p = papers[currentIdx];
+        if (doneMap[p.id]) delete doneMap[p.id];
+        else doneMap[p.id] = true;
+        saveJSON(STORAGE_DONE, doneMap);
+        updateProgressUI();
+        renderFooterControls();
+        renderTree();
+      });
+
+      elFooterNext.addEventListener("click", () => {
+        if (viewMode === "topic") {
+          const idx = activeTopicSpecIndex();
+          if (idx >= 0 && idx < flatSpecs.length - 1) selectTopic(flatSpecs[idx + 1].subId, flatSpecs[idx + 1].specId);
+          return;
+        }
+        const p = papers[currentIdx];
+        doneMap[p.id] = true;
+        saveJSON(STORAGE_DONE, doneMap);
+        if (currentIdx < papers.length - 1) {
+          selectPaper(currentIdx + 1);
+        } else {
+          updateProgressUI();
+          renderFooterControls();
+          renderTree();
+        }
+      });
+
+      window.addEventListener("hashchange", () => {
+        if (parseHashState()) {
+          if (viewMode === "topic") selectTopic(activeTopicSubId, activeSpecFilter, "ALL", true);
+          else selectPaper(currentIdx, true);
+        }
+      });
+
+      elSearchInput.addEventListener("input", () => {
+        searchQuery = elSearchInput.value;
+        elSearchClear.classList.toggle("visible", searchQuery.length > 0);
+        renderTree();
+      });
+      elSearchClear.addEventListener("click", () => {
+        searchQuery = "";
+        elSearchInput.value = "";
+        elSearchClear.classList.remove("visible");
+        renderTree();
+      });
+
+      document.getElementById("reset-progress-btn").addEventListener("click", () => {
+        doneMap = {};
+        ansMap = {};
+        saveJSON(STORAGE_DONE, doneMap);
+        saveJSON(STORAGE_ANS, ansMap);
+        renderPaperSheet();
+        updateProgressUI();
+        renderFooterControls();
+        renderTree();
+      });
+
+      if (window.innerWidth <= 900) elShell.classList.add("sidebar-collapsed");
+      if (viewMode === "topic") selectTopic(activeTopicSubId, activeSpecFilter, activePaperFilter, true);
+      else selectPaper(currentIdx);
+    })();
+  </script>
+</body>
+</html>

@@ -21,7 +21,7 @@
       color: #231f20;
       font-family: "Segoe UI", Arial, sans-serif;
       font-size: 12pt;
-      line-height: 22pt;
+      line-height: 2;
       -webkit-print-color-adjust: exact;
       print-color-adjust: exact;
     }
@@ -32,15 +32,8 @@
     }
 
     @media screen {
-      body {
-        background: #f5f5f5;
-        padding: 20px 0;
-      }
-      .page-wrap {
-        background: #ffffff;
-        padding: 18mm 20mm;
-        box-shadow: 0 1px 6px rgba(0, 0, 0, 0.08);
-      }
+      body { background: #ffffff; padding: 28px 40px; }
+      .page-wrap { background: #ffffff; padding: 0; box-shadow: none; max-width: 1080px; }
     }
 
     .running-head {
@@ -83,7 +76,7 @@
     .spec-intro {
       margin: 0 0 14pt 0;
       font-size: 12pt;
-      line-height: 22pt;
+      line-height: 2;
     }
 
     .item {
