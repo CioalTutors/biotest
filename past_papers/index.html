@@ -63,9 +63,26 @@
     }
 
     .sidebar-header {
+      position: relative;
       padding: 16px 18px 14px 18px;
       border-bottom: 1px solid var(--border);
     }
+    .mobile-close-btn {
+      display: none;
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 30px;
+      height: 30px;
+      border-radius: 6px;
+      border: 1px solid var(--border-strong);
+      background: #ffffff;
+      color: var(--text-main);
+      font-size: 18px;
+      line-height: 1;
+      cursor: pointer;
+    }
+    .sidebar-backdrop { display: none; }
 
     .course-kicker {
       font-size: 11px;
@@ -1161,11 +1178,107 @@
     details.ctx-passage[open] summary::before { content: "▾ "; }
 
     @media (max-width: 900px) {
-      .sidebar { position: fixed; top: 0; left: 0; bottom: 0; box-shadow: 4px 0 18px rgba(15,23,42,0.14); }
-      .reader-scroll { padding: 18px 18px 40px 18px; }
+      .sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        width: min(86vw, 330px);
+        min-width: 0;
+        max-width: 86vw;
+        z-index: 40;
+        box-shadow: 4px 0 24px rgba(15,23,42,0.22);
+        transition: transform 0.22s ease;
+      }
+      .app-shell.sidebar-collapsed .sidebar {
+        margin-left: 0;
+        transform: translateX(-108%);
+        pointer-events: none;
+      }
+      .app-shell:not(.sidebar-collapsed) .sidebar-backdrop {
+        display: block;
+        position: fixed;
+        inset: 0;
+        background: rgba(15,23,42,0.42);
+        z-index: 30;
+      }
+      .mobile-close-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .topbar {
+        height: auto;
+        min-height: 48px;
+        padding: 8px 12px;
+        flex-wrap: wrap;
+        gap: 6px 8px;
+      }
+      .topbar-left { flex: 0 0 auto; gap: 8px; }
+      #toggle-sidebar-btn { flex-shrink: 0; }
+      .topbar-actions {
+        flex: 1 1 auto;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 5px;
+        min-width: 0;
+      }
+      .topbar-actions .icon-btn {
+        padding: 5px 9px;
+        font-size: 11.5px;
+      }
+      .mcq-score-pill {
+        padding: 4px 8px;
+        font-size: 11px;
+      }
+      .workspace { overflow-x: hidden; }
+      .reader-scroll { padding: 14px 14px 38px 14px; overflow-x: hidden; }
       #paper-sheet { padding: 0; }
       .breadcrumb { display: none; }
-      .mcq-list, .mcq-table-wrap, .written-box-wrap, .part-controls, .ms-drawer, .written-feedback { margin-left: 12pt; }
+      .qp-diagram { max-width: 100%; overflow: hidden; }
+      .qp-diagram img { max-width: 100% !important; width: auto !important; height: auto !important; }
+      .qp-table-wrap, .mcq-table-wrap { max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+      .mcq-list, .mcq-table-wrap, .written-box-wrap, .part-controls, .ms-drawer, .written-feedback { margin-left: 10pt; }
+    }
+    @media (max-width: 640px) {
+      .topbar {
+        justify-content: flex-start;
+        padding: 7px 10px;
+        gap: 6px;
+      }
+      .topbar-left, .topbar-actions {
+        display: contents;
+      }
+      .topbar #toggle-sidebar-btn,
+      .topbar .icon-btn {
+        padding: 5px 8px;
+        font-size: 11.5px;
+      }
+      .paper-main-title { font-size: 14.5pt; line-height: 1.3; }
+      .paper-meta-row { gap: 6pt 10pt; font-size: 9pt; }
+      .topic-filters-bar { gap: 4pt; }
+      .filter-chip { font-size: 8.5pt; padding: 3pt 8pt; }
+      .part-stem, .mcq-list, .mcq-table-wrap, .written-box-wrap, .part-controls, .ms-drawer, .written-feedback { margin-left: 0 !important; }
+      .part-top-row { gap: 6pt; }
+      .part-code { min-width: 24pt; font-size: 9.5pt; }
+      .topic-ctx { padding: 8pt 10pt; }
+      .passage-para { padding: 2pt 8pt; }
+      .passage-line { gap: 6pt; }
+      .inline-blank { min-width: 64pt; max-width: 100%; }
+      table.qp-table th, table.qp-table td, table.mcq-table th, table.mcq-table td { padding: 5pt 6pt; font-size: 9pt; }
+      .part-controls { gap: 6pt; }
+      .part-notes-wrap { margin-left: 0; }
+      .paper-footer, .footer-right {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+      }
+      .paper-footer .btn-secondary,
+      .paper-footer .btn-status,
+      .paper-footer .btn-primary {
+        width: 100%;
+        text-align: center;
+      }
     }
   </style>
 </head>
@@ -1173,6 +1286,7 @@
   <div class="app-shell" id="app-shell">
     <aside class="sidebar" id="sidebar" aria-label="Past papers by year and question">
       <div class="sidebar-header">
+        <button type="button" class="mobile-close-btn" id="mobile-close-btn" aria-label="Close papers panel">&times;</button>
         <div class="course-kicker">Edexcel IGCSE (4BI1)</div>
         <h1 class="course-title">Past Papers &amp; Mark Schemes</h1>
         <div class="progress-row">
@@ -1199,6 +1313,7 @@
         <button type="button" class="reset-btn" id="reset-progress-btn">Reset all progress</button>
       </div>
     </aside>
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
 
     <main class="workspace">
       <header class="topbar">
@@ -2594,6 +2709,10 @@
         renderTree();
       });
 
+      const elBackdrop = document.getElementById("sidebar-backdrop");
+      if (elBackdrop) elBackdrop.addEventListener("click", () => elShell.classList.add("sidebar-collapsed"));
+      const elMobClose = document.getElementById("mobile-close-btn");
+      if (elMobClose) elMobClose.addEventListener("click", () => elShell.classList.add("sidebar-collapsed"));
       if (window.innerWidth <= 900) elShell.classList.add("sidebar-collapsed");
       if (viewMode === "topic") selectTopic(activeTopicSubId, activeSpecFilter, activePaperFilter, true);
       else selectPaper(currentIdx);
