@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="560" height="190" viewBox="0 0 560 190">
+<text x="280" y="18" text-anchor="middle" font-size="11.2" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Active Immunity: Complementary Antibodies Binding Antigens</text>
+<circle cx="84" cy="100" r="34" fill="#e9d5ff" stroke="#4c1d95" stroke-width="1.6" />
+<circle cx="84" cy="100" r="24" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.1" />
+<text x="84" y="150" text-anchor="middle" font-size="9.2" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Lymphocyte</text>
+<text x="84" y="161" text-anchor="middle" font-size="8.0" fill="#000000" font-family="Segoe UI, Arial, sans-serif">(large round nucleus;</text>
+<text x="84" y="171" text-anchor="middle" font-size="8.0" fill="#000000" font-family="Segoe UI, Arial, sans-serif">secretes specific antibodies)</text>
+<line x1="128" y1="100" x2="172" y2="100" stroke="#2563eb" stroke-width="2.2" />
+<polygon points="179,100 171,96 171,104" fill="#2563eb" />
+<g transform="translate(200.0,88.0) rotate(90) scale(1.15)"><path d="M0,0 L0,-6 M0,-6 L-4.5,-10.5 M0,-6 L4.5,-10.5" fill="none" stroke="#2563eb" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(200.0,122.0) rotate(90) scale(1.15)"><path d="M0,0 L0,-6 M0,-6 L-4.5,-10.5 M0,-6 L4.5,-10.5" fill="none" stroke="#2563eb" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="196" y="54" text-anchor="middle" font-size="8.8" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Specific antibodies</text>
+<text x="196" y="64" text-anchor="middle" font-size="7.8" fill="#000000" font-family="Segoe UI, Arial, sans-serif">(proteins with complementary</text>
+<text x="196" y="74" text-anchor="middle" font-size="7.8" fill="#000000" font-family="Segoe UI, Arial, sans-serif">binding shape)</text>
+<ellipse cx="318" cy="102" rx="44" ry="26" fill="#86efac" stroke="#166534" stroke-width="1.5" />
+<polygon points="318,64 309,77 327,77" fill="#f97316" stroke="#9a3412" stroke-width="1.0" />
+<polygon points="318,140 309,127 327,127" fill="#f97316" stroke="#9a3412" stroke-width="1.0" />
+<polygon points="262,102 275,93 275,111" fill="#f97316" stroke="#9a3412" stroke-width="1.0" />
+<polygon points="374,102 361,93 361,111" fill="#f97316" stroke="#9a3412" stroke-width="1.0" />
+<g transform="translate(318.0,54.0) rotate(180) scale(1.15)"><path d="M0,0 L0,-6 M0,-6 L-4.5,-10.5 M0,-6 L4.5,-10.5" fill="none" stroke="#2563eb" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(318.0,150.0) rotate(0) scale(1.15)"><path d="M0,0 L0,-6 M0,-6 L-4.5,-10.5 M0,-6 L4.5,-10.5" fill="none" stroke="#2563eb" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(253.0,102.0) rotate(90) scale(1.15)"><path d="M0,0 L0,-6 M0,-6 L-4.5,-10.5 M0,-6 L4.5,-10.5" fill="none" stroke="#2563eb" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(383.0,102.0) rotate(-90) scale(1.15)"><path d="M0,0 L0,-6 M0,-6 L-4.5,-10.5 M0,-6 L4.5,-10.5" fill="none" stroke="#2563eb" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="318" y="168" text-anchor="middle" font-size="9.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Pathogen + antigens</text>
+<text x="318" y="179" text-anchor="middle" font-size="8.0" fill="#000000" font-family="Segoe UI, Arial, sans-serif">bound directly by complementary antibodies</text>
+<line x1="406.0" y1="74.0" x2="325.0" y2="71.0" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" /><line x1="406.0" y1="74.0" x2="325.0" y2="71.0" stroke="#231f20" stroke-width="0.9" stroke-linecap="round" /><circle cx="325.0" cy="71.0" r="1.7" fill="#231f20" />
+<text x="410" y="72" font-size="8.8" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Specific antigen</text>
+<text x="410" y="82" font-size="7.8" fill="#000000" font-family="Segoe UI, Arial, sans-serif">(unique surface shape)</text>
+<line x1="406.0" y1="126.0" x2="372.0" y2="108.0" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" /><line x1="406.0" y1="126.0" x2="372.0" y2="108.0" stroke="#231f20" stroke-width="0.9" stroke-linecap="round" /><circle cx="372.0" cy="108.0" r="1.7" fill="#231f20" />
+<text x="410" y="122" font-size="8.6" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Destruction / marking:</text>
+<text x="410" y="132" font-size="7.8" fill="#000000" font-family="Segoe UI, Arial, sans-serif">• direct pathogen destruction</text>
+<text x="410" y="142" font-size="7.8" fill="#000000" font-family="Segoe UI, Arial, sans-serif">• clump / mark pathogens for</text>
+<text x="410" y="152" font-size="7.8" fill="#000000" font-family="Segoe UI, Arial, sans-serif">  destruction by phagocytes</text>
+</svg>

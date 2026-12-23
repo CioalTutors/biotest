@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 170" width="560" height="190">
+<style>text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #000000; }</style>
+
+<text x="250" y="16" font-size="11.5" font-weight="700" text-anchor="middle" fill="#000000">Test Cross: Identifying Unknown Dominant Genotype (BB vs Bb)</text>
+
+
+<text x="122" y="34" font-size="9.5" font-weight="700" text-anchor="middle" fill="#000000">Case 1: Unknown is BB × bb</text>
+<rect x="46" y="44" width="44" height="18" fill="#f1f5f9" stroke="#000" stroke-width="1" /><text x="68" y="56" font-size="7.5" text-anchor="middle" fill="#000000">BB / bb</text>
+<rect x="90" y="44" width="52" height="18" fill="#fef3c7" stroke="#000" stroke-width="1" /><text x="116" y="56" font-size="8.5" font-weight="700" text-anchor="middle" fill="#000000">B</text>
+<rect x="142" y="44" width="52" height="18" fill="#fef3c7" stroke="#000" stroke-width="1" /><text x="168" y="56" font-size="8.5" font-weight="700" text-anchor="middle" fill="#000000">B</text>
+
+<rect x="46" y="62" width="44" height="22" fill="#f1f5f9" stroke="#000" stroke-width="1" /><text x="68" y="76" font-size="8.5" font-weight="700" text-anchor="middle" fill="#000000">b</text>
+<rect x="90" y="62" width="52" height="22" fill="#fef9c3" stroke="#000" stroke-width="1" /><text x="116" y="72" font-size="8.2" font-weight="700" text-anchor="middle" fill="#000000">Bb</text><text x="116" y="81" font-size="6.8" text-anchor="middle" fill="#000000">(Brown)</text>
+<rect x="142" y="62" width="52" height="22" fill="#fef9c3" stroke="#000" stroke-width="1" /><text x="168" y="72" font-size="8.2" font-weight="700" text-anchor="middle" fill="#000000">Bb</text><text x="168" y="81" font-size="6.8" text-anchor="middle" fill="#000000">(Brown)</text>
+
+<rect x="46" y="84" width="44" height="22" fill="#f1f5f9" stroke="#000" stroke-width="1" /><text x="68" y="98" font-size="8.5" font-weight="700" text-anchor="middle" fill="#000000">b</text>
+<rect x="90" y="84" width="52" height="22" fill="#fef9c3" stroke="#000" stroke-width="1" /><text x="116" y="94" font-size="8.2" font-weight="700" text-anchor="middle" fill="#000000">Bb</text><text x="116" y="103" font-size="6.8" text-anchor="middle" fill="#000000">(Brown)</text>
+<rect x="142" y="84" width="52" height="22" fill="#fef9c3" stroke="#000" stroke-width="1" /><text x="168" y="94" font-size="8.2" font-weight="700" text-anchor="middle" fill="#000000">Bb</text><text x="168" y="103" font-size="6.8" text-anchor="middle" fill="#000000">(Brown)</text>
+
+<text x="122" y="124" font-size="8.5" font-weight="700" text-anchor="middle" fill="#000000">100% dominant phenotype (all Brown)</text>
+<text x="122" y="136" font-size="7.8" text-anchor="middle" fill="#000000">→ Unknown parent is homozygous (BB)</text>
+
+<line x1="250" y1="30" x2="250" y2="144" stroke="#cbd5e1" stroke-width="1" />
+
+
+<text x="378" y="34" font-size="9.5" font-weight="700" text-anchor="middle" fill="#000000">Case 2: Unknown is Bb × bb</text>
+<rect x="302" y="44" width="44" height="18" fill="#f1f5f9" stroke="#000" stroke-width="1" /><text x="324" y="56" font-size="7.5" text-anchor="middle" fill="#000000">Bb / bb</text>
+<rect x="346" y="44" width="52" height="18" fill="#fef3c7" stroke="#000" stroke-width="1" /><text x="372" y="56" font-size="8.5" font-weight="700" text-anchor="middle" fill="#000000">B</text>
+<rect x="398" y="44" width="52" height="18" fill="#f1f5f9" stroke="#000" stroke-width="1" /><text x="424" y="56" font-size="8.5" font-weight="700" text-anchor="middle" fill="#000000">b</text>
+
+<rect x="302" y="62" width="44" height="22" fill="#f1f5f9" stroke="#000" stroke-width="1" /><text x="324" y="76" font-size="8.5" font-weight="700" text-anchor="middle" fill="#000000">b</text>
+<rect x="346" y="62" width="52" height="22" fill="#fef9c3" stroke="#000" stroke-width="1" /><text x="372" y="72" font-size="8.2" font-weight="700" text-anchor="middle" fill="#000000">Bb</text><text x="372" y="81" font-size="6.8" text-anchor="middle" fill="#000000">(Brown)</text>
+<rect x="398" y="62" width="52" height="22" fill="#ffffff" stroke="#000" stroke-width="1" /><text x="424" y="72" font-size="8.2" font-weight="700" text-anchor="middle" fill="#000000">bb</text><text x="424" y="81" font-size="6.8" text-anchor="middle" fill="#000000">(White)</text>
+
+<rect x="302" y="84" width="44" height="22" fill="#f1f5f9" stroke="#000" stroke-width="1" /><text x="324" y="98" font-size="8.5" font-weight="700" text-anchor="middle" fill="#000000">b</text>
+<rect x="346" y="84" width="52" height="22" fill="#fef9c3" stroke="#000" stroke-width="1" /><text x="372" y="94" font-size="8.2" font-weight="700" text-anchor="middle" fill="#000000">Bb</text><text x="372" y="103" font-size="6.8" text-anchor="middle" fill="#000000">(Brown)</text>
+<rect x="398" y="84" width="52" height="22" fill="#ffffff" stroke="#000" stroke-width="1" /><text x="424" y="94" font-size="8.2" font-weight="700" text-anchor="middle" fill="#000000">bb</text><text x="424" y="103" font-size="6.8" text-anchor="middle" fill="#000000">(White)</text>
+
+<text x="378" y="124" font-size="8.5" font-weight="700" text-anchor="middle" fill="#000000">1 Brown : 1 White offspring</text>
+<text x="378" y="136" font-size="7.8" text-anchor="middle" fill="#000000">→ Recessive offspring proves parent is heterozygous (Bb)</text>
+
+<text x="250" y="158" font-size="8" text-anchor="middle" fill="#000000">Cross the individual with a known homozygous recessive (bb) because recessive gametes reveal hidden alleles</text>
+
+</svg>

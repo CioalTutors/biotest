@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="610" height="250" viewBox="0 0 610 250">
+<text x="115" y="20" text-anchor="middle" font-size="10.8" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">1. DNA Molecule (Double Helix)</text>
+<text x="415" y="20" text-anchor="middle" font-size="10.8" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">2. Comparing DNA Base Sequences (A, T, C, G)</text>
+<line x1="226" y1="28" x2="226" y2="238" stroke="#cbd5e1" stroke-width="1.1" />
+<rect x="73.3" y="55.0" width="11.7" height="6" rx="1.4" fill="#fca5a5" stroke="#334155" stroke-width="0.7" />
+<rect x="87.0" y="55.0" width="11.7" height="6" rx="1.4" fill="#fde68a" stroke="#334155" stroke-width="0.7" />
+<rect x="60.5" y="73.0" width="24.5" height="6" rx="1.4" fill="#93c5fd" stroke="#334155" stroke-width="0.7" />
+<rect x="87.0" y="73.0" width="24.5" height="6" rx="1.4" fill="#86efac" stroke="#334155" stroke-width="0.7" />
+<rect x="65.7" y="91.0" width="19.3" height="6" rx="1.4" fill="#fde68a" stroke="#334155" stroke-width="0.7" />
+<rect x="87.0" y="91.0" width="19.3" height="6" rx="1.4" fill="#fca5a5" stroke="#334155" stroke-width="0.7" />
+<rect x="61.9" y="137.0" width="23.1" height="6" rx="1.4" fill="#86efac" stroke="#334155" stroke-width="0.7" />
+<rect x="87.0" y="137.0" width="23.1" height="6" rx="1.4" fill="#93c5fd" stroke="#334155" stroke-width="0.7" />
+<rect x="62.9" y="155.0" width="22.1" height="6" rx="1.4" fill="#fca5a5" stroke="#334155" stroke-width="0.7" />
+<rect x="87.0" y="155.0" width="22.1" height="6" rx="1.4" fill="#fde68a" stroke="#334155" stroke-width="0.7" />
+<rect x="64.2" y="201.0" width="20.8" height="6" rx="1.4" fill="#86efac" stroke="#334155" stroke-width="0.7" />
+<rect x="87.0" y="201.0" width="20.8" height="6" rx="1.4" fill="#93c5fd" stroke="#334155" stroke-width="0.7" />
+<polyline points="86.0,46 89.9,49 93.7,52 97.3,55 100.7,58 103.9,61 106.7,64 109.1,67 111.1,70 112.5,73 113.5,76 114.0,79 113.9,82 113.3,85 112.1,88 110.5,91 108.3,94 105.8,97 102.9,100 99.6,103 96.1,106 92.4,109 88.6,112 84.7,115 80.9,118 77.1,121 73.5,124 70.2,127 67.1,130 64.5,133 62.2,136 60.4,139 59.1,142 58.3,145 58.0,148 58.3,151 59.1,154 60.4,157 62.2,160 64.5,163 67.1,166 70.2,169 73.5,172 77.1,175 80.9,178 84.7,181 88.6,184 92.4,187 96.1,190 99.6,193 102.9,196 105.8,199 108.3,202 110.5,205 112.1,208 113.3,211 113.9,214 114.0,217 113.5,220" fill="none" stroke="#ffffff" stroke-width="6.8" stroke-linecap="round" />
+<polyline points="86.0,46 89.9,49 93.7,52 97.3,55 100.7,58 103.9,61 106.7,64 109.1,67 111.1,70 112.5,73 113.5,76 114.0,79 113.9,82 113.3,85 112.1,88 110.5,91 108.3,94 105.8,97 102.9,100 99.6,103 96.1,106 92.4,109 88.6,112 84.7,115 80.9,118 77.1,121 73.5,124 70.2,127 67.1,130 64.5,133 62.2,136 60.4,139 59.1,142 58.3,145 58.0,148 58.3,151 59.1,154 60.4,157 62.2,160 64.5,163 67.1,166 70.2,169 73.5,172 77.1,175 80.9,178 84.7,181 88.6,184 92.4,187 96.1,190 99.6,193 102.9,196 105.8,199 108.3,202 110.5,205 112.1,208 113.3,211 113.9,214 114.0,217 113.5,220" fill="none" stroke="#0d9488" stroke-width="4.4" stroke-linecap="round" />
+<polyline points="86.0,46 82.1,49 78.3,52 74.7,55 71.3,58 68.1,61 65.3,64 62.9,67 60.9,70 59.5,73 58.5,76 58.0,79 58.1,82 58.7,85 59.9,88 61.5,91 63.7,94 66.2,97 69.1,100 72.4,103 75.9,106 79.6,109 83.4,112 87.3,115 91.1,118 94.9,121 98.5,124 101.8,127 104.9,130 107.5,133 109.8,136 111.6,139 112.9,142 113.7,145 114.0,148 113.7,151 112.9,154 111.6,157 109.8,160 107.5,163 104.9,166 101.8,169 98.5,172 94.9,175 91.1,178 87.3,181 83.4,184 79.6,187 75.9,190 72.4,193 69.1,196 66.2,199 63.7,202 61.5,205 59.9,208 58.7,211 58.1,214 58.0,217 58.5,220" fill="none" stroke="#ffffff" stroke-width="6.8" stroke-linecap="round" />
+<polyline points="86.0,46 82.1,49 78.3,52 74.7,55 71.3,58 68.1,61 65.3,64 62.9,67 60.9,70 59.5,73 58.5,76 58.0,79 58.1,82 58.7,85 59.9,88 61.5,91 63.7,94 66.2,97 69.1,100 72.4,103 75.9,106 79.6,109 83.4,112 87.3,115 91.1,118 94.9,121 98.5,124 101.8,127 104.9,130 107.5,133 109.8,136 111.6,139 112.9,142 113.7,145 114.0,148 113.7,151 112.9,154 111.6,157 109.8,160 107.5,163 104.9,166 101.8,169 98.5,172 94.9,175 91.1,178 87.3,181 83.4,184 79.6,187 75.9,190 72.4,193 69.1,196 66.2,199 63.7,202 61.5,205 59.9,208 58.7,211 58.1,214 58.0,217 58.5,220" fill="none" stroke="#2563eb" stroke-width="4.4" stroke-linecap="round" />
+<line x1="112" y1="68" x2="146" y2="54" stroke="#ffffff" stroke-width="2.2" /><line x1="112" y1="68" x2="146" y2="54" stroke="#1e293b" stroke-width="1.05" /><circle cx="112" cy="68" r="1.8" fill="#1e293b" />
+<text x="150" y="54" font-size="8.6" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Two strands</text>
+<text x="150" y="64" font-size="7.6" fill="#000000" font-family="Segoe UI, Arial, sans-serif">(coiled helix)</text>
+<line x1="100" y1="140" x2="146" y2="140" stroke="#ffffff" stroke-width="2.2" /><line x1="100" y1="140" x2="146" y2="140" stroke="#1e293b" stroke-width="1.05" /><circle cx="100" cy="140" r="1.8" fill="#1e293b" />
+<text x="150" y="138" font-size="8.6" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Chemical bases</text>
+<text x="150" y="148" font-size="7.6" fill="#000000" font-family="Segoe UI, Arial, sans-serif">A, T, C &amp; G along</text>
+<text x="150" y="158" font-size="7.6" fill="#000000" font-family="Segoe UI, Arial, sans-serif">each DNA strand</text>
+<text x="86" y="238" text-anchor="middle" font-size="7.8" fill="#000000" font-family="Segoe UI, Arial, sans-serif">DNA carries inherited genetic information</text>
+<text x="328" y="65" text-anchor="end" font-size="8.8" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Species A</text>
+<text x="328" y="75" text-anchor="end" font-size="7.4" fill="#000000" font-family="Segoe UI, Arial, sans-serif">(e.g. Chimpanzee)</text>
+<rect x="338" y="56" width="21" height="21" rx="3.5" fill="#fca5a5" stroke="#dc2626" stroke-width="0.95" />
+<text x="348.5" y="70.2" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">A</text>
+<rect x="363" y="56" width="21" height="21" rx="3.5" fill="#fde68a" stroke="#d97706" stroke-width="0.95" />
+<text x="373.5" y="70.2" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">T</text>
+<rect x="388" y="56" width="21" height="21" rx="3.5" fill="#86efac" stroke="#16a34a" stroke-width="0.95" />
+<text x="398.5" y="70.2" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">G</text>
+<rect x="413" y="56" width="21" height="21" rx="3.5" fill="#93c5fd" stroke="#2563eb" stroke-width="0.95" />
+<text x="423.5" y="70.2" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">C</text>
+<rect x="438" y="56" width="21" height="21" rx="3.5" fill="#93c5fd" stroke="#2563eb" stroke-width="0.95" />
+<text x="448.5" y="70.2" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">C</text>
+<rect x="463" y="56" width="21" height="21" rx="3.5" fill="#fca5a5" stroke="#dc2626" stroke-width="0.95" />
+<text x="473.5" y="70.2" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">A</text>
+<rect x="488" y="56" width="21" height="21" rx="3.5" fill="#fde68a" stroke="#d97706" stroke-width="0.95" />
+<text x="498.5" y="70.2" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">T</text>
+<rect x="513" y="56" width="21" height="21" rx="3.5" fill="#86efac" stroke="#16a34a" stroke-width="0.95" />
+<text x="523.5" y="70.2" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">G</text>
+<rect x="538" y="56" width="21" height="21" rx="3.5" fill="#fca5a5" stroke="#dc2626" stroke-width="0.95" />
+<text x="548.5" y="70.2" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">A</text>
+<rect x="563" y="56" width="21" height="21" rx="3.5" fill="#93c5fd" stroke="#2563eb" stroke-width="0.95" />
+<text x="573.5" y="70.2" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">C</text>
+<text x="338" y="93" font-size="7.8" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Reference sequence</text>
+<text x="328" y="123" text-anchor="end" font-size="8.8" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Species B</text>
+<text x="328" y="133" text-anchor="end" font-size="7.4" fill="#000000" font-family="Segoe UI, Arial, sans-serif">(e.g. Human)</text>
+<rect x="338" y="114" width="21" height="21" rx="3.5" fill="#fca5a5" stroke="#dc2626" stroke-width="0.95" />
+<text x="348.5" y="128.2" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">A</text>
+<rect x="363" y="114" width="21" height="21" rx="3.5" fill="#fde68a" stroke="#d97706" stroke-width="0.95" />
+<text x="373.5" y="128.2" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">T</text>
+<rect x="388" y="114" width="21" height="21" rx="3.5" fill="#86efac" stroke="#16a34a" stroke-width="0.95" />
+<text x="398.5" y="128.2" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">G</text>
+<rect x="413" y="114" width="21" height="21" rx="3.5" fill="#93c5fd" stroke="#2563eb" stroke-width="0.95" />
+<text x="423.5" y="128.2" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">C</text>
+<rect x="438" y="114" width="21" height="21" rx="3.5" fill="#93c5fd" stroke="#2563eb" stroke-width="0.95" />
+<text x="448.5" y="128.2" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">C</text>
+<rect x="463" y="114" width="21" height="21" rx="3.5" fill="#fca5a5" stroke="#dc2626" stroke-width="0.95" />
+<text x="473.5" y="128.2" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">A</text>
+<rect x="488" y="114" width="21" height="21" rx="3.5" fill="#fde68a" stroke="#d97706" stroke-width="0.95" />
+<text x="498.5" y="128.2" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">T</text>
+<rect x="513" y="114" width="21" height="21" rx="3.5" fill="#86efac" stroke="#16a34a" stroke-width="0.95" />
+<text x="523.5" y="128.2" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">G</text>
+<rect x="538" y="114" width="21" height="21" rx="3.5" fill="#fca5a5" stroke="#dc2626" stroke-width="0.95" />
+<text x="548.5" y="128.2" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">A</text>
+<rect x="563" y="114" width="21" height="21" rx="3.5" fill="#fde68a" stroke="#111827" stroke-width="1.7" />
+<text x="573.5" y="128.2" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">T</text>
+<circle cx="573.5" cy="139.5" r="1.8" fill="#b91c1c" />
+<text x="338" y="151" font-size="7.8" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">9 / 10 bases match → closely related (recent ancestor)</text>
+<text x="328" y="181" text-anchor="end" font-size="8.8" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Species C</text>
+<text x="328" y="191" text-anchor="end" font-size="7.4" fill="#000000" font-family="Segoe UI, Arial, sans-serif">(e.g. Lizard)</text>
+<rect x="338" y="172" width="21" height="21" rx="3.5" fill="#fca5a5" stroke="#dc2626" stroke-width="0.95" />
+<text x="348.5" y="186.2" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">A</text>
+<rect x="363" y="172" width="21" height="21" rx="3.5" fill="#93c5fd" stroke="#111827" stroke-width="1.7" />
+<text x="373.5" y="186.2" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">C</text>
+<circle cx="373.5" cy="197.5" r="1.8" fill="#b91c1c" />
+<rect x="388" y="172" width="21" height="21" rx="3.5" fill="#fde68a" stroke="#111827" stroke-width="1.7" />
+<text x="398.5" y="186.2" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">T</text>
+<circle cx="398.5" cy="197.5" r="1.8" fill="#b91c1c" />
+<rect x="413" y="172" width="21" height="21" rx="3.5" fill="#fca5a5" stroke="#111827" stroke-width="1.7" />
+<text x="423.5" y="186.2" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">A</text>
+<circle cx="423.5" cy="197.5" r="1.8" fill="#b91c1c" />
+<rect x="438" y="172" width="21" height="21" rx="3.5" fill="#93c5fd" stroke="#2563eb" stroke-width="0.95" />
+<text x="448.5" y="186.2" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">C</text>
+<rect x="463" y="172" width="21" height="21" rx="3.5" fill="#86efac" stroke="#111827" stroke-width="1.7" />
+<text x="473.5" y="186.2" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">G</text>
+<circle cx="473.5" cy="197.5" r="1.8" fill="#b91c1c" />
+<rect x="488" y="172" width="21" height="21" rx="3.5" fill="#86efac" stroke="#111827" stroke-width="1.7" />
+<text x="498.5" y="186.2" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">G</text>
+<circle cx="498.5" cy="197.5" r="1.8" fill="#b91c1c" />
+<rect x="513" y="172" width="21" height="21" rx="3.5" fill="#fde68a" stroke="#111827" stroke-width="1.7" />
+<text x="523.5" y="186.2" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">T</text>
+<circle cx="523.5" cy="197.5" r="1.8" fill="#b91c1c" />
+<rect x="538" y="172" width="21" height="21" rx="3.5" fill="#fde68a" stroke="#111827" stroke-width="1.7" />
+<text x="548.5" y="186.2" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">T</text>
+<circle cx="548.5" cy="197.5" r="1.8" fill="#b91c1c" />
+<rect x="563" y="172" width="21" height="21" rx="3.5" fill="#93c5fd" stroke="#2563eb" stroke-width="0.95" />
+<text x="573.5" y="186.2" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">C</text>
+<text x="338" y="209" font-size="7.8" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">3 / 10 bases match → distantly related (older ancestor)</text>
+<text x="415" y="238" text-anchor="middle" font-size="7.8" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Fewer base differences between species = more recent common ancestor</text>
+</svg>

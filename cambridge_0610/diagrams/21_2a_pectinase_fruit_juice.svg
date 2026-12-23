@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 232" width="580" height="232" font-family="'Segoe UI', Arial, sans-serif">
+  <rect width="580" height="232" fill="#ffffff"/>
+  <text x="290" y="19" text-anchor="middle" font-size="13" font-weight="700" fill="#000000">Pectinase in Fruit Juice Production (Clarification &amp; Higher Yield)</text>
+
+  <!-- Authentic 0610_w18_qp_52 Fig. 1.1 tubes spaced cleanly apart -->
+  <g transform="translate(36, 38) scale(0.84) translate(-201.0, -158.0)">
+    <path xmlns="http://www.w3.org/2000/svg" transform="matrix(1,0,0,-1,205.5989,320.37184)" d="M0 0C0-8.054 6.529-14.583 14.583-14.583 22.637-14.583 29.167-8.054 29.167 0L29.169 132.405C29.169 130.505 27.628 128.964 25.728 128.964H3.441C1.541 128.964 0 130.505 0 132.405Z" fill="#d4a359" />
+<g xmlns="http://www.w3.org/2000/svg">
+<path transform="matrix(1,0,0,-1,201.7495,159.10004)" stroke-width="1" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#231f20" d="M0 0C2.126 0 3.849-1.723 3.849-3.849V-161.272C3.849-169.326 10.379-175.855 18.433-175.855 26.487-175.855 33.016-169.326 33.016-161.272L33.018-3.829C33.018-1.703 34.742 .02 36.868 .02" />
+<path transform="matrix(1,0,0,-1,234.768,187.96674)" stroke-width="1" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#231f20" d="M0 0C0-1.9-1.541-3.441-3.441-3.441H-25.728C-27.628-3.441-29.169-1.9-29.169 0" />
+</g>
+  </g>
+  <g transform="translate(76, 38) scale(0.84) translate(-201.0, -158.0)">
+    <path xmlns="http://www.w3.org/2000/svg" transform="matrix(1,0,0,-1,286.44023,320.37184)" d="M0 0C0-8.054 6.529-14.583 14.583-14.583 22.637-14.583 29.167-8.054 29.167 0L29.169 132.405C29.169 130.505 27.628 128.964 25.728 128.964H3.441C1.541 128.964 0 130.505 0 132.405Z" fill="#fef08a" />
+<path xmlns="http://www.w3.org/2000/svg" transform="matrix(1,0,0,-1,307.6556,310.36744)" d="M0 0C-.126-.028-.25-.067-.378-.083-.912-.149-1.452-.09-1.986-.031-2.078-.021-2.17-.01-2.262 0H-21.215V-10.004C-21.215-18.058-14.686-24.588-6.632-24.588 1.422-24.588 7.951-18.058 7.951-10.004L7.952 0Z" fill="#92400e" />
+<g xmlns="http://www.w3.org/2000/svg">
+<path transform="matrix(1,0,0,-1,282.5909,159.10004)" stroke-width="1" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#231f20" d="M0 0C2.126 0 3.849-1.723 3.849-3.849V-161.272C3.849-169.326 10.379-175.855 18.433-175.855 26.487-175.855 33.016-169.326 33.016-161.272L33.018-3.829C33.018-1.703 34.742 .02 36.868 .02" />
+<path transform="matrix(1,0,0,-1,315.6094,187.96674)" stroke-width="1" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#231f20" d="M0 0C0-1.9-1.541-3.441-3.441-3.441H-25.728C-27.628-3.441-29.169-1.9-29.169 0" />
+</g>
+  </g>
+
+  <!-- Arrow between left (x~52) and right (x~160) tubes -->
+  <line x1="80" y1="115" x2="128" y2="115" stroke="#000000" stroke-width="1.6"/>
+  <polygon points="134.0,115.0 128.2,117.6 128.2,112.4" fill="#000000"/>
+  <text x="107" y="96" text-anchor="middle" font-size="8.8" font-weight="700" fill="#000000">+ Pectinase</text>
+  <text x="107" y="106" text-anchor="middle" font-size="8.2" fill="#000000">(40 °C)</text>
+
+  <text x="52" y="206" text-anchor="middle" font-size="9.2" font-weight="700" fill="#000000">Before:</text>
+  <text x="52" y="218" text-anchor="middle" font-size="8.8" fill="#000000">cloudy juice</text>
+
+  <text x="160" y="206" text-anchor="middle" font-size="9.2" font-weight="700" fill="#000000">After:</text>
+  <text x="160" y="218" text-anchor="middle" font-size="8.8" fill="#000000">clear juice</text>
+
+  <line x1="176" y1="175" x2="210" y2="175" stroke="#000000" stroke-width="1.0"/>
+  <text x="214" y="173" font-size="8.6" font-weight="600" fill="#000000">Settled pectin</text>
+  <text x="214" y="184" font-size="8.6" font-weight="600" fill="#000000">precipitate</text>
+
+  <!-- Right side: Clear biological mechanism summary (well-spaced from left panel) -->
+  <text x="428" y="54" text-anchor="middle" font-size="11" font-weight="700" fill="#000000">How Pectinase Works</text>
+  <text x="310" y="76" font-size="9.6" font-weight="700" fill="#000000">1. Breaks down insoluble pectin:</text>
+  <text x="318" y="90" font-size="9.1" fill="#000000">digests pectin in plant cell walls into smaller</text>
+  <text x="318" y="103" font-size="9.1" fill="#000000">soluble sugars.</text>
+
+  <text x="310" y="124" font-size="9.6" font-weight="700" fill="#000000">2. Increases juice volume extracted:</text>
+  <text x="318" y="138" font-size="9.1" fill="#000000">crushed fruit cells release more liquid juice.</text>
+
+  <text x="310" y="159" font-size="9.6" font-weight="700" fill="#000000">3. Clarifies cloudy juice:</text>
+  <text x="318" y="173" font-size="9.1" fill="#000000">suspended haze dissolves and debris settles.</text>
+</svg>

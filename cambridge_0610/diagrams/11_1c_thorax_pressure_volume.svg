@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="548" height="344" viewBox="0 0 548 344">
+<text x="274" y="18" text-anchor="middle" font-size="11.2" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Thorax Volume and Pressure Changes During One Breath</text>
+<g transform="translate(36, 22) scale(0.92)">
+<rect x="120" y="38" width="109" height="278" fill="#eff6ff" stroke="none" />
+<rect x="229" y="38" width="109" height="278" fill="#fff7ed" stroke="none" />
+<line x1="86.5" y1="108" x2="365" y2="108" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3" />
+<text x="372" y="106" font-size="8.6" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Atmospheric pressure</text>
+<text x="372" y="116" font-size="8.0" fill="#000000" font-family="Segoe UI, Arial, sans-serif">(~760 mmHg)</text>
+<line x1="229" y1="38" x2="229" y2="316" stroke="#94a3b8" stroke-width="1.0" stroke-dasharray="3,3" />
+<path d="M125.74 23.45L114.90 20.54L125.74 17.64L125.74 23.45" fill="#231f20" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+
+<path d="M330.83 23.45L341.67 20.54L330.83 17.64L330.83 23.45" fill="#231f20" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+
+<path d="M89.46 42.72L86.55 31.88L83.65 42.72L89.46 42.72" fill="#231f20" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+
+<path d="M86.55 173.61L86.55 40.74" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+
+<path d="M86.55 67.25C96.55 59.49 104.98 54.56 110.64 54.56C131.91 54.56 175.64 162.28 197.84 162.28C221.05 162.28 308.22 54.56 334.64 54.56C343.56 54.56 356.43 73.52 370.01 95.52" fill="none" stroke="#231f20" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+
+<path d="M359.18 176.52L370.02 173.61L359.18 170.71L359.18 176.52" fill="#231f20" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+
+<path d="M89.46 184.46L86.55 173.61L83.65 184.46L89.46 184.46" fill="#231f20" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+
+<path d="M125.74 187.86L114.90 184.95L125.74 182.05L125.74 187.86" fill="#231f20" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+
+<path d="M217.44 187.86L228.28 184.95L217.44 182.05L217.44 187.86" fill="#231f20" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+
+<path d="M239.12 187.86L228.28 184.95L239.12 182.05L239.12 187.86" fill="#231f20" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+
+<path d="M330.83 187.86L341.67 184.95L330.83 182.05L330.83 187.86" fill="#231f20" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+
+<path d="M86.55 315.35L86.55 182.47" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+
+<path d="M123.76 184.95L219.42 184.95" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+
+<path d="M237.14 184.95L332.81 184.95" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+
+<path d="M86.55 293.37C101.37 303.05 113.65 309.68 120.57 309.68C138.49 309.68 207.89 218.97 228.28 218.97C253.94 218.97 333.91 289.44 370.02 306.15" fill="none" stroke="#231f20" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+
+<path d="M359.18 318.25L370.02 315.35L359.18 312.44L359.18 318.25" fill="#231f20" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+
+<text x="175" y="199" text-anchor="middle" font-size="9.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Inhalation (A)</text>
+<text x="284" y="199" text-anchor="middle" font-size="9.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Exhalation (B)</text>
+<text x="148" y="152" text-anchor="middle" font-size="7.6" fill="#000000" font-family="Segoe UI, Arial, sans-serif">pressure drops</text>
+<text x="148" y="161" text-anchor="middle" font-size="7.6" fill="#000000" font-family="Segoe UI, Arial, sans-serif">below atmospheric</text>
+<text x="268" y="54" text-anchor="middle" font-size="7.6" fill="#000000" font-family="Segoe UI, Arial, sans-serif">pressure rises</text>
+<text x="268" y="63" text-anchor="middle" font-size="7.6" fill="#000000" font-family="Segoe UI, Arial, sans-serif">above atmospheric</text>
+<text x="229" y="24" text-anchor="middle" font-size="9.4" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">One complete breath</text>
+<text x="80" y="99" text-anchor="end" font-size="9.2" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Pressure in</text>
+<text x="80" y="111" text-anchor="end" font-size="9.2" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">the thorax</text>
+<text x="80" y="244" text-anchor="end" font-size="9.2" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Volume of air</text>
+<text x="80" y="256" text-anchor="end" font-size="9.2" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">in the thorax</text>
+<text x="229" y="335" text-anchor="middle" font-size="9.4" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Time</text>
+</g>
+</svg>

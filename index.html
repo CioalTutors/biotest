@@ -1,1546 +1,348 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
+  <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Edexcel IGCSE Biology (4BI1) - Course Notes Viewer</title>
-  <style id="app-chrome-style">
+  <title>IGCSE Biology · Revision Notes &amp; Past Papers</title>
+  <style>
     :root {
-      --bg-app: #f4f6f9;
-      --bg-surface: #ffffff;
-      --bg-subtle: #f8fafc;
-      --bg-hover: #f1f5f9;
-      --bg-active: #ecfdf5;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #64748b;
       --border: #e2e8f0;
       --border-strong: #cbd5e1;
-      --text-main: #1e293b;
-      --text-muted: #64748b;
-      --coursera-blue: #15803d;
-      --coursera-blue-hover: #166534;
-      --complete-green: #15803d;
-      --complete-bg: #dcfce7;
-      --triple-bg: #f3e8ff;
-      --triple-text: #6b21a8;
-      --sidebar-w: 344px;
+      --accent: #0f172a;
+      --accent-soft: #f1f5f9;
+      --accent-border: #cbd5e1;
     }
-
-    * {
-      box-sizing: border-box;
+    body[data-board="cambridge"] {
+      --accent: #0f7b4c;
+      --accent-soft: #ecfdf5;
+      --accent-border: #86efac;
     }
-
+    body[data-board="edexcel"] {
+      --accent: #0056d2;
+      --accent-soft: #eff6ff;
+      --accent-border: #93c5fd;
+    }
+    * { box-sizing: border-box; }
     html, body {
       margin: 0;
       padding: 0;
-      height: 100%;
-      background: var(--bg-app);
-      color: var(--text-main);
-      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
-      overflow: hidden;
+      min-height: 100%;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
     }
-
-    .app-shell {
-      display: flex;
-      height: 100vh;
-      width: 100vw;
-      overflow: hidden;
-    }
-
-    /* ---------------- Left Coursera-style Sidebar ---------------- */
-    .sidebar {
-      width: var(--sidebar-w);
-      min-width: var(--sidebar-w);
-      height: 100%;
-      background: var(--bg-surface);
-      border-right: 1px solid var(--border);
-      display: flex;
-      flex-direction: column;
-      transition: margin-left 0.22s ease, opacity 0.2s ease;
-      z-index: 20;
-    }
-
-    .app-shell.sidebar-collapsed .sidebar {
-      margin-left: calc(-1 * var(--sidebar-w));
-    }
-
-    .sidebar-header {
-      position: relative;
-      padding: 16px 18px 14px 18px;
-      border-bottom: 1px solid var(--border);
-      background: var(--bg-surface);
-    }
-
-    .mobile-close-btn {
-      display: none;
-      position: absolute;
-      top: 12px;
-      right: 12px;
-      width: 30px;
-      height: 30px;
-      border-radius: 6px;
-      border: 1px solid var(--border-strong);
-      background: #ffffff;
-      color: var(--text-main);
-      font-size: 18px;
-      line-height: 1;
-      cursor: pointer;
-    }
-    .sidebar-backdrop { display: none; }
-
-    .course-kicker {
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: var(--coursera-blue);
-      margin-bottom: 4px;
-    }
-
-    .course-title {
-      font-size: 16px;
-      font-weight: 700;
-      line-height: 1.3;
-      color: var(--text-main);
-      margin: 0 0 10px 0;
-    }
-
-    .progress-row {
+    .wrap {
+      min-height: 100vh;
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      font-size: 12px;
-      color: var(--text-muted);
+      justify-content: center;
+      padding: 28px 18px;
+    }
+    .panel {
+      width: 100%;
+      max-width: 620px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 8px 30px rgba(15, 23, 42, 0.04);
+    }
+    .kicker {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--muted);
       margin-bottom: 6px;
     }
-
-    .progress-track {
-      width: 100%;
-      height: 7px;
-      background: #e2e8f0;
-      border-radius: 999px;
-      overflow: hidden;
-      margin-bottom: 11px;
+    h1 {
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 1.25;
+      margin: 0 0 6px 0;
+      letter-spacing: -0.015em;
     }
-
-    .progress-fill {
-      height: 100%;
-      width: 0%;
-      background: linear-gradient(90deg, #15803d, #22c55e);
-      border-radius: 999px;
-      transition: width 0.28s ease;
+    .sub {
+      font-size: 14px;
+      color: var(--muted);
+      margin: 0 0 24px 0;
     }
-
-    .search-wrap {
-      position: relative;
-      display: flex;
-      align-items: center;
+    .step-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 9px;
     }
-
-    .search-input {
-      width: 100%;
-      padding: 7px 28px 7px 11px;
-      font-size: 12.5px;
-      border: 1px solid var(--border-strong);
-      border-radius: 6px;
-      outline: none;
-      color: var(--text-main);
-      background: var(--bg-subtle);
-      font-family: inherit;
-    }
-
-    .search-input:focus {
-      border-color: var(--coursera-blue);
-      background: #ffffff;
-      box-shadow: 0 0 0 2px rgba(0, 86, 210, 0.12);
-    }
-
-    .search-clear {
-      position: absolute;
-      right: 7px;
-      border: none;
-      background: transparent;
-      color: var(--text-muted);
-      cursor: pointer;
-      font-size: 15px;
-      line-height: 1;
-      padding: 2px 4px;
-      display: none;
-    }
-
-    .search-clear.visible {
-      display: inline-block;
-    }
-
-    .course-tree {
-      flex: 1;
-      overflow-y: auto;
-      padding: 8px 0 18px 0;
-    }
-
-    .chapter-group {
-      border-bottom: 1px solid #f1f5f9;
-    }
-
-    .chapter-btn {
-      width: 100%;
-      text-align: left;
-      background: transparent;
-      border: none;
-      padding: 12px 16px;
-      display: flex;
-      align-items: flex-start;
+    .btn-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 10px;
-      cursor: pointer;
-      font-family: inherit;
-      transition: background 0.14s ease;
+      margin-bottom: 20px;
     }
-
-    .chapter-btn:hover {
-      background: var(--bg-hover);
-    }
-
-    .chapter-btn.has-active {
-      background: #f4fbf6;
-    }
-
-    .chapter-badge {
-      width: 24px;
-      height: 24px;
-      border-radius: 50%;
-      background: #e2e8f0;
-      color: #334155;
-      font-size: 12px;
-      font-weight: 700;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      margin-top: 1px;
-    }
-
-    .chapter-badge.done {
-      background: var(--complete-bg);
-      color: var(--complete-green);
-    }
-
-    .chapter-badge.active {
-      background: var(--coursera-blue);
-      color: #ffffff;
-    }
-
-    .chapter-meta {
-      flex: 1;
-      min-width: 0;
-    }
-
-    .chapter-name {
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--text-main);
-      line-height: 1.35;
-      display: block;
-    }
-
-    .chapter-stats {
-      font-size: 11.5px;
-      color: var(--text-muted);
-      margin-top: 2px;
-      display: block;
-    }
-
-    .chev {
-      font-size: 12px;
-      color: var(--text-muted);
-      transition: transform 0.18s ease;
-      margin-top: 4px;
-      flex-shrink: 0;
-    }
-
-    .chapter-group.open > .chapter-btn .chev,
-    .subchapter-group.open > .subchapter-btn .chev {
-      transform: rotate(90deg);
-    }
-
-    .chapter-body {
-      display: none;
-      padding: 2px 0 8px 0;
-      background: #fafbfc;
-    }
-
-    .chapter-group.open > .chapter-body {
-      display: block;
-    }
-
-    .subchapter-group {
-      margin: 2px 0;
-    }
-
-    .subchapter-btn {
-      width: 100%;
-      border: none;
-      background: transparent;
-      text-align: left;
-      padding: 7px 16px 7px 26px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      cursor: pointer;
-      font-family: inherit;
-      font-size: 12px;
-      font-weight: 600;
-      color: #475569;
-    }
-
-    .subchapter-btn:hover {
-      background: #eef2f6;
-      color: var(--text-main);
-    }
-
-    .subchapter-count {
-      font-size: 11px;
-      font-weight: 500;
-      color: var(--text-muted);
-      white-space: nowrap;
-    }
-
-    .subchapter-body {
-      display: none;
-      padding: 2px 0 4px 0;
-    }
-
-    .subchapter-group.open > .subchapter-body {
-      display: block;
-    }
-
-    .lesson-item {
-      width: 100%;
-      border: none;
-      border-left: 3px solid transparent;
-      background: transparent;
-      text-align: left;
-      padding: 7px 14px 7px 34px;
-      display: flex;
-      align-items: flex-start;
-      gap: 9px;
-      cursor: pointer;
-      font-family: inherit;
-      transition: background 0.12s ease;
-    }
-
-    .lesson-item:hover {
-      background: var(--bg-hover);
-    }
-
-    .lesson-item.active {
-      background: var(--bg-active);
-      border-left-color: var(--coursera-blue);
-    }
-
-    .status-dot {
-      width: 18px;
-      height: 18px;
-      border-radius: 50%;
-      border: 1.5px solid #94a3b8;
+    .pill-btn {
+      appearance: none;
+      border: 1.5px solid var(--border);
       background: #ffffff;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      margin-top: 1px;
-      transition: all 0.15s ease;
-    }
-
-    .status-dot:hover {
-      border-color: var(--coursera-blue);
-      transform: scale(1.06);
-    }
-
-    .lesson-item.active .status-dot:not(.read) {
-      border-color: var(--coursera-blue);
-      box-shadow: inset 0 0 0 3px #ffffff;
-      background: var(--coursera-blue);
-    }
-
-    .status-dot.read {
-      background: var(--complete-green);
-      border-color: var(--complete-green);
-      color: #ffffff;
-    }
-
-    .lesson-title-wrap {
-      flex: 1;
-      min-width: 0;
-    }
-
-    .lesson-title {
-      font-size: 12.5px;
-      line-height: 1.38;
-      color: #334155;
-      display: block;
-    }
-
-    .lesson-item.active .lesson-title {
-      font-weight: 600;
-      color: var(--coursera-blue);
-    }
-
-    .lesson-item.read .lesson-title {
-      color: #475569;
-    }
-
-    .triple-tag {
-      display: inline-block;
-      margin-top: 2px;
-      padding: 0 5px;
-      border-radius: 4px;
-      font-size: 10px;
-      font-weight: 600;
-      background: var(--triple-bg);
-      color: var(--triple-text);
-    }
-
-    .sidebar-footer {
-      padding: 10px 16px;
-      border-top: 1px solid var(--border);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 11.5px;
-      color: var(--text-muted);
-      background: var(--bg-subtle);
-    }
-
-    .reset-btn {
-      border: none;
-      background: transparent;
-      color: var(--text-muted);
-      font-size: 11.5px;
+      color: var(--text);
+      border-radius: 11px;
+      padding: 13px 16px;
+      text-align: left;
       cursor: pointer;
-      text-decoration: underline;
-      padding: 2px 4px;
       font-family: inherit;
-    }
-
-    .reset-btn:hover {
-      color: #dc2626;
-    }
-
-    /* ---------------- Main Reading Workspace ---------------- */
-    .workspace {
-      flex: 1;
-      min-width: 0;
-      height: 100%;
+      transition: border-color 0.16s ease, background 0.16s ease, box-shadow 0.16s ease, transform 0.12s ease;
       display: flex;
       flex-direction: column;
-      background: #ffffff;
+      gap: 3px;
     }
-
-    .topbar {
-      height: 54px;
-      min-height: 54px;
-      background: var(--bg-surface);
-      border-bottom: 1px solid var(--border);
-      padding: 0 20px;
+    .pill-btn:hover {
+      border-color: var(--border-strong);
+      background: #f8fafc;
+    }
+    .pill-btn.active {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      box-shadow: 0 0 0 3px rgba(15, 23, 42, 0.04);
+    }
+    .pill-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 14px;
-    }
-
-    .topbar-left {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      min-width: 0;
-    }
-
-    .icon-btn {
-      border: 1px solid var(--border-strong);
-      background: #ffffff;
-      color: var(--text-main);
-      border-radius: 6px;
-      padding: 6px 10px;
-      font-size: 13px;
-      font-weight: 600;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-family: inherit;
-      white-space: nowrap;
-    }
-
-    .icon-btn:hover {
-      background: var(--bg-hover);
-    }
-
-    .breadcrumb {
-      font-size: 12.5px;
-      color: var(--text-muted);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .breadcrumb strong {
-      color: var(--text-main);
-      font-weight: 600;
-    }
-
-    .topbar-actions {
-      display: flex;
-      align-items: center;
       gap: 8px;
+    }
+    .pill-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--border-strong);
       flex-shrink: 0;
     }
-
-    .btn-status {
-      border: 1px solid var(--border-strong);
-      background: #ffffff;
-      color: var(--text-main);
-      border-radius: 6px;
-      padding: 6px 11px;
-      font-size: 12.5px;
-      font-weight: 600;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-family: inherit;
+    .pill-btn.active .pill-dot {
+      background: var(--accent);
     }
-
-    .btn-status.is-read {
-      background: var(--complete-bg);
-      border-color: #86efac;
-      color: var(--complete-green);
+    .pill-meta {
+      font-size: 12px;
+      color: var(--muted);
     }
-
-    .btn-pdf {
-      border: 1px solid var(--border-strong);
-      background: #ffffff;
-      color: var(--text-main);
-      border-radius: 6px;
-      padding: 6px 10px;
-      font-size: 12.5px;
-      font-weight: 600;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-    }
-
-    .btn-pdf:hover {
-      background: var(--bg-hover);
-    }
-
-    .reader-scroll {
-      flex: 1;
-      overflow-y: auto;
-      padding: 28px 48px 56px 48px;
-      scroll-behavior: smooth;
-      background: #ffffff;
-    }
-
-    .reader-container {
-      max-width: 1080px;
-      margin: 0 auto;
-    }
-
-    /* Native seamless web reading canvas */
-    #lesson-sheet {
-      background: transparent;
-      border: none;
-      border-radius: 0;
-      padding: 0;
-      box-shadow: none;
-      overflow-x: auto;
-    }
-
-    /* Inline per-spec Practice Questions bar between/at end of spec sections */
-    .inline-practice-bar {
-      display: flex;
-      justify-content: flex-end;
-      align-items: center;
-      margin: 14pt 0 22pt 0;
-      padding-top: 8pt;
-      border-top: 1px dashed #cbd5e1;
-    }
-    .btn-inline-practice {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 6px 14px;
-      border-radius: 999px;
-      border: 1px solid #86efac;
-      background: #f0fdf4;
-      color: var(--coursera-blue);
-      font-size: 12.5px;
-      font-weight: 700;
-      text-decoration: none;
-      font-family: "Segoe UI", system-ui, sans-serif;
-      transition: background 0.15s ease, border-color 0.15s ease;
-    }
-    .btn-inline-practice:hover {
-      background: #dcfce7;
-      border-color: var(--coursera-blue);
-    }
-
-    /* Bottom Coursera-style completion & Next bar */
-    .lesson-footer {
-      margin-top: 28px;
-      background: transparent;
-      border: none;
-      border-top: 1px solid var(--border);
-      border-radius: 0;
-      padding: 18px 0 4px 0;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      box-shadow: none;
-    }
-
-    .footer-nav-group {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    .btn-secondary {
-      border: 1px solid var(--border-strong);
-      background: #ffffff;
-      color: var(--text-main);
-      border-radius: 6px;
-      padding: 9px 15px;
-      font-size: 13px;
-      font-weight: 600;
-      cursor: pointer;
-      font-family: inherit;
-    }
-
-    .btn-secondary:hover:not(:disabled) {
-      background: var(--bg-hover);
-    }
-
-    .btn-secondary:disabled {
-      opacity: 0.45;
-      cursor: not-allowed;
-    }
-
-    .btn-primary {
-      border: none;
-      background: var(--coursera-blue);
-      color: #ffffff;
-      border-radius: 6px;
-      padding: 10px 18px;
-      font-size: 13.5px;
-      font-weight: 600;
-      cursor: pointer;
-      font-family: inherit;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      transition: background 0.14s ease;
-    }
-
-    .btn-primary:hover {
-      background: var(--coursera-blue-hover);
-    }
-
-    .btn-primary.completed-mode {
-      background: var(--complete-green);
-    }
-
-    .btn-primary.completed-mode:hover {
-      background: #166534;
-    }
-
-    .empty-search {
-      padding: 20px 18px;
-      font-size: 13px;
-      color: var(--text-muted);
-      text-align: center;
-    }
-
-    .completion-banner {
+    .subject-section,
+    .cards-section {
       display: none;
-      margin-top: 14px;
-      padding: 14px 18px;
-      background: #f0fdf4;
-      border: 1px solid #86efac;
-      border-radius: 8px;
-      color: #166534;
-      font-size: 13.5px;
-      font-weight: 600;
+      animation: fadeSlide 0.18s ease-out;
     }
-
-    .completion-banner.visible {
+    .subject-section.visible,
+    .cards-section.visible {
       display: block;
     }
-
-    @media (max-width: 900px) {
-      .sidebar {
-        position: fixed;
-        top: 0;
-        left: 0;
-        bottom: 0;
-        width: min(86vw, 330px);
-        min-width: 0;
-        max-width: 86vw;
-        z-index: 40;
-        box-shadow: 4px 0 24px rgba(15, 23, 42, 0.22);
-        transition: transform 0.22s ease;
-      }
-      .app-shell.sidebar-collapsed .sidebar {
-        margin-left: 0;
-        transform: translateX(-108%);
-        pointer-events: none;
-      }
-      .app-shell:not(.sidebar-collapsed) .sidebar-backdrop {
-        display: block;
-        position: fixed;
-        inset: 0;
-        background: rgba(15, 23, 42, 0.42);
-        z-index: 30;
-      }
-      .mobile-close-btn {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-      }
-      .topbar {
-        height: auto;
-        min-height: 48px;
-        padding: 8px 12px;
-        flex-wrap: wrap;
-        gap: 6px 8px;
-      }
-      .topbar-left {
-        flex: 0 0 auto;
-        gap: 8px;
-      }
-      #toggle-sidebar-btn {
-        flex-shrink: 0;
-      }
-      .topbar-actions {
-        flex: 1 1 auto;
-        flex-wrap: wrap;
-        justify-content: flex-end;
-        gap: 5px;
-        min-width: 0;
-      }
-      .topbar-actions .icon-btn,
-      .topbar-actions .btn-pdf,
-      .topbar-actions .btn-status {
-        padding: 5px 9px;
-        font-size: 11.5px;
-      }
-      .reader-scroll {
-        padding: 16px 14px 38px 14px;
-        overflow-x: hidden;
-      }
-      .workspace {
-        overflow-x: hidden;
-      }
-      #lesson-sheet {
-        padding: 0;
-        overflow-x: hidden;
-      }
-      .breadcrumb {
-        display: none;
-      }
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
     }
-    @media (max-width: 640px) {
-      .topbar {
-        justify-content: flex-start;
-        padding: 7px 10px;
-        gap: 6px;
-      }
-      .topbar-left, .topbar-actions {
-        display: contents;
-      }
-      .topbar #toggle-sidebar-btn,
-      .topbar .icon-btn,
-      .topbar .btn-pdf,
-      .topbar .btn-status {
-        padding: 5px 8px;
-        font-size: 11.5px;
-      }
-      .inline-practice-bar {
-        justify-content: flex-start;
-      }
-      .btn-inline-practice {
-        width: 100%;
-        justify-content: center;
-      }
-      .lesson-footer {
-        flex-direction: column;
-        align-items: stretch;
-        gap: 8px;
-      }
-      .footer-nav-group {
-        flex-direction: column;
-        align-items: stretch;
-        gap: 8px;
-      }
-      .lesson-footer .btn-secondary,
-      .lesson-footer .btn-status,
-      .lesson-footer .btn-primary {
-        width: 100%;
-        justify-content: center;
-        text-align: center;
-      }
+    .subject-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
     }
-  </style>
-  <style id="lesson-style"></style>
-  <style id="viewer-reading-polish">
-    #lesson-sheet {
-      padding: 0;
-      font-size: 10.8pt;
-      line-height: 2;
+    .subj-chip {
+      appearance: none;
+      border: 1.5px solid var(--border);
+      background: #ffffff;
+      color: var(--text);
+      border-radius: 999px;
+      padding: 7px 15px;
+      font-size: 13.5px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.15s ease;
     }
-    #lesson-sheet .running-head {
-      display: none;
+    .subj-chip.active {
+      border-color: var(--accent);
+      background: var(--accent);
+      color: #ffffff;
     }
-    #lesson-sheet .page-wrap {
-      padding: 0;
-      margin: 0;
-      max-width: 100%;
-      background: transparent;
-      box-shadow: none;
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
     }
-    #lesson-sheet h1 {
-      line-height: 1.45;
-      margin-bottom: 5pt;
+    .res-card {
+      text-decoration: none;
+      color: var(--text);
+      border: 1.5px solid var(--border);
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 16px 16px 15px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      transition: border-color 0.16s ease, transform 0.14s ease, box-shadow 0.16s ease;
     }
-    #lesson-sheet h2 {
+    .res-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+    }
+    .res-kicker {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+    }
+    .res-title {
+      font-size: 16px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+    .res-arrow {
+      font-size: 16px;
+      color: var(--accent);
+      transition: transform 0.14s ease;
+    }
+    .res-card:hover .res-arrow { transform: translateX(3px); }
+    .res-desc {
+      font-size: 12.5px;
       line-height: 1.5;
-      margin-bottom: 14pt;
-      padding-bottom: 6pt;
+      color: var(--muted);
     }
-    #lesson-sheet h3.subtopic-head,
-    #lesson-sheet h3 {
-      line-height: 1.55;
-      margin: 20pt 0 8pt 0;
-    }
-    #lesson-sheet .item {
-      margin: 0 0 10pt 0;
-      line-height: 2;
-    }
-    #lesson-sheet p,
-    #lesson-sheet li,
-    #lesson-sheet ul.item-points,
-    #lesson-sheet ul.sub-points,
-    #lesson-sheet ul.mrs-list,
-    #lesson-sheet .spec-intro {
-      font-size: 10.6pt;
-      line-height: 2;
-    }
-    #lesson-sheet ul.sub-points {
-      font-size: 10.2pt;
-      margin: 5pt 0 6pt 0;
-    }
-    #lesson-sheet ul.item-points > li {
-      margin-bottom: 8pt;
-    }
-    #lesson-sheet ul.sub-points > li {
-      margin-bottom: 5pt;
-    }
-    #lesson-sheet .item-diagram {
-      margin: 22pt 0 24pt 0;
-    }
-    #lesson-sheet .diagram-caption {
-      line-height: 2;
-      margin-top: 9pt;
-    }
-    #lesson-sheet table {
-      margin: 12pt 0 14pt 0;
-      line-height: 2;
-    }
-    @media (max-width: 900px) {
-      #lesson-sheet {
-        padding: 0;
-        font-size: 10.2pt;
-      }
-      #lesson-sheet h1 { font-size: 14.5pt; line-height: 1.35; }
-      #lesson-sheet h2 { font-size: 12pt; line-height: 1.4; }
-      #lesson-sheet h3.subtopic-head, #lesson-sheet h3 { font-size: 11pt; line-height: 1.45; }
-      #lesson-sheet svg,
-      #lesson-sheet img {
-        max-width: 100% !important;
-        height: auto !important;
-      }
-      #lesson-sheet table {
-        display: block;
-        max-width: 100%;
-        overflow-x: auto;
-        -webkit-overflow-scrolling: touch;
-      }
+    @media (max-width: 560px) {
+      .panel { padding: 22px 18px; border-radius: 13px; }
+      .btn-row, .cards-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body>
-  <div class="app-shell" id="app-shell">
-    <aside class="sidebar" id="sidebar" aria-label="Course chapters and subchapters">
-      <div class="sidebar-header">
-        <button type="button" class="mobile-close-btn" id="mobile-close-btn" aria-label="Close chapters panel">&times;</button>
-        <div class="course-kicker">Edexcel IGCSE (4BI1)</div>
-        <h1 class="course-title">Biology Revision Notes</h1>
-        <div class="progress-row">
-          <span id="progress-text">0 / 77 notes read</span>
-          <span id="progress-pct">0%</span>
-        </div>
-        <div class="progress-track">
-          <div class="progress-fill" id="progress-fill"></div>
-        </div>
-        <div class="search-wrap">
-          <input type="text" class="search-input" id="search-input" placeholder="Search chapter or topic (e.g. 5.19B, mitosis)..." />
-          <button type="button" class="search-clear" id="search-clear" title="Clear search">&times;</button>
-        </div>
+  <main class="wrap">
+    <section class="panel" aria-label="Board and subject selector">
+      <div class="kicker">IGCSE Study Hub</div>
+      <h1>Choose your exam board</h1>
+      <p class="sub">Select a board and subject to open Revision Notes or Past Papers.</p>
+
+      <div class="step-label">Exam Board</div>
+      <div class="btn-row" role="group" aria-label="Exam boards">
+        <button type="button" class="pill-btn" data-board-btn="cambridge">
+          <span class="pill-title">Cambridge IGCSE <span class="pill-dot"></span></span>
+          <span class="pill-meta">CAIE · Extended</span>
+        </button>
+        <button type="button" class="pill-btn" data-board-btn="edexcel">
+          <span class="pill-title">Edexcel IGCSE <span class="pill-dot"></span></span>
+          <span class="pill-meta">Pearson · Linear (9–1)</span>
+        </button>
       </div>
 
-      <nav class="course-tree" id="course-tree"></nav>
-
-      <div class="sidebar-footer">
-        <span>Notes Edition · 5 Chapters</span>
-        <button type="button" class="reset-btn" id="reset-progress-btn">Reset progress</button>
+      <div class="subject-section" id="subject-section">
+        <div class="step-label">Subject</div>
+        <div class="subject-chips" id="subject-chips"></div>
       </div>
-    </aside>
-    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
 
-    <main class="workspace">
-      <header class="topbar">
-        <div class="topbar-left">
-          <button type="button" class="icon-btn" id="toggle-sidebar-btn" title="Toggle chapter panel">&#9776; Chapters</button>
-          <div class="breadcrumb" id="breadcrumb"></div>
-        </div>
-        <div class="topbar-actions">
-          <a class="btn-pdf" href="past_papers/index.html" title="Practice Edexcel Past Papers">Past Papers</a>
-          <a class="btn-pdf" id="practice-topic-btn" href="past_papers/index.html#topic=1a" style="display:none;background:#f0fdf4;border-color:#86efac;color:#15803d;font-weight:700;" title="Practice topical past paper questions for this topic">Practice Topic Qs &rarr;</a>
-          <button type="button" class="btn-status" id="top-read-btn"></button>
-          <a class="btn-pdf" id="open-pdf-link" href="#" target="_blank" rel="noopener" title="Open standalone HTML page">Page &#8599;</a>
-          <button type="button" class="icon-btn" id="top-prev-btn" title="Previous subchapter">&lsaquo; Prev</button>
-          <button type="button" class="icon-btn" id="top-next-btn" title="Next subchapter">Next &rsaquo;</button>
-        </div>
-      </header>
-
-      <div class="reader-scroll" id="reader-scroll">
-        <div class="reader-container">
-          <div id="lesson-sheet"></div>
-          <div class="completion-banner" id="completion-banner">
-            Congratulations! You have read all 77 Biology specification notes (1.1 to 5.20B).
-          </div>
-          <div class="lesson-footer">
-            <button type="button" class="btn-secondary" id="footer-prev-btn">&larr; Previous</button>
-            <div class="footer-nav-group">
-              <button type="button" class="btn-status" id="footer-read-btn"></button>
-              <button type="button" class="btn-primary" id="footer-next-btn"></button>
-            </div>
-          </div>
-        </div>
+      <div class="cards-section" id="cards-section">
+        <div class="step-label">Resources</div>
+        <div class="cards-grid" id="cards-grid"></div>
       </div>
-    </main>
-  </div>
+    </section>
+  </main>
 
-  <script src="course_data.js"></script>
   <script>
     (function () {
-      const course = window.EDEXCEL_BIOLOGY_COURSE;
-      if (!course || !Array.isArray(course.lessons)) {
-        document.getElementById("lesson-sheet").innerHTML = "<p>Could not load course_data.js.</p>";
-        return;
-      }
-
-      const lessons = course.lessons;
-      const STORAGE_READ = "edexcel_4bi1_notes_read_v1";
-      const STORAGE_LAST = "edexcel_4bi1_notes_last_v1";
-
-      function loadJSON(key, fallback) {
-        try {
-          const raw = localStorage.getItem(key);
-          return raw ? JSON.parse(raw) : fallback;
-        } catch (e) {
-          return fallback;
-        }
-      }
-
-      function saveJSON(key, val) {
-        try {
-          localStorage.setItem(key, JSON.stringify(val));
-        } catch (e) {}
-      }
-
-      let readMap = loadJSON(STORAGE_READ, {});
-      let currentIdx = 0;
-
-      // Resolve initial lesson from URL hash or localStorage
-      const hashMatch = window.location.hash.match(/lesson=([^&]+)/);
-      const hashSpecMatch = window.location.hash.match(/spec=([^&]+)/);
-      let initialSpecTarget = hashSpecMatch ? decodeURIComponent(hashSpecMatch[1]) : null;
-      if (hashMatch) {
-        const targetId = decodeURIComponent(hashMatch[1]);
-        const found = lessons.findIndex((l) => l.id === targetId);
-        if (found >= 0) currentIdx = found;
-      } else {
-        const savedId = loadJSON(STORAGE_LAST, null);
-        if (savedId) {
-          const found = lessons.findIndex((l) => l.id === savedId);
-          if (found >= 0) currentIdx = found;
-        }
-      }
-
-      // Build chapter -> subchapter -> lesson hierarchy
-      const chapters = [];
-      const chapterMap = new Map();
-      for (const l of lessons) {
-        if (!chapterMap.has(l.chapterNum)) {
-          const ch = {
-            num: l.chapterNum,
-            title: l.chapterTitle,
-            subchapters: [],
-            subMap: new Map(),
-            lessons: [],
-          };
-          chapterMap.set(l.chapterNum, ch);
-          chapters.push(ch);
-        }
-        const ch = chapterMap.get(l.chapterNum);
-        ch.lessons.push(l);
-        if (!ch.subMap.has(l.subchapterTitle)) {
-          const sub = { title: l.subchapterTitle, lessons: [] };
-          ch.subMap.set(l.subchapterTitle, sub);
-          ch.subchapters.push(sub);
-        }
-        ch.subMap.get(l.subchapterTitle).lessons.push(l);
-      }
-
-      // Track open chapters & open subchapters
-      const openChapters = new Set([lessons[currentIdx].chapterNum]);
-      const openSubchapters = new Set([
-        lessons[currentIdx].chapterNum + "::" + lessons[currentIdx].subchapterTitle,
-      ]);
-
-      // Small helper for compact chapters (open all subchapters when chapter only has <= 4 subchapters)
-      function ensureActiveExpanded(lesson) {
-        openChapters.add(lesson.chapterNum);
-        const ch = chapterMap.get(lesson.chapterNum);
-        if (ch && ch.subchapters.length <= 4) {
-          for (const s of ch.subchapters) {
-            openSubchapters.add(lesson.chapterNum + "::" + s.title);
-          }
-        } else {
-          openSubchapters.add(lesson.chapterNum + "::" + lesson.subchapterTitle);
-        }
-      }
-      ensureActiveExpanded(lessons[currentIdx]);
-
-      let searchQuery = "";
-
-      const elTree = document.getElementById("course-tree");
-      const elProgressText = document.getElementById("progress-text");
-      const elProgressPct = document.getElementById("progress-pct");
-      const elProgressFill = document.getElementById("progress-fill");
-      const elBreadcrumb = document.getElementById("breadcrumb");
-      const elLessonStyle = document.getElementById("lesson-style");
-      const elLessonSheet = document.getElementById("lesson-sheet");
-      const elReaderScroll = document.getElementById("reader-scroll");
-      const elTopReadBtn = document.getElementById("top-read-btn");
-      const elFooterReadBtn = document.getElementById("footer-read-btn");
-      const elOpenPdfLink = document.getElementById("open-pdf-link");
-      const elTopPrevBtn = document.getElementById("top-prev-btn");
-      const elTopNextBtn = document.getElementById("top-next-btn");
-      const elFooterPrevBtn = document.getElementById("footer-prev-btn");
-      const elFooterNextBtn = document.getElementById("footer-next-btn");
-      const elCompletionBanner = document.getElementById("completion-banner");
-      const elSearchInput = document.getElementById("search-input");
-      const elSearchClear = document.getElementById("search-clear");
-      const elShell = document.getElementById("app-shell");
-      const elPracticeBtn = document.getElementById("practice-topic-btn");
-
-      const SPEC_ROUTE_MAP = [
-        [/^1\.1\b/, "1a&spec=1.1"],
-        [/^1\.2\b/, "1b&spec=1.2"],
-        [/^1\.3\b/, "1b&spec=1.3"],
-        [/^1\.4\b/, "1b&spec=1.4"],
-        [/^2\.1\b/, "2a&spec=2.1"],
-        [/^2\.[234]\b/, "2b&spec=2.2-2.4"],
-        [/^2\.[56]B?\b/, "2b&spec=2.5B-2.6B"],
-        [/^2\.[78]\b/, "2c&spec=2.7-2.8"],
-        [/^2\.9\b/, "2c&spec=2.9"],
-        [/^2\.1[0-4]B?\b/, "2c&spec=2.10-2.14B"],
-        [/^2\.15\b/, "2d&spec=2.15"],
-        [/^2\.1[67]\b/, "2d&spec=2.16-2.17"],
-        [/^2\.(1[89]|20)\b/, "2e&spec=2.18-2.20"],
-        [/^2\.21\b/, "2e&spec=2.21"],
-        [/^2\.22\b/, "2e&spec=2.22"],
-        [/^2\.23\b/, "2e&spec=2.23"],
-        [/^2\.2[456]\b/, "2e&spec=2.24-2.26"],
-        [/^2\.(2[789]|3[012])\b/, "2e&spec=2.27-2.32"],
-        [/^2\.33B?\b/, "2e&spec=2.33B"],
-        [/^2\.3[4-8]\b/, "2f&spec=2.34-2.38"],
-        [/^2\.39\b/, "2f&spec=2.39"],
-        [/^2\.4[0-5]B?\b/, "2g&spec=2.40B-2.45B"],
-        [/^2\.4[678]\b/, "2g&spec=2.46-2.48"],
-        [/^2\.49\b/, "2g&spec=2.49"],
-        [/^2\.50\b/, "2g&spec=2.50"],
-        [/^2\.5[12]\b/, "2h&spec=2.51-2.52"],
-        [/^2\.5[34]\b/, "2h&spec=2.53-2.54"],
-        [/^2\.5[5-8]B?\b/, "2h&spec=2.55B-2.58B"],
-        [/^2\.(59|6[01])\b/, "2h&spec=2.59-2.61"],
-        [/^2\.6[234]B?\b/, "2h&spec=2.62-2.64B"],
-        [/^2\.6[5-9]\b/, "2h&spec=2.65-2.69"],
-        [/^2\.(7[01]|73B?)\b/, "2i&spec=2.70-2.71"],
-        [/^2\.7[24-9]B?\b/, "2i&spec=2.72B-2.79B"],
-        [/^2\.8[012]\b/, "2j&spec=2.80-2.82"],
-        [/^2\.8[345]\b/, "2j&spec=2.83-2.85"],
-        [/^2\.(8[6-9]|90)\b/, "2j&spec=2.86-2.90"],
-        [/^2\.9[12]\b/, "2j&spec=2.91-2.92"],
-        [/^2\.93\b/, "2j&spec=2.93"],
-        [/^2\.9[45]B?\b/, "2j&spec=2.94-2.95B"],
-        [/^3\.[12]\b/, "3a&spec=3.1-3.2"],
-        [/^3\.[34]\b/, "3a&spec=3.3-3.4"],
-        [/^3\.[567]\b/, "3a&spec=3.5-3.7"],
-        [/^3\.([89]|1[0-3])B?\b/, "3a&spec=3.8-3.13"],
-        [/^3\.1[4-8]B?\b/, "3b&spec=3.14-3.18B"],
-        [/^3\.(19|2[0-7])\b/, "3b&spec=3.19-3.27"],
-        [/^3\.(2[89]|3[0-3])\b/, "3b&spec=3.28-3.33"],
-        [/^3\.3[4-9]B?\b/, "3b&spec=3.34-3.39"],
-        [/^4\.(1|3B?|5)\b/, "4a&spec=4.1,4.3B,4.5"],
-        [/^4\.[24]B?\b/, "4a&spec=4.2,4.4B"],
-        [/^4\.[67]\b/, "4b&spec=4.6-4.7"],
-        [/^4\.[89]\b/, "4b&spec=4.8-4.9"],
-        [/^4\.10\b/, "4c&spec=4.10"],
-        [/^4\.11B?\b/, "4c&spec=4.11B"],
-        [/^4\.12\b/, "4d&spec=4.12"],
-        [/^4\.1[345]\b/, "4d&spec=4.13-4.15"],
-        [/^4\.1[67]\b/, "4d&spec=4.16-4.17"],
-        [/^4\.18B?\b/, "4d&spec=4.18B"],
-        [/^5\.[12]\b/, "5a&spec=5.1-5.2"],
-        [/^5\.[34]\b/, "5a&spec=5.3-5.4"],
-        [/^5\.[5-8]\b/, "5a&spec=5.5-5.8"],
-        [/^5\.9B?\b/, "5a&spec=5.9B"],
-        [/^5\.1[01]\b/, "5bc&spec=5.10-5.11"],
-        [/^5\.1[2-6]\b/, "5bc&spec=5.12-5.16"],
-        [/^5\.1[78]B?\b/, "5d&spec=5.17B-5.18B"],
-        [/^5\.(19|20)B?\b/, "5d&spec=5.19B-5.20B"],
-      ];
-
-      function routeForSpecId(specId) {
-        for (const [rx, route] of SPEC_ROUTE_MAP) {
-          if (rx.test(specId)) return route;
-        }
-        return null;
-      }
-
-      function parseHeadSpecInfo(txt) {
-        const clean = (txt || "").replace(/\s+/g, " ").trim();
-        const mRange = clean.match(/^(\d+\.\d+B?\s*(?:to|&|-)\s*\d+\.\d+B?)/i);
-        const mParen = clean.match(/\((\d+\.\d+B?(?:\s*,\s*\d+\.\d+B?)*(?:\s*&\s*\d+\.\d+B?)?)\)/);
-        const mFirst = clean.match(/\b(\d+\.\d+B?)/);
-        if (!mFirst) return null;
-        let lbl = mFirst[1];
-        if (mRange) lbl = mRange[1].replace(/\s+to\s+/i, "–").replace(/\s*&\s*/g, " & ");
-        else if (mParen) lbl = mParen[1];
-        return {
-          specNum: mFirst[1],
-          label: lbl,
-          route: routeForSpecId(mFirst[1]),
-        };
-      }
-
-      function createPracticeBar(label, route) {
-        const bar = document.createElement("div");
-        bar.className = "inline-practice-bar";
-        bar.innerHTML = `<a class="btn-inline-practice" href="past_papers/index.html#topic=${route}">Practice ${escapeHtml(label)} Questions &rarr;</a>`;
-        return bar;
-      }
-
-      function injectInlinePracticeButtons(lesson) {
-        const wrap = elLessonSheet.querySelector(".page-wrap") || elLessonSheet;
-        const heads = Array.from(wrap.querySelectorAll("h3.subtopic-head"));
-        let activeSpec = null;
-        for (const h of heads) {
-          const info = parseHeadSpecInfo(h.textContent);
-          if (!info || !info.route) continue;
-          if (activeSpec && activeSpec.specNum !== info.specNum) {
-            h.insertAdjacentElement("beforebegin", createPracticeBar(activeSpec.label, activeSpec.route));
-          }
-          activeSpec = info;
-        }
-        if (activeSpec && activeSpec.route) {
-          wrap.appendChild(createPracticeBar(activeSpec.label, activeSpec.route));
-        } else {
-          const m = (lesson.title || "").match(/\b(\d+\.\d+B?)/);
-          const rt = m ? routeForSpecId(m[1]) : null;
-          if (rt) wrap.appendChild(createPracticeBar(m[1], rt));
-        }
-      }
-
-      const checkSvg = '<svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="2 6.5 4.8 9.2 10 3"/></svg>';
-
-      function isRead(id) {
-        return Boolean(readMap[id]);
-      }
-
-      function toggleRead(id, forceState) {
-        const next = forceState !== undefined ? forceState : !isRead(id);
-        if (next) {
-          readMap[id] = true;
-        } else {
-          delete readMap[id];
-        }
-        saveJSON(STORAGE_READ, readMap);
-        updateProgressUI();
-        renderLessonStatusControls();
-        renderTree();
-      }
-
-      function updateProgressUI() {
-        const total = lessons.length;
-        const done = lessons.filter((l) => isRead(l.id)).length;
-        const pct = Math.round((done / total) * 100);
-        elProgressText.textContent = `${done} / ${total} notes read`;
-        elProgressPct.textContent = `${pct}%`;
-        elProgressFill.style.width = `${pct}%`;
-        elCompletionBanner.classList.toggle("visible", done === total);
-      }
-
-      function renderTree() {
-        const q = searchQuery.trim().toLowerCase();
-        const activeLesson = lessons[currentIdx];
-        elTree.innerHTML = "";
-        let totalVisible = 0;
-
-        for (const ch of chapters) {
-          const matchingSubchapters = [];
-          for (const sub of ch.subchapters) {
-            const matchedLessons = q
-              ? sub.lessons.filter(
-                  (l) =>
-                    l.title.toLowerCase().includes(q) ||
-                    sub.title.toLowerCase().includes(q) ||
-                    ch.title.toLowerCase().includes(q)
-                )
-              : sub.lessons;
-            if (matchedLessons.length > 0) {
-              matchingSubchapters.push({ title: sub.title, lessons: matchedLessons, fullLessons: sub.lessons });
+      const CATALOG = {
+        cambridge: {
+          label: "Cambridge IGCSE",
+          subjects: [
+            {
+              id: "biology",
+              label: "Biology (0610)",
+              notesHref: "cambridge_0610/index.html",
+              notesDesc: "91 syllabus topics (Ch 1–20) with vector diagrams and equations.",
+              papersHref: "cambridge_0610/past_papers/index.html",
+              papersDesc: "96 papers (2016–2026 · Papers 22, 42 & 62) with Table Builder & MS."
             }
-          }
-          if (matchingSubchapters.length === 0) continue;
-          totalVisible++;
-
-          const chReadCount = ch.lessons.filter((l) => isRead(l.id)).length;
-          const chDone = chReadCount === ch.lessons.length;
-          const chHasActive = activeLesson.chapterNum === ch.num;
-          const chIsOpen = q ? true : openChapters.has(ch.num);
-
-          const chEl = document.createElement("div");
-          chEl.className = "chapter-group" + (chIsOpen ? " open" : "");
-
-          const chBtn = document.createElement("button");
-          chBtn.type = "button";
-          chBtn.className = "chapter-btn" + (chHasActive ? " has-active" : "");
-          chBtn.innerHTML = `
-            <span class="chapter-badge ${chDone ? "done" : chHasActive ? "active" : ""}">
-              ${chDone ? checkSvg : ch.num}
-            </span>
-            <span class="chapter-meta">
-              <span class="chapter-name">${escapeHtml(ch.title.replace(/^Chapter \d+:\s*/, ""))}</span>
-              <span class="chapter-stats">${chReadCount}/${ch.lessons.length} subchapters read</span>
-            </span>
-            <span class="chev">&#9656;</span>
-          `;
-          chBtn.addEventListener("click", () => {
-            if (openChapters.has(ch.num)) {
-              openChapters.delete(ch.num);
-            } else {
-              openChapters.add(ch.num);
-              if (ch.subchapters.length <= 4) {
-                for (const s of ch.subchapters) openSubchapters.add(ch.num + "::" + s.title);
-              } else if (ch.subchapters.length > 0) {
-                // Ensure at least the active or first subchapter is expanded so user immediately sees lessons
-                const targetSub = chHasActive ? activeLesson.subchapterTitle : ch.subchapters[0].title;
-                openSubchapters.add(ch.num + "::" + targetSub);
-              }
+          ]
+        },
+        edexcel: {
+          label: "Edexcel IGCSE",
+          subjects: [
+            {
+              id: "biology",
+              label: "Biology (4BI1)",
+              notesHref: "edexcel/notes/index.html",
+              notesDesc: "77 specification topics (1.1–5.20B) with clean revision notes.",
+              papersHref: "edexcel/past_papers/index.html",
+              papersDesc: "34 papers (2019–2025 · Papers 1B & 2B) with interactive checking."
             }
-            renderTree();
-          });
-          chEl.appendChild(chBtn);
-
-          const chBody = document.createElement("div");
-          chBody.className = "chapter-body";
-
-          for (const sub of matchingSubchapters) {
-            const subKey = ch.num + "::" + sub.title;
-            const subIsOpen = q ? true : openSubchapters.has(subKey);
-            const subReadCount = sub.fullLessons.filter((l) => isRead(l.id)).length;
-
-            const subEl = document.createElement("div");
-            subEl.className = "subchapter-group" + (subIsOpen ? " open" : "");
-
-            const subBtn = document.createElement("button");
-            subBtn.type = "button";
-            subBtn.className = "subchapter-btn";
-            subBtn.innerHTML = `
-              <span>${escapeHtml(sub.title)}</span>
-              <span style="display:inline-flex;align-items:center;gap:6px;">
-                <span class="subchapter-count">${subReadCount}/${sub.fullLessons.length}</span>
-                <span class="chev" style="margin-top:0;">&#9656;</span>
-              </span>
-            `;
-            subBtn.addEventListener("click", () => {
-              if (openSubchapters.has(subKey)) {
-                openSubchapters.delete(subKey);
-              } else {
-                openSubchapters.add(subKey);
-              }
-              renderTree();
-            });
-            subEl.appendChild(subBtn);
-
-            const subBody = document.createElement("div");
-            subBody.className = "subchapter-body";
-
-            for (const lesson of sub.lessons) {
-              const lessonRead = isRead(lesson.id);
-              const lessonActive = lesson.index === currentIdx;
-
-              const itemBtn = document.createElement("button");
-              itemBtn.type = "button";
-              itemBtn.className =
-                "lesson-item" +
-                (lessonActive ? " active" : "") +
-                (lessonRead ? " read" : "");
-              itemBtn.dataset.index = lesson.index;
-
-              const dot = document.createElement("span");
-              dot.className = "status-dot" + (lessonRead ? " read" : "");
-              dot.title = lessonRead ? "Marked as read (click to unmark)" : "Mark as read";
-              dot.innerHTML = lessonRead ? checkSvg : "";
-              dot.addEventListener("click", (ev) => {
-                ev.stopPropagation();
-                toggleRead(lesson.id);
-              });
-
-              const titleWrap = document.createElement("span");
-              titleWrap.className = "lesson-title-wrap";
-              titleWrap.innerHTML = `<span class="lesson-title">${escapeHtml(lesson.title)}</span>` +
-                (lesson.triple ? `<span class="triple-tag">Includes 2B Triple</span>` : "");
-
-              itemBtn.appendChild(dot);
-              itemBtn.appendChild(titleWrap);
-              itemBtn.addEventListener("click", () => {
-                selectLesson(lesson.index);
-                if (window.innerWidth <= 900) {
-                  elShell.classList.add("sidebar-collapsed");
-                }
-              });
-
-              subBody.appendChild(itemBtn);
-            }
-
-            subEl.appendChild(subBody);
-            chBody.appendChild(subEl);
-          }
-
-          chEl.appendChild(chBody);
-          elTree.appendChild(chEl);
+          ]
         }
+      };
 
-        if (totalVisible === 0) {
-          elTree.innerHTML = `<div class="empty-search">No topics matched "${escapeHtml(searchQuery)}".</div>`;
+      const boardBtns = Array.from(document.querySelectorAll("[data-board-btn]"));
+      const subjSection = document.getElementById("subject-section");
+      const subjChips = document.getElementById("subject-chips");
+      const cardsSection = document.getElementById("cards-section");
+      const cardsGrid = document.getElementById("cards-grid");
+
+      let activeBoard = null;
+      let activeSubjId = null;
+
+      function render(boardKey, subjId, syncHash) {
+        const board = CATALOG[boardKey];
+        if (!board) return;
+        activeBoard = boardKey;
+        document.body.setAttribute("data-board", boardKey);
+        boardBtns.forEach((b) => b.classList.toggle("active", b.dataset.boardBtn === boardKey));
+
+        const chosenSubj = board.subjects.find((s) => s.id === subjId) || board.subjects[0];
+        activeSubjId = chosenSubj.id;
+
+        subjChips.innerHTML = "";
+        for (const s of board.subjects) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "subj-chip" + (s.id === activeSubjId ? " active" : "");
+          btn.textContent = s.label;
+          btn.addEventListener("click", () => render(activeBoard, s.id, true));
+          subjChips.appendChild(btn);
+        }
+        subjSection.classList.add("visible");
+
+        cardsGrid.innerHTML = `
+          <a class="res-card" href="${chosenSubj.notesHref}">
+            <span class="res-kicker">${chosenSubj.label}</span>
+            <span class="res-title">Revision Notes <span class="res-arrow">&rarr;</span></span>
+            <span class="res-desc">${chosenSubj.notesDesc}</span>
+          </a>
+          <a class="res-card" href="${chosenSubj.papersHref}">
+            <span class="res-kicker">${chosenSubj.label}</span>
+            <span class="res-title">Past Papers <span class="res-arrow">&rarr;</span></span>
+            <span class="res-desc">${chosenSubj.papersDesc}</span>
+          </a>
+        `;
+        cardsSection.classList.add("visible");
+
+        if (syncHash) {
+          history.replaceState(null, "", `#board=${activeBoard}&subject=${activeSubjId}`);
         }
       }
 
-      function renderLessonStatusControls() {
-        const l = lessons[currentIdx];
-        const read = isRead(l.id);
-
-        elTopReadBtn.className = "btn-status" + (read ? " is-read" : "");
-        elTopReadBtn.innerHTML = read ? `${checkSvg} Read` : `&#9675; Mark as read`;
-
-        elFooterReadBtn.className = "btn-status" + (read ? " is-read" : "");
-        elFooterReadBtn.innerHTML = read ? `${checkSvg} Marked as read` : `&#9675; Mark as read`;
-
-        const hasPrev = currentIdx > 0;
-        const hasNext = currentIdx < lessons.length - 1;
-
-        elTopPrevBtn.disabled = !hasPrev;
-        elFooterPrevBtn.disabled = !hasPrev;
-        elTopNextBtn.disabled = !hasNext;
-
-        if (hasPrev) {
-          const prevTitle = shortLabel(lessons[currentIdx - 1].title, 26);
-          elFooterPrevBtn.textContent = `← Prev: ${prevTitle}`;
-        } else {
-          elFooterPrevBtn.textContent = "← Start of Course";
-        }
-
-        if (hasNext) {
-          const nxt = lessons[currentIdx + 1];
-          const crossesChapter = nxt.chapterNum !== l.chapterNum;
-          const prefix = crossesChapter ? `Next Ch ${nxt.chapterNum}: ` : "Next: ";
-          const ctaAction = read ? prefix : `Mark Read & ${prefix}`;
-          elFooterNextBtn.className = "btn-primary" + (read ? " completed-mode" : "");
-          elFooterNextBtn.innerHTML = `${escapeHtml(ctaAction)}${escapeHtml(shortLabel(nxt.title, 28))} &rarr;`;
-          elFooterNextBtn.disabled = false;
-        } else {
-          elFooterNextBtn.className = "btn-primary completed-mode";
-          elFooterNextBtn.innerHTML = read ? `${checkSvg} Course Completed!` : `${checkSvg} Mark Final Lesson Read`;
-          elFooterNextBtn.disabled = false;
-        }
-      }
-
-      function scrollToSpecHeading(targetSpec) {
-        if (!targetSpec) return false;
-        const heads = Array.from(elLessonSheet.querySelectorAll("h3.subtopic-head"));
-        for (const h of heads) {
-          const info = parseHeadSpecInfo(h.textContent);
-          if (info && info.route && info.route.endsWith("&spec=" + targetSpec)) {
-            h.scrollIntoView({ behavior: "smooth", block: "start" });
-            return true;
-          }
-        }
-        const firstToken = targetSpec.split(/[-,]/)[0].trim();
-        for (const h of heads) {
-          const info = parseHeadSpecInfo(h.textContent);
-          if (info && info.specNum === firstToken) {
-            h.scrollIntoView({ behavior: "smooth", block: "start" });
-            return true;
-          }
-        }
-        return false;
-      }
-
-      function selectLesson(idx, scrollToTop = true, targetSpec = null) {
-        if (idx < 0 || idx >= lessons.length) return;
-        currentIdx = idx;
-        const l = lessons[currentIdx];
-
-        ensureActiveExpanded(l);
-        saveJSON(STORAGE_LAST, l.id);
-        if (window.location.hash !== `#lesson=${encodeURIComponent(l.id)}`) {
-          history.replaceState(null, "", `#lesson=${encodeURIComponent(l.id)}`);
-        }
-
-        elBreadcrumb.innerHTML = `Chapter ${l.chapterNum} &rsaquo; ${escapeHtml(l.subchapterTitle)} &rsaquo; <strong>${escapeHtml(l.title)}</strong>`;
-        elOpenPdfLink.href = l.pdf;
-
-        const firstM = (l.title || "").match(/\b(\d+\.\d+B?)/);
-        const topRoute = firstM ? routeForSpecId(firstM[1]) : null;
-        if (elPracticeBtn) {
-          if (topRoute) {
-            elPracticeBtn.href = `past_papers/index.html#topic=${topRoute}`;
-            elPracticeBtn.style.display = "inline-flex";
-          } else {
-            elPracticeBtn.style.display = "none";
-          }
-        }
-
-        elLessonStyle.textContent = l.css || "";
-        elLessonSheet.innerHTML = l.html || "";
-        injectInlinePracticeButtons(l);
-
-        if (targetSpec && scrollToSpecHeading(targetSpec)) {
-          // Scrolled directly to matching spec heading
-        } else if (scrollToTop) {
-          elReaderScroll.scrollTop = 0;
-        }
-
-        updateProgressUI();
-        renderLessonStatusControls();
-        renderTree();
-
-        // Scroll active lesson into view in sidebar cleanly
-        const activeBtn = elTree.querySelector(`.lesson-item[data-index="${currentIdx}"]`);
-        if (activeBtn) {
-          activeBtn.scrollIntoView({ block: "nearest" });
-        }
-      }
-
-      function shortLabel(txt, maxLen = 30) {
-        return txt.length > maxLen ? txt.slice(0, maxLen - 2) + "..." : txt;
-      }
-
-      function escapeHtml(str) {
-        return String(str)
-          .replace(/&/g, "&amp;")
-          .replace(/</g, "&lt;")
-          .replace(/>/g, "&gt;")
-          .replace(/"/g, "&quot;");
-      }
-
-      // Wire controls
-      document.getElementById("toggle-sidebar-btn").addEventListener("click", () => {
-        elShell.classList.toggle("sidebar-collapsed");
-      });
-      const elBackdrop = document.getElementById("sidebar-backdrop");
-      if (elBackdrop) elBackdrop.addEventListener("click", () => elShell.classList.add("sidebar-collapsed"));
-      const elMobClose = document.getElementById("mobile-close-btn");
-      if (elMobClose) elMobClose.addEventListener("click", () => elShell.classList.add("sidebar-collapsed"));
-
-      elTopReadBtn.addEventListener("click", () => toggleRead(lessons[currentIdx].id));
-      elFooterReadBtn.addEventListener("click", () => toggleRead(lessons[currentIdx].id));
-
-      elTopPrevBtn.addEventListener("click", () => selectLesson(currentIdx - 1));
-      elFooterPrevBtn.addEventListener("click", () => selectLesson(currentIdx - 1));
-
-      elTopNextBtn.addEventListener("click", () => {
-        if (currentIdx < lessons.length - 1) selectLesson(currentIdx + 1);
+      boardBtns.forEach((btn) => {
+        btn.addEventListener("click", () => render(btn.dataset.boardBtn, null, true));
       });
 
-      elFooterNextBtn.addEventListener("click", () => {
-        const l = lessons[currentIdx];
-        if (!isRead(l.id)) {
-          readMap[l.id] = true;
-          saveJSON(STORAGE_READ, readMap);
-        }
-        if (currentIdx < lessons.length - 1) {
-          selectLesson(currentIdx + 1);
-        } else {
-          updateProgressUI();
-          renderLessonStatusControls();
-          renderTree();
-        }
-      });
-
-      elSearchInput.addEventListener("input", () => {
-        searchQuery = elSearchInput.value;
-        elSearchClear.classList.toggle("visible", searchQuery.length > 0);
-        renderTree();
-      });
-
-      elSearchClear.addEventListener("click", () => {
-        searchQuery = "";
-        elSearchInput.value = "";
-        elSearchClear.classList.remove("visible");
-        renderTree();
-      });
-
-      document.getElementById("reset-progress-btn").addEventListener("click", () => {
-        readMap = {};
-        saveJSON(STORAGE_READ, readMap);
-        updateProgressUI();
-        renderLessonStatusControls();
-        renderTree();
-      });
-
-      document.addEventListener("keydown", (e) => {
-        if (e.altKey && e.key === "ArrowRight" && currentIdx < lessons.length - 1) {
-          selectLesson(currentIdx + 1);
-        } else if (e.altKey && e.key === "ArrowLeft" && currentIdx > 0) {
-          selectLesson(currentIdx - 1);
-        }
-      });
-
-      if (window.innerWidth <= 900) {
-        elShell.classList.add("sidebar-collapsed");
-      }
-
-      selectLesson(currentIdx, true, initialSpecTarget);
-      initialSpecTarget = null;
+      const h = location.hash || "";
+      const m = h.match(/board=(cambridge|edexcel)/i);
+      const sm = h.match(/subject=([a-z0-9_-]+)/i);
+      if (m) render(m[1].toLowerCase(), sm ? sm[1].toLowerCase() : null, false);
     })();
   </script>
 </body>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="420" height="224" viewBox="0 0 420 224">
+<text x="210.0" y="18" text-anchor="middle" font-size="11.2" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">CO₂ &amp; Brainstem Control of Breathing During Exercise</text>
+<text x="210.0" y="38" text-anchor="middle" font-size="9.2" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Vigorous muscle exercise</text>
+<text x="210.0" y="49" text-anchor="middle" font-size="8.0" fill="#000000" font-family="Segoe UI, Arial, sans-serif">increased aerobic respiration produces more CO₂</text>
+<line x1="210.0" y1="53" x2="210.0" y2="62" stroke="#0284c7" stroke-width="1.5" />
+<polygon points="210.0,66 206.8,61 213.2,61" fill="#0284c7" />
+<text x="210.0" y="72" text-anchor="middle" font-size="9.2" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Blood CO₂ concentration rises</text>
+<text x="210.0" y="83" text-anchor="middle" font-size="8.0" fill="#000000" font-family="Segoe UI, Arial, sans-serif">higher [CO₂] in arterial blood reaches brain</text>
+<line x1="210.0" y1="87" x2="210.0" y2="96" stroke="#0284c7" stroke-width="1.5" />
+<polygon points="210.0,100 206.8,95 213.2,95" fill="#0284c7" />
+<text x="210.0" y="106" text-anchor="middle" font-size="9.2" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Detected by brain (medulla oblongata)</text>
+<text x="210.0" y="117" text-anchor="middle" font-size="8.0" fill="#000000" font-family="Segoe UI, Arial, sans-serif">brainstem sends faster impulses to breathing muscles</text>
+<line x1="210.0" y1="121" x2="210.0" y2="130" stroke="#0284c7" stroke-width="1.5" />
+<polygon points="210.0,134 206.8,129 213.2,129" fill="#0284c7" />
+<text x="210.0" y="140" text-anchor="middle" font-size="9.2" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Faster rate &amp; greater depth</text>
+<text x="210.0" y="151" text-anchor="middle" font-size="8.0" fill="#000000" font-family="Segoe UI, Arial, sans-serif">ribcage &amp; diaphragm move faster and further to expel CO₂</text>
+<line x1="65" y1="201" x2="355" y2="201" stroke="#64748b" stroke-width="1.0" />
+<path d="M 70 187 C 80 177 95 177 105 187 C 115 197 130 197 140 187 C 150 177 165 177 175 187 C 183 195 191 197 196 189 C 201 165 208 165 213 185 C 218 199 225 199 230 181 C 235 165 242 165 247 185 C 252 199 259 199 264 181 C 269 165 276 165 281 185 C 286 199 293 199 298 181 C 303 165 310 165 315 185 C 320 199 327 199 332 181 C 336 169 341 169 346 183" fill="none" stroke="#0f766e" stroke-width="1.9" stroke-linecap="round" />
+<text x="130" y="213" text-anchor="middle" font-size="8.2" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">At rest (shallow, slow)</text>
+<text x="275" y="213" text-anchor="middle" font-size="8.2" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Exercise (deeper &amp; faster)</text>
+</svg>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 182" width="560" height="204">
+<style>text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #000000; }</style>
+
+<text x="250" y="16" font-size="11.5" font-weight="700" text-anchor="middle" fill="#000000">Codominance: Inheritance of ABO Blood Groups (Iᴬ, Iᴮ, Iᵒ)</text>
+
+
+<text x="115" y="34" font-size="9.5" font-weight="700" text-anchor="middle" fill="#000000">ABO Genotypes &amp; Phenotypes</text>
+<rect x="18" y="42" width="95" height="19" fill="#f0fdf4" stroke="#000" stroke-width="1" /><text x="65.5" y="54.5" font-size="8.2" font-weight="700" text-anchor="middle" fill="#000000">Phenotype (Group)</text>
+<rect x="113" y="42" width="98" height="19" fill="#f0fdf4" stroke="#000" stroke-width="1" /><text x="162" y="54.5" font-size="8.2" font-weight="700" text-anchor="middle" fill="#000000">Possible Genotypes</text>
+
+<rect x="18" y="61" width="95" height="22" fill="#ffffff" stroke="#000" stroke-width="1" /><text x="65.5" y="75" font-size="8.5" font-weight="700" text-anchor="middle" fill="#000000">Group A</text>
+<rect x="113" y="61" width="98" height="22" fill="#ffffff" stroke="#000" stroke-width="1" /><text x="162" y="75" font-size="8.5" text-anchor="middle" fill="#000000">IᴬIᴬ  or  IᴬIᵒ</text>
+
+<rect x="18" y="83" width="95" height="22" fill="#ffffff" stroke="#000" stroke-width="1" /><text x="65.5" y="97" font-size="8.5" font-weight="700" text-anchor="middle" fill="#000000">Group B</text>
+<rect x="113" y="83" width="98" height="22" fill="#ffffff" stroke="#000" stroke-width="1" /><text x="162" y="97" font-size="8.5" text-anchor="middle" fill="#000000">IᴮIᴮ  or  IᴮIᵒ</text>
+
+<rect x="18" y="105" width="95" height="22" fill="#fce7f3" stroke="#000" stroke-width="1" /><text x="65.5" y="119" font-size="8.5" font-weight="700" text-anchor="middle" fill="#000000">Group AB (codom.)</text>
+<rect x="113" y="105" width="98" height="22" fill="#fce7f3" stroke="#000" stroke-width="1" /><text x="162" y="119" font-size="8.5" font-weight="700" text-anchor="middle" fill="#000000">IᴬIᴮ</text>
+
+<rect x="18" y="127" width="95" height="22" fill="#ffffff" stroke="#000" stroke-width="1" /><text x="65.5" y="141" font-size="8.5" font-weight="700" text-anchor="middle" fill="#000000">Group O (recessive)</text>
+<rect x="113" y="127" width="98" height="22" fill="#ffffff" stroke="#000" stroke-width="1" /><text x="162" y="141" font-size="8.5" text-anchor="middle" fill="#000000">IᵒIᵒ</text>
+
+<text x="115" y="166" font-size="7.8" text-anchor="middle" fill="#000000">Iᴬ &amp; Iᴮ are codominant; Iᵒ is recessive to both</text>
+
+<line x1="230" y1="30" x2="230" y2="172" stroke="#cbd5e1" stroke-width="1" />
+
+
+<text x="365" y="34" font-size="9.5" font-weight="700" text-anchor="middle" fill="#000000">Example Cross: Group A (IᴬIᵒ) × Group B (IᴮIᵒ)</text>
+<text x="365" y="48" font-size="8.2" text-anchor="middle" fill="#000000">Gametes:  Iᴬ, Iᵒ   ×   Iᴮ, Iᵒ</text>
+
+<rect x="275" y="58" width="54" height="20" fill="#f1f5f9" stroke="#000" stroke-width="1" /><text x="302" y="71" font-size="7.8" text-anchor="middle" fill="#000000">Gametes</text>
+<rect x="329" y="58" width="66" height="20" fill="#dbeafe" stroke="#000" stroke-width="1" /><text x="362" y="71.5" font-size="9" font-weight="700" text-anchor="middle" fill="#000000">Iᴬ</text>
+<rect x="395" y="58" width="66" height="20" fill="#f1f5f9" stroke="#000" stroke-width="1" /><text x="428" y="71.5" font-size="9" font-weight="700" text-anchor="middle" fill="#000000">Iᵒ</text>
+
+<rect x="275" y="78" width="54" height="26" fill="#fef3c7" stroke="#000" stroke-width="1" /><text x="302" y="94" font-size="9" font-weight="700" text-anchor="middle" fill="#000000">Iᴮ</text>
+<rect x="329" y="78" width="66" height="26" fill="#fce7f3" stroke="#000" stroke-width="1" /><text x="362" y="90" font-size="8.5" font-weight="700" text-anchor="middle" fill="#000000">IᴬIᴮ</text><text x="362" y="100" font-size="7" text-anchor="middle" fill="#000000">Group AB</text>
+<rect x="395" y="78" width="66" height="26" fill="#fef9c3" stroke="#000" stroke-width="1" /><text x="428" y="90" font-size="8.5" font-weight="700" text-anchor="middle" fill="#000000">IᴮIᵒ</text><text x="428" y="100" font-size="7" text-anchor="middle" fill="#000000">Group B</text>
+
+<rect x="275" y="104" width="54" height="26" fill="#f1f5f9" stroke="#000" stroke-width="1" /><text x="302" y="120" font-size="9" font-weight="700" text-anchor="middle" fill="#000000">Iᵒ</text>
+<rect x="329" y="104" width="66" height="26" fill="#eff6ff" stroke="#000" stroke-width="1" /><text x="362" y="116" font-size="8.5" font-weight="700" text-anchor="middle" fill="#000000">IᴬIᵒ</text><text x="362" y="126" font-size="7" text-anchor="middle" fill="#000000">Group A</text>
+<rect x="395" y="104" width="66" height="26" fill="#ffffff" stroke="#000" stroke-width="1" /><text x="428" y="116" font-size="8.5" font-weight="700" text-anchor="middle" fill="#000000">IᵒIᵒ</text><text x="428" y="126" font-size="7" text-anchor="middle" fill="#000000">Group O</text>
+
+<text x="365" y="148" font-size="8.5" font-weight="700" text-anchor="middle" fill="#000000">Offspring ratio: 1 AB : 1 A : 1 B : 1 O (25% each)</text>
+<text x="365" y="162" font-size="7.8" text-anchor="middle" fill="#000000">Shows how A and B parents can have a Group AB or Group O child</text>
+
+</svg>

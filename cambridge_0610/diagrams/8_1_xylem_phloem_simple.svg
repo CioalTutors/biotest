@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="650" height="248" viewBox="0 0 650 248">
+<text x="155" y="20" text-anchor="middle" font-size="11.8" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">1. Xylem Vessel (Simple Ringed Tube)</text>
+<text x="485" y="20" text-anchor="middle" font-size="11.8" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">2. Phloem Cross Section &amp; Tube (Living Cells)</text>
+<path d="M120,54 L120,206 A16,5.5 0 0,0 152,206 L152,54 Z" fill="#dbeafe" stroke="#231f20" stroke-width="1.1" />
+<rect x="120" y="54" width="4.5" height="152" fill="#b45309" stroke="#231f20" stroke-width="0.7" />
+<rect x="147.5" y="54" width="4.5" height="152" fill="#b45309" stroke="#231f20" stroke-width="0.7" />
+<ellipse cx="136" cy="54" rx="16" ry="5.5" fill="#b45309" stroke="#231f20" stroke-width="1.0" />
+<ellipse cx="136" cy="54" rx="11.5" ry="3.7" fill="#bfdbfe" stroke="#231f20" stroke-width="0.9" />
+<path d="M120,72 A16,4.8 0 0,1 152,72" fill="none" stroke="#92400e" stroke-width="1.2" opacity="0.35" />
+<path d="M120,72 A16,4.8 0 0,0 152,72" fill="none" stroke="#78350f" stroke-width="2.4" stroke-linecap="round" />
+<path d="M120,90 A16,4.8 0 0,1 152,90" fill="none" stroke="#92400e" stroke-width="1.2" opacity="0.35" />
+<path d="M120,90 A16,4.8 0 0,0 152,90" fill="none" stroke="#78350f" stroke-width="2.4" stroke-linecap="round" />
+<path d="M120,108 A16,4.8 0 0,1 152,108" fill="none" stroke="#92400e" stroke-width="1.2" opacity="0.35" />
+<path d="M120,108 A16,4.8 0 0,0 152,108" fill="none" stroke="#78350f" stroke-width="2.4" stroke-linecap="round" />
+<path d="M120,126 A16,4.8 0 0,1 152,126" fill="none" stroke="#92400e" stroke-width="1.2" opacity="0.35" />
+<path d="M120,126 A16,4.8 0 0,0 152,126" fill="none" stroke="#78350f" stroke-width="2.4" stroke-linecap="round" />
+<path d="M120,144 A16,4.8 0 0,1 152,144" fill="none" stroke="#92400e" stroke-width="1.2" opacity="0.35" />
+<path d="M120,144 A16,4.8 0 0,0 152,144" fill="none" stroke="#78350f" stroke-width="2.4" stroke-linecap="round" />
+<path d="M120,162 A16,4.8 0 0,1 152,162" fill="none" stroke="#92400e" stroke-width="1.2" opacity="0.35" />
+<path d="M120,162 A16,4.8 0 0,0 152,162" fill="none" stroke="#78350f" stroke-width="2.4" stroke-linecap="round" />
+<path d="M120,180 A16,4.8 0 0,1 152,180" fill="none" stroke="#92400e" stroke-width="1.2" opacity="0.35" />
+<path d="M120,180 A16,4.8 0 0,0 152,180" fill="none" stroke="#78350f" stroke-width="2.4" stroke-linecap="round" />
+<path d="M120,198 A16,4.8 0 0,1 152,198" fill="none" stroke="#92400e" stroke-width="1.2" opacity="0.35" />
+<path d="M120,198 A16,4.8 0 0,0 152,198" fill="none" stroke="#78350f" stroke-width="2.4" stroke-linecap="round" />
+<line x1="136.0" y1="198.0" x2="136.0" y2="69.0" stroke="#2563eb" stroke-width="2.0" /><polygon points="136.0,62.0 132.6,69.0 139.4,69.0" fill="#2563eb" />
+<line x1="102.0" y1="188.0" x2="102.0" y2="81.0" stroke="#2563eb" stroke-width="2.2" /><polygon points="102.0,74.0 98.6,81.0 105.4,81.0" fill="#2563eb" />
+<text x="93" y="124" text-anchor="end" font-size="9.4" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Water &amp;</text>
+<text x="93" y="136" text-anchor="end" font-size="9.4" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">mineral ions</text>
+<text x="93" y="147" text-anchor="end" font-size="8.4" fill="#000000" font-family="Segoe UI, Arial, sans-serif">(one-way up)</text>
+<line x1="174.0" y1="58.0" x2="138.0" y2="54.0" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" /><line x1="174.0" y1="58.0" x2="138.0" y2="54.0" stroke="#231f20" stroke-width="0.9" stroke-linecap="round" /><circle cx="138.0" cy="54.0" r="1.7" fill="#231f20" />
+<text x="178" y="57" font-size="9.4" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Hollow lumen</text>
+<text x="178" y="68" font-size="8.3" fill="#000000" font-family="Segoe UI, Arial, sans-serif">dead; no cell contents</text>
+<line x1="174.0" y1="108.0" x2="150.0" y2="112.0" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" /><line x1="174.0" y1="108.0" x2="150.0" y2="112.0" stroke="#231f20" stroke-width="0.9" stroke-linecap="round" /><circle cx="150.0" cy="112.0" r="1.7" fill="#231f20" />
+<text x="178" y="107" font-size="9.4" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Lignin rings</text>
+<text x="178" y="118" font-size="8.3" fill="#000000" font-family="Segoe UI, Arial, sans-serif">thick waterproof wall;</text>
+<text x="178" y="128" font-size="8.3" fill="#000000" font-family="Segoe UI, Arial, sans-serif">supports vessel</text>
+<line x1="174.0" y1="166.0" x2="141.0" y2="166.0" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" /><line x1="174.0" y1="166.0" x2="141.0" y2="166.0" stroke="#231f20" stroke-width="0.9" stroke-linecap="round" /><circle cx="141.0" cy="166.0" r="1.7" fill="#231f20" />
+<text x="178" y="165" font-size="9.4" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">No cross walls</text>
+<text x="178" y="176" font-size="8.3" fill="#000000" font-family="Segoe UI, Arial, sans-serif">one continuous open tube</text>
+<text x="136" y="226" text-anchor="middle" font-size="9.6" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Xylem (dead hollow tube)</text>
+<line x1="316" y1="36" x2="316" y2="232" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,3" />
+<path d="M402,60 L402,206 A20,7 0 0,0 442,206 L442,60 Z" fill="#fef3c7" stroke="#231f20" stroke-width="1.1" />
+<rect x="403" y="64" width="5" height="141" fill="#fde68a" stroke="none" />
+<rect x="436" y="64" width="5" height="141" fill="#fde68a" stroke="none" />
+<ellipse cx="422" cy="135" rx="20" ry="6.2" fill="#f59e0b" fill-opacity="0.35" stroke="#92400e" stroke-width="1.1" />
+<circle cx="410" cy="134" r="1.5" fill="#78350f" />
+<circle cx="416" cy="137" r="1.5" fill="#78350f" />
+<circle cx="422" cy="133" r="1.5" fill="#78350f" />
+<circle cx="428" cy="137" r="1.5" fill="#78350f" />
+<circle cx="434" cy="134" r="1.5" fill="#78350f" />
+<circle cx="419" cy="136" r="1.5" fill="#78350f" />
+<circle cx="426" cy="134" r="1.5" fill="#78350f" />
+<ellipse cx="422" cy="60" rx="20" ry="7.2" fill="#fde68a" stroke="#231f20" stroke-width="1.05" />
+<ellipse cx="422" cy="60" rx="16.5" ry="5.5" fill="#fef9c3" stroke="#92400e" stroke-width="0.9" />
+<circle cx="411" cy="59" r="1.6" fill="#78350f" />
+<circle cx="417" cy="62" r="1.6" fill="#78350f" />
+<circle cx="422" cy="58" r="1.6" fill="#78350f" />
+<circle cx="427" cy="62" r="1.6" fill="#78350f" />
+<circle cx="433" cy="59" r="1.6" fill="#78350f" />
+<circle cx="415" cy="58" r="1.6" fill="#78350f" />
+<circle cx="423" cy="62" r="1.6" fill="#78350f" />
+<circle cx="429" cy="58" r="1.6" fill="#78350f" />
+<path d="M442,64 L442,206 A12,4.5 0 0,0 466,206 L466,64 Z" fill="#fef08a" stroke="#231f20" stroke-width="1.1" />
+<ellipse cx="454" cy="64" rx="12" ry="4.5" fill="#fde047" stroke="#231f20" stroke-width="1.0" />
+<ellipse cx="454" cy="112" rx="5.2" ry="9.5" fill="#a855f7" stroke="#231f20" stroke-width="0.8" />
+<g transform="translate(454,84) rotate(18)"><ellipse cx="0" cy="0" rx="4.2" ry="2.2" fill="#f97316" stroke="#7c2d12" stroke-width="0.65" /></g>
+<g transform="translate(454,154) rotate(-22)"><ellipse cx="0" cy="0" rx="4.2" ry="2.2" fill="#f97316" stroke="#7c2d12" stroke-width="0.65" /></g>
+<g transform="translate(454,182) rotate(14)"><ellipse cx="0" cy="0" rx="4.2" ry="2.2" fill="#f97316" stroke="#7c2d12" stroke-width="0.65" /></g>
+<line x1="386.0" y1="82.5" x2="386.0" y2="187.5" stroke="#d97706" stroke-width="2.2" /><polygon points="386.0,76.0 382.5,83.0 389.5,83.0" fill="#d97706" /><polygon points="386.0,194.0 382.5,187.0 389.5,187.0" fill="#d97706" />
+<text x="377" y="124" text-anchor="end" font-size="9.4" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Sucrose &amp;</text>
+<text x="377" y="136" text-anchor="end" font-size="9.4" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">amino acids</text>
+<text x="377" y="147" text-anchor="end" font-size="8.4" fill="#000000" font-family="Segoe UI, Arial, sans-serif">(two-way flow)</text>
+<line x1="484.0" y1="58.0" x2="430.0" y2="59.0" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" /><line x1="484.0" y1="58.0" x2="430.0" y2="59.0" stroke="#231f20" stroke-width="0.9" stroke-linecap="round" /><circle cx="430.0" cy="59.0" r="1.7" fill="#231f20" />
+<text x="488" y="57" font-size="9.4" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Sieve plate (TS)</text>
+<text x="488" y="68" font-size="8.3" fill="#000000" font-family="Segoe UI, Arial, sans-serif">perforated end wall with pores</text>
+<line x1="484.0" y1="110.0" x2="456.0" y2="112.0" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" /><line x1="484.0" y1="110.0" x2="456.0" y2="112.0" stroke="#231f20" stroke-width="0.9" stroke-linecap="round" /><circle cx="456.0" cy="112.0" r="1.7" fill="#231f20" />
+<text x="488" y="109" font-size="9.4" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Companion cell</text>
+<text x="488" y="120" font-size="8.3" fill="#000000" font-family="Segoe UI, Arial, sans-serif">living nucleus &amp; mitochondria</text>
+<text x="488" y="130" font-size="8.3" fill="#000000" font-family="Segoe UI, Arial, sans-serif">(not dead like xylem)</text>
+<line x1="484.0" y1="166.0" x2="438.0" y2="166.0" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" /><line x1="484.0" y1="166.0" x2="438.0" y2="166.0" stroke="#231f20" stroke-width="0.9" stroke-linecap="round" /><circle cx="438.0" cy="166.0" r="1.7" fill="#231f20" />
+<text x="488" y="165" font-size="9.4" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Living cytoplasm lining</text>
+<text x="488" y="176" font-size="8.3" fill="#000000" font-family="Segoe UI, Arial, sans-serif">sieve tube retains living membrane</text>
+<text x="488" y="186" font-size="8.3" fill="#000000" font-family="Segoe UI, Arial, sans-serif">&amp; cytoplasm along wall</text>
+<text x="434" y="226" text-anchor="middle" font-size="9.6" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Phloem (living cells)</text>
+</svg>

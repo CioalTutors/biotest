@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="610" height="256" viewBox="0 0 610 256">
+<text x="305.0" y="19" text-anchor="middle" font-size="11.4" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Role of the Liver: Assimilation &amp; Deamination of Amino Acids</text>
+<text x="80" y="106" text-anchor="middle" font-size="9.2" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Amino acids in blood</text>
+<text x="80" y="118" text-anchor="middle" font-size="7.8" fill="#000000" font-family="Segoe UI, Arial, sans-serif">absorbed from small intestine</text>
+<text x="80" y="128" text-anchor="middle" font-size="7.8" fill="#000000" font-family="Segoe UI, Arial, sans-serif">(via hepatic portal vein)</text>
+<line x1="140.0" y1="114.0" x2="178.8" y2="114.0" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round" /><polygon points="184.0,114.0 177.8,117.6 177.8,110.4" fill="#7c3aed" />
+<g transform="translate(168, 12) scale(0.68)">
+<path d="M106.25 221.74C103.90 222.30 101.63 223.17 99.53 224.49C88.34 231.51 80.22 239.41 67.50 246.43C60.19 250.46 42.26 257.51 36.79 258.27C27.40 259.59 26.69 240.29 31.90 219.13C39.86 186.84 55.43 158.90 69.91 145.08C84.39 131.26 96.02 124.46 96.02 124.46C96.02 124.46 102.60 119.63 116.64 117.88C133.00 115.83 166.65 117.88 174.77 116.56C182.89 115.25 212.75 112.54 216.29 124.46C218.64 132.36 209.67 142.67 206.92 145.30C204.17 147.93 192.54 157.14 189.47 166.14C186.40 175.13 185.49 181.27 180.24 186.98C174.99 192.68 168.41 201.68 162.27 206.72C156.12 211.77 146.91 219.01 135.06 221.42C129.65 222.52 121.06 220.55 112.65 220.91 L106.25 221.74 Z" fill="#c2410c" fill-opacity="0.82" stroke="#231f20" stroke-width="1.8" stroke-linejoin="round" />
+</g>
+<text x="254" y="78" text-anchor="middle" font-size="9.6" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Liver</text>
+<line x1="320.0" y1="96.0" x2="371.4" y2="68.4" stroke="#15803d" stroke-width="2.1" stroke-linecap="round" /><polygon points="376.0,66.0 372.2,72.1 368.8,65.8" fill="#15803d" />
+<text x="384" y="54" font-size="9.2" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">1. Assimilation (needed amino acids)</text>
+<text x="384" y="66" font-size="8.0" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Converted into proteins for cell growth, repair,</text>
+<text x="384" y="77" font-size="8.0" fill="#000000" font-family="Segoe UI, Arial, sans-serif">enzymes &amp; plasma proteins (carried in blood)</text>
+<line x1="320.0" y1="134.0" x2="371.1" y2="150.4" stroke="#b91c1c" stroke-width="2.1" stroke-linecap="round" /><polygon points="376.0,152.0 369.0,153.5 371.2,146.7" fill="#b91c1c" />
+<text x="384" y="138" font-size="9.2" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">2. Deamination (excess amino acids)</text>
+<text x="384" y="150" font-size="8.0" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Excess amino acids cannot be stored:</text>
+<text x="384" y="161" font-size="8.0" fill="#000000" font-family="Segoe UI, Arial, sans-serif">nitrogen-containing part is removed to form urea</text>
+<text x="384" y="172" font-size="7.7" fill="#000000" font-family="Segoe UI, Arial, sans-serif">(remaining carbon part respired or stored as glycogen/fat)</text>
+<line x1="440.0" y1="180.0" x2="440.0" y2="200.8" stroke="#dc2626" stroke-width="2.0" stroke-linecap="round" /><polygon points="440.0,206.0 436.4,199.8 443.6,199.8" fill="#dc2626" />
+<text x="440" y="218" text-anchor="middle" font-size="8.8" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Urea transported in blood plasma → Kidneys</text>
+<text x="440" y="230" text-anchor="middle" font-size="7.8" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Excreted in urine — prevents toxic urea building up and damaging cells</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 205" width="540" height="205" font-family="'Segoe UI', Arial, sans-serif">
+  <rect width="540" height="205" fill="#ffffff"/>
+  <text x="270" y="19" text-anchor="middle" font-size="13" font-weight="700" fill="#000000">Using Immobilised Lactase to Produce Lactose-Free Milk</text>
+
+  <!-- Step 1: Milk containing lactose -->
+  <rect x="26" y="58" width="116" height="62" rx="8" fill="#fefce8" stroke="#ca8a04" stroke-width="1.3"/>
+  <text x="84" y="82" text-anchor="middle" font-size="10" font-weight="700" fill="#000000">Normal milk</text>
+  <text x="84" y="96" text-anchor="middle" font-size="9.2" fill="#000000">Contains disaccharide</text>
+  <text x="84" y="109" text-anchor="middle" font-size="9.2" font-weight="700" fill="#000000">lactose sugar</text>
+
+  <line x1="148" y1="89" x2="188" y2="89" stroke="#000000" stroke-width="1.5"/>
+  <polygon points="194.0,89.0 188.0,91.6 188.0,86.4" fill="#000000"/>
+
+  <!-- Step 2: Column containing alginate beads with immobilised lactase -->
+  <rect x="206" y="42" width="118" height="96" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.4"/>
+  <text x="265" y="57" text-anchor="middle" font-size="9.5" font-weight="700" fill="#000000">Immobilised lactase</text>
+  <text x="265" y="69" text-anchor="middle" font-size="8.6" fill="#000000">(trapped in alginate beads)</text>
+  <circle cx="232" cy="92" r="9" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.1"/>
+  <circle cx="256" cy="88" r="9" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.1"/>
+  <circle cx="280" cy="94" r="9" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.1"/>
+  <circle cx="298" cy="87" r="8" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.1"/>
+  <circle cx="242" cy="112" r="9" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.1"/>
+  <circle cx="268" cy="114" r="9" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.1"/>
+  <circle cx="294" cy="111" r="9" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.1"/>
+  <text x="265" y="132" text-anchor="middle" font-size="8.6" font-weight="600" fill="#000000">Hydrolyses lactose on contact</text>
+
+  <line x1="330" y1="89" x2="370" y2="89" stroke="#000000" stroke-width="1.5"/>
+  <polygon points="376.0,89.0 370.0,91.6 370.0,86.4" fill="#000000"/>
+
+  <!-- Step 3: Lactose-free milk product -->
+  <rect x="386" y="54" width="130" height="72" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.4"/>
+  <text x="451" y="77" text-anchor="middle" font-size="10.2" font-weight="700" fill="#000000">Lactose-free milk</text>
+  <text x="451" y="92" text-anchor="middle" font-size="9" fill="#000000">Contains simple sugars:</text>
+  <text x="451" y="105" text-anchor="middle" font-size="9.4" font-weight="700" fill="#000000">glucose + galactose</text>
+  <text x="451" y="118" text-anchor="middle" font-size="8.6" fill="#000000">(no enzyme contaminates milk)</text>
+
+  <text x="270" y="166" text-anchor="middle" font-size="10.2" font-weight="700" fill="#000000">lactose  +  water   →   glucose  +  galactose   (catalysed by lactase)</text>
+  <text x="270" y="182" text-anchor="middle" font-size="9.2" fill="#000000">Beads retain lactase for continuous reuse; sweeter soluble sugars allow lactose-intolerant people to digest dairy.</text>
+</svg>

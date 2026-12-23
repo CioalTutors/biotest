@@ -1,0 +1,249 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 282" width="560" height="263" font-family="Segoe UI, Arial, sans-serif">
+  <text x="300" y="20" font-size="13" font-weight="700" text-anchor="middle" fill="#000000">Rolled Leaf of a Xerophyte (Marram Grass, Cross-Section)</text>
+
+  <!-- Thick outer waxy cuticle ONLY along outer curved abaxial epidermis -->
+  <path d="M287.9 50.6 Q306.7 58.9 315.8 65.6 Q324.9 72.3 331.0 80.6 Q337.1 89.0 340.0 95.5 Q343.0 102.0 344.7 108.0 Q346.3 114.0 347.6 126.0 Q348.9 138.0 348.4 144.0 Q347.9 150.0 344.4 162.3 Q340.9 174.5 336.2 183.6 Q331.6 192.8 325.4 201.1 Q319.2 209.5 312.1 216.2 Q305.1 223.0 296.3 229.2 Q287.4 235.4 281.7 238.2 Q275.9 241.1 268.4 243.3 Q260.8 245.4 251.1 246.2 Q241.5 247.0 232.1 246.2 Q222.7 245.4 220.4 244.8 Q218.0 244.2 209.4 240.1 Q200.8 235.9 192.7 229.7 Q184.7 223.5 180.6 218.6 Q176.5 213.6 172.9 207.6 Q169.4 201.6 166.2 193.0 Q162.9 184.4 161.6 177.4 Q160.2 170.3 159.6 157.3 Q159.1 144.3 160.4 136.4 Q161.7 128.6 164.4 120.3 Q167.1 111.9 170.0 105.9 Q172.8 99.9 176.4 94.7 Q180.0 89.5 183.6 85.6 Q187.3 81.7 190.1 79.4 Q193.0 77.0 199.8 73.0 Q206.6 69.0 212.6 66.8 Q218.6 64.6 226.1 63.3 Q233.7 61.9 239.4 62.0 L245.2 62.0" fill="none" stroke="#f59e0b" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Authentic traced Cambridge 0610/42/M/J/25 Fig. 4.1 rolled marram leaf body -->
+  <path d="M273.8 50.0 Q275.4 49.0 281.7 49.8 Q287.9 50.6 297.3 54.7 Q306.7 58.9 315.8 65.6 Q324.9 72.3 331.0 80.6 Q337.1 89.0 340.0 95.5 Q343.0 102.0 344.7 108.0 Q346.3 114.0 347.6 126.0 Q348.9 138.0 348.4 144.0 Q347.9 150.0 344.4 162.3 Q340.9 174.5 336.2 183.6 Q331.6 192.8 325.4 201.1 Q319.2 209.5 312.1 216.2 Q305.1 223.0 296.3 229.2 Q287.4 235.4 281.7 238.2 Q275.9 241.1 268.4 243.3 Q260.8 245.4 251.1 246.2 Q241.5 247.0 232.1 246.2 Q222.7 245.4 220.4 244.8 Q218.0 244.2 209.4 240.1 Q200.8 235.9 192.7 229.7 Q184.7 223.5 180.6 218.6 Q176.5 213.6 172.9 207.6 Q169.4 201.6 166.2 193.0 Q162.9 184.4 161.6 177.4 Q160.2 170.3 159.6 157.3 Q159.1 144.3 160.4 136.4 Q161.7 128.6 164.4 120.3 Q167.1 111.9 170.0 105.9 Q172.8 99.9 176.4 94.7 Q180.0 89.5 183.6 85.6 Q187.3 81.7 190.1 79.4 Q193.0 77.0 199.8 73.0 Q206.6 69.0 212.6 66.8 Q218.6 64.6 226.1 63.3 Q233.7 61.9 239.4 62.0 Q245.2 62.0 246.9 63.0 Q248.6 64.0 249.2 66.6 Q249.8 69.2 248.2 80.1 Q246.6 91.1 245.8 92.3 Q245.0 93.5 241.7 96.2 Q238.4 98.9 238.5 99.9 Q238.5 101.0 240.5 104.6 Q242.4 108.3 242.7 109.9 Q243.1 111.4 242.7 114.3 Q242.4 117.2 241.1 120.7 Q239.7 124.3 238.3 123.7 Q236.8 123.1 232.4 123.4 Q227.9 123.8 223.2 121.0 Q218.6 118.3 216.7 120.2 Q214.9 122.2 212.0 123.8 Q209.2 125.5 205.8 125.1 Q202.4 124.8 200.8 123.5 Q199.3 122.2 196.7 121.3 Q194.0 120.3 193.7 120.6 Q193.4 120.8 194.1 122.6 Q194.9 124.5 194.0 126.8 Q193.1 129.1 192.5 129.7 Q192.0 130.2 190.4 130.3 Q188.8 130.4 187.9 131.3 Q187.0 132.3 187.4 133.0 Q187.8 133.8 188.8 134.1 Q189.9 134.4 191.5 133.2 Q193.0 131.9 195.1 131.9 Q197.2 131.8 200.8 133.5 Q204.5 135.2 206.3 135.6 Q208.1 135.9 212.8 132.9 Q217.5 129.8 222.2 129.8 Q226.9 129.8 231.3 131.7 Q235.8 133.5 236.7 134.4 Q237.7 135.4 238.3 137.0 Q238.9 138.5 240.9 140.1 Q242.9 141.7 242.9 143.0 Q242.9 144.3 241.2 146.6 Q239.4 149.0 238.9 151.2 Q238.3 153.5 236.0 154.2 Q233.7 154.9 230.3 157.8 Q226.9 160.8 223.5 161.1 Q220.1 161.4 213.6 159.1 Q207.1 156.8 204.7 157.6 Q202.4 158.5 201.2 159.7 Q200.0 161.0 200.2 161.7 Q200.3 162.5 201.9 163.8 Q203.4 165.1 205.2 167.7 Q207.1 170.3 210.7 168.1 Q214.4 165.8 216.7 165.2 Q219.1 164.6 221.4 165.1 Q223.8 165.6 225.6 165.0 Q227.4 164.5 227.2 167.1 Q226.9 169.8 227.7 171.4 Q228.4 172.9 228.7 175.3 Q229.0 177.6 228.9 179.7 Q228.8 181.8 228.0 183.1 Q227.3 184.4 222.1 187.8 Q217.0 191.2 216.1 192.8 Q215.1 194.3 214.4 197.2 Q213.7 200.0 209.1 201.5 Q204.5 202.9 203.3 203.8 Q202.1 204.8 202.5 205.7 Q202.9 206.7 204.7 206.8 Q206.6 207.0 207.9 207.7 Q209.2 208.4 210.2 208.1 Q211.3 207.7 213.8 204.4 Q216.3 201.1 217.4 198.8 Q218.6 196.4 220.4 194.7 Q222.2 193.0 223.8 192.6 Q225.3 192.3 228.4 193.3 Q231.4 194.4 233.1 197.2 Q234.7 200.1 234.6 201.6 Q234.6 203.2 233.2 205.8 Q231.8 208.4 233.3 209.6 Q234.7 210.9 235.9 210.4 Q237.1 210.0 237.1 207.1 Q237.0 204.2 238.6 201.6 Q240.3 199.0 239.3 195.1 Q238.4 191.2 238.6 188.6 Q238.9 186.0 237.3 181.0 Q235.8 176.1 236.1 173.5 Q236.4 170.9 237.9 167.7 Q239.3 164.6 238.4 163.3 Q237.4 162.0 237.6 160.0 Q237.9 158.0 238.7 158.4 Q239.5 158.9 240.0 160.7 Q240.5 162.5 241.3 162.8 Q242.0 163.0 243.3 162.9 Q244.6 162.8 246.7 161.2 Q248.8 159.6 251.9 159.3 Q255.1 159.0 257.9 161.1 Q260.8 163.1 263.9 166.7 Q267.0 170.3 267.7 174.0 Q268.4 177.6 267.3 180.8 Q266.1 183.9 264.8 186.0 Q263.4 188.1 264.0 192.5 Q264.5 196.9 265.2 198.0 Q266.0 199.0 269.4 201.5 Q272.8 204.0 274.4 204.5 Q275.9 205.0 277.2 206.3 Q278.5 207.7 278.9 207.3 Q279.4 206.8 278.0 203.2 Q276.6 199.5 274.0 195.9 Q271.4 192.2 272.6 188.8 Q273.9 185.3 275.7 184.4 Q277.5 183.4 280.1 183.5 Q282.7 183.6 285.8 186.9 Q289.0 190.1 292.3 192.4 Q295.7 194.7 297.0 195.3 Q298.3 195.8 299.1 194.8 Q299.9 193.8 298.8 192.3 Q297.8 190.7 295.3 189.3 Q292.8 187.9 291.6 185.4 Q290.5 182.9 286.6 182.3 Q282.7 181.6 280.4 179.9 Q278.0 178.2 276.6 175.0 Q275.1 171.9 275.5 169.6 Q275.9 167.2 275.4 165.4 Q274.9 163.6 275.3 162.9 Q275.6 162.2 280.2 159.4 Q284.8 156.7 286.1 156.5 Q287.4 156.4 290.5 158.8 Q293.6 161.1 296.0 163.8 Q298.3 166.5 305.1 169.8 Q311.9 173.1 312.8 172.8 Q313.8 172.4 312.8 171.1 Q311.9 169.9 308.4 167.2 Q305.0 164.6 304.3 162.0 Q303.6 159.4 304.8 157.3 Q306.1 155.2 303.8 152.4 Q301.5 149.6 300.7 149.3 Q299.9 149.0 297.8 149.5 Q295.7 150.0 294.2 148.8 Q292.6 147.6 291.6 147.5 Q290.5 147.4 286.3 149.5 Q282.2 151.5 278.3 150.1 Q274.4 148.6 270.0 145.6 Q265.7 142.7 265.8 140.1 Q266.0 137.5 265.0 134.1 Q263.9 130.7 264.4 128.9 Q264.8 127.1 266.7 124.3 Q268.6 121.5 273.1 119.9 Q277.5 118.4 283.0 119.1 Q288.4 119.9 295.0 124.0 Q301.5 128.1 303.0 128.0 Q304.6 127.9 307.7 126.2 Q310.9 124.5 315.8 126.5 Q320.8 128.5 321.8 127.8 Q322.8 127.1 320.5 124.2 Q318.2 121.3 318.4 119.8 Q318.5 118.2 319.8 116.9 Q321.1 115.6 320.9 114.9 Q320.7 114.2 316.8 114.4 Q312.9 114.6 308.8 116.4 Q304.6 118.2 302.8 118.0 Q300.9 117.8 298.6 116.1 Q296.3 114.4 295.5 112.1 Q294.7 109.9 296.2 106.2 Q297.8 102.5 297.3 101.9 Q296.8 101.2 293.6 101.7 Q290.5 102.2 288.7 103.2 Q286.9 104.1 285.3 105.9 Q283.7 107.6 280.9 108.2 Q278.0 108.8 276.7 108.7 Q275.4 108.6 272.5 106.9 Q269.5 105.1 268.3 102.0 Q267.1 98.9 267.1 95.0 Q267.1 91.1 268.2 87.2 Q269.3 83.3 270.2 81.7 Q271.2 80.1 270.7 78.0 Q270.2 76.0 270.2 72.0 Q270.2 68.1 270.7 60.8 Q271.3 53.5 271.8 52.2 Q272.3 50.9 273.8 50.0 Z" fill="#86efac" stroke="#166534" stroke-width="1.35" stroke-linejoin="round"/>
+
+  <!-- Seamless tapered epidermal extrusions (fine hairs growing directly off inner contour) -->
+  <path d="M246.9,79.9 Q249.6,79.2 254.0,80.2 Q249.7,78.8 247.4,76.8 Z" fill="#86efac" stroke="none"/>
+  <path d="M246.9,79.9 Q249.6,79.2 254.0,80.2 Q249.7,78.8 247.4,76.8" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M245.4,89.1 Q248.3,88.2 252.8,88.6 Q248.4,87.8 246.1,86.1 Z" fill="#86efac" stroke="none"/>
+  <path d="M245.4,89.1 Q248.3,88.2 252.8,88.6 Q248.4,87.8 246.1,86.1" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M238.6,97.4 Q242.6,98.7 247.6,102.1 Q242.8,98.4 240.6,95.1 Z" fill="#86efac" stroke="none"/>
+  <path d="M238.6,97.4 Q242.6,98.7 247.6,102.1 Q242.8,98.4 240.6,95.1" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M241.6,110.5 Q245.8,107.9 252.8,106.3 Q245.7,107.4 240.6,106.8 Z" fill="#86efac" stroke="none"/>
+  <path d="M241.6,110.5 Q245.8,107.9 252.8,106.3 Q245.7,107.4 240.6,106.8" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M238.9,121.6 Q243.6,123.1 249.4,127.3 Q243.9,122.7 241.0,118.4 Z" fill="#86efac" stroke="none"/>
+  <path d="M238.9,121.6 Q243.6,123.1 249.4,127.3 Q243.9,122.7 241.0,118.4" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M195.8,119.5 Q195.8,122.1 193.8,125.8 Q196.1,122.2 198.6,120.7 Z" fill="#86efac" stroke="none"/>
+  <path d="M195.8,119.5 Q195.8,122.1 193.8,125.8 Q196.1,122.2 198.6,120.7" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M236.4,135.7 Q237.9,130.8 241.9,124.8 Q237.6,130.5 233.5,133.3 Z" fill="#86efac" stroke="none"/>
+  <path d="M236.4,135.7 Q237.9,130.8 241.9,124.8 Q237.6,130.5 233.5,133.3" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M242.1,143.8 Q245.8,140.8 252.0,138.3 Q245.7,140.4 241.1,140.2 Z" fill="#86efac" stroke="none"/>
+  <path d="M242.1,143.8 Q245.8,140.8 252.0,138.3 Q245.7,140.4 241.1,140.2" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M234.0,154.3 Q236.4,155.3 239.1,158.5 Q236.7,155.0 236.2,152.2 Z" fill="#86efac" stroke="none"/>
+  <path d="M234.0,154.3 Q236.4,155.3 239.1,158.5 Q236.7,155.0 236.2,152.2" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M224.6,160.3 Q227.7,164.2 230.1,170.9 Q228.2,164.0 228.2,158.9 Z" fill="#86efac" stroke="none"/>
+  <path d="M224.6,160.3 Q227.7,164.2 230.1,170.9 Q228.2,164.0 228.2,158.9" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M209.1,156.3 Q210.2,159.0 210.0,163.3 Q210.6,159.1 212.1,157.0 Z" fill="#86efac" stroke="none"/>
+  <path d="M209.1,156.3 Q210.2,159.0 210.0,163.3 Q210.6,159.1 212.1,157.0" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M198.4,162.3 Q201.3,161.1 205.8,161.2 Q201.3,160.7 199.0,159.2 Z" fill="#86efac" stroke="none"/>
+  <path d="M198.4,162.3 Q201.3,161.1 205.8,161.2 Q201.3,160.7 199.0,159.2" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M208.3,172.0 Q207.3,169.2 207.6,165.0 Q206.9,169.2 205.3,171.2 Z" fill="#86efac" stroke="none"/>
+  <path d="M208.3,172.0 Q207.3,169.2 207.6,165.0 Q206.9,169.2 205.3,171.2" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M225.3,185.0 Q228.2,184.9 232.1,186.7 Q228.4,184.6 227.0,182.4 Z" fill="#86efac" stroke="none"/>
+  <path d="M225.3,185.0 Q228.2,184.9 232.1,186.7 Q228.4,184.6 227.0,182.4" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M239.6,189.6 Q235.9,190.9 229.9,191.0 Q235.9,191.3 239.8,192.6 Z" fill="#86efac" stroke="none"/>
+  <path d="M239.6,189.6 Q235.9,190.9 229.9,191.0 Q235.9,191.3 239.8,192.6" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M240.9,162.9 Q235.9,164.3 228.8,164.2 Q235.9,164.7 240.4,166.6 Z" fill="#86efac" stroke="none"/>
+  <path d="M240.9,162.9 Q235.9,164.3 228.8,164.2 Q235.9,164.7 240.4,166.6" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M250.7,160.2 Q248.1,157.8 245.6,153.2 Q247.7,158.0 247.8,161.3 Z" fill="#86efac" stroke="none"/>
+  <path d="M250.7,160.2 Q248.1,157.8 245.6,153.2 Q247.7,158.0 247.8,161.3" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M258.6,162.9 Q259.4,159.3 262.5,154.6 Q259.1,159.1 255.9,161.4 Z" fill="#86efac" stroke="none"/>
+  <path d="M258.6,162.9 Q259.4,159.3 262.5,154.6 Q259.1,159.1 255.9,161.4" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M264.9,170.2 Q267.8,166.0 273.4,161.6 Q267.6,165.6 262.8,167.0 Z" fill="#86efac" stroke="none"/>
+  <path d="M264.9,170.2 Q267.8,166.0 273.4,161.6 Q267.6,165.6 262.8,167.0" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M279.5,183.9 Q276.2,181.2 272.9,176.2 Q275.9,181.4 276.7,185.3 Z" fill="#86efac" stroke="none"/>
+  <path d="M279.5,183.9 Q276.2,181.2 272.9,176.2 Q275.9,181.4 276.7,185.3" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M276.7,162.1 Q271.8,162.1 265.1,159.7 Q271.7,162.5 275.6,165.8 Z" fill="#86efac" stroke="none"/>
+  <path d="M276.7,162.1 Q271.8,162.1 265.1,159.7 Q271.7,162.5 275.6,165.8" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M293.9,163.1 Q294.3,160.3 296.6,156.7 Q294.0,160.0 291.6,161.0 Z" fill="#86efac" stroke="none"/>
+  <path d="M293.9,163.1 Q294.3,160.3 296.6,156.7 Q294.0,160.0 291.6,161.0" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M305.1,158.0 Q302.1,159.3 297.4,159.5 Q302.1,159.7 304.7,161.1 Z" fill="#86efac" stroke="none"/>
+  <path d="M305.1,158.0 Q302.1,159.3 297.4,159.5 Q302.1,159.7 304.7,161.1" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M300.7,147.8 Q300.9,151.0 299.4,155.5 Q301.2,151.2 303.4,149.2 Z" fill="#86efac" stroke="none"/>
+  <path d="M300.7,147.8 Q300.9,151.0 299.4,155.5 Q301.2,151.2 303.4,149.2" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M275.8,147.6 Q275.2,152.1 272.2,158.0 Q275.6,152.3 279.2,149.2 Z" fill="#86efac" stroke="none"/>
+  <path d="M275.8,147.6 Q275.2,152.1 272.2,158.0 Q275.6,152.3 279.2,149.2" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M268.4,142.6 Q266.7,146.6 262.9,151.5 Q267.0,146.9 270.6,144.8 Z" fill="#86efac" stroke="none"/>
+  <path d="M268.4,142.6 Q266.7,146.6 262.9,151.5 Q267.0,146.9 270.6,144.8" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M266.1,132.1 Q261.5,134.4 254.5,135.7 Q261.5,134.9 266.4,135.9 Z" fill="#86efac" stroke="none"/>
+  <path d="M266.1,132.1 Q261.5,134.4 254.5,135.7 Q261.5,134.9 266.4,135.9" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M268.9,123.5 Q264.3,121.8 258.7,117.3 Q264.0,122.2 266.6,126.6 Z" fill="#86efac" stroke="none"/>
+  <path d="M268.9,123.5 Q264.3,121.8 258.7,117.3 Q264.0,122.2 266.6,126.6" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M286.0,121.0 Q285.7,117.7 287.2,112.7 Q285.3,117.6 283.0,120.3 Z" fill="#86efac" stroke="none"/>
+  <path d="M286.0,121.0 Q285.7,117.7 287.2,112.7 Q285.3,117.6 283.0,120.3" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M319.3,119.6 Q316.9,121.6 312.6,123.0 Q317.0,122.0 319.7,122.7 Z" fill="#86efac" stroke="none"/>
+  <path d="M319.3,119.6 Q316.9,121.6 312.6,123.0 Q317.0,122.0 319.7,122.7" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M296.9,112.5 Q295.1,114.4 291.1,115.6 Q295.3,114.7 298.1,115.3 Z" fill="#86efac" stroke="none"/>
+  <path d="M296.9,112.5 Q295.1,114.4 291.1,115.6 Q295.3,114.7 298.1,115.3" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M296.3,99.2 Q295.6,102.0 292.8,105.5 Q295.9,102.2 298.8,101.0 Z" fill="#86efac" stroke="none"/>
+  <path d="M296.3,99.2 Q295.6,102.0 292.8,105.5 Q295.9,102.2 298.8,101.0" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M284.9,103.7 Q288.1,106.4 291.4,111.4 Q288.4,106.2 287.7,102.3 Z" fill="#86efac" stroke="none"/>
+  <path d="M284.9,103.7 Q288.1,106.4 291.4,111.4 Q288.4,106.2 287.7,102.3" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M271.6,104.7 Q270.1,109.4 265.8,115.1 Q270.4,109.7 274.8,106.9 Z" fill="#86efac" stroke="none"/>
+  <path d="M271.6,104.7 Q270.1,109.4 265.8,115.1 Q270.4,109.7 274.8,106.9" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M268.1,97.1 Q264.6,99.4 258.8,101.1 Q264.7,99.8 268.6,100.2 Z" fill="#86efac" stroke="none"/>
+  <path d="M268.1,97.1 Q264.6,99.4 258.8,101.1 Q264.7,99.8 268.6,100.2" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M269.4,87.2 Q266.6,87.8 262.3,86.6 Q266.6,88.1 268.8,90.2 Z" fill="#86efac" stroke="none"/>
+  <path d="M269.4,87.2 Q266.6,87.8 262.3,86.6 Q266.6,88.1 268.8,90.2" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M271.6,74.5 Q268.9,75.4 264.5,74.8 Q268.9,75.8 271.4,77.6 Z" fill="#86efac" stroke="none"/>
+  <path d="M271.6,74.5 Q268.9,75.4 264.5,74.8 Q268.9,75.8 271.4,77.6" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+  <path d="M271.8,63.7 Q269.1,65.2 264.6,65.7 Q269.1,65.6 271.6,66.8 Z" fill="#86efac" stroke="none"/>
+  <path d="M271.8,63.7 Q269.1,65.2 264.6,65.7 Q269.1,65.6 271.6,66.8" fill="none" stroke="#166534" stroke-width="0.45" stroke-linejoin="miter"/>
+
+  <!-- Authentic radially-oriented vascular bundles (xylem vessels inward + phloem outward) -->
+  <g transform="translate(218.0,76.0) rotate(153.4) scale(0.56)">
+    <ellipse cx="0" cy="0" rx="5.5" ry="7.4" fill="#f8fafc" stroke="#1e293b" stroke-width="1.05"/>
+    <ellipse cx="0" cy="-2.2" rx="4.0" ry="3.2" fill="#fecaca" stroke="#991b1b" stroke-width="0.65"/>
+    <circle cx="-1.9" cy="-2.7" r="1.45" fill="#ffffff" stroke="#991b1b" stroke-width="0.8"/>
+    <circle cx="1.9" cy="-2.7" r="1.45" fill="#ffffff" stroke="#991b1b" stroke-width="0.8"/>
+    <circle cx="0" cy="-0.4" r="0.9" fill="#ffffff" stroke="#991b1b" stroke-width="0.7"/>
+    <ellipse cx="0" cy="3.2" rx="3.5" ry="2.2" fill="#c7d2fe" stroke="#3730a3" stroke-width="0.8"/>
+  </g>
+  <g transform="translate(209.0,96.0) rotate(139.1) scale(0.96)">
+    <ellipse cx="0" cy="0" rx="5.5" ry="7.4" fill="#f8fafc" stroke="#1e293b" stroke-width="1.05"/>
+    <ellipse cx="0" cy="-2.2" rx="4.0" ry="3.2" fill="#fecaca" stroke="#991b1b" stroke-width="0.65"/>
+    <circle cx="-1.9" cy="-2.7" r="1.45" fill="#ffffff" stroke="#991b1b" stroke-width="0.8"/>
+    <circle cx="1.9" cy="-2.7" r="1.45" fill="#ffffff" stroke="#991b1b" stroke-width="0.8"/>
+    <circle cx="0" cy="-0.4" r="0.9" fill="#ffffff" stroke="#991b1b" stroke-width="0.7"/>
+    <ellipse cx="0" cy="3.2" rx="3.5" ry="2.2" fill="#c7d2fe" stroke="#3730a3" stroke-width="0.8"/>
+  </g>
+  <g transform="translate(184.0,114.0) rotate(115.9) scale(0.60)">
+    <ellipse cx="0" cy="0" rx="5.5" ry="7.4" fill="#f8fafc" stroke="#1e293b" stroke-width="1.05"/>
+    <ellipse cx="0" cy="-2.2" rx="4.0" ry="3.2" fill="#fecaca" stroke="#991b1b" stroke-width="0.65"/>
+    <circle cx="-1.9" cy="-2.7" r="1.45" fill="#ffffff" stroke="#991b1b" stroke-width="0.8"/>
+    <circle cx="1.9" cy="-2.7" r="1.45" fill="#ffffff" stroke="#991b1b" stroke-width="0.8"/>
+    <circle cx="0" cy="-0.4" r="0.9" fill="#ffffff" stroke="#991b1b" stroke-width="0.7"/>
+    <ellipse cx="0" cy="3.2" rx="3.5" ry="2.2" fill="#c7d2fe" stroke="#3730a3" stroke-width="0.8"/>
+  </g>
+  <g transform="translate(191.0,146.0) rotate(91.8) scale(1.05)">
+    <ellipse cx="0" cy="0" rx="5.5" ry="7.4" fill="#f8fafc" stroke="#1e293b" stroke-width="1.05"/>
+    <ellipse cx="0" cy="-2.2" rx="4.0" ry="3.2" fill="#fecaca" stroke="#991b1b" stroke-width="0.65"/>
+    <circle cx="-1.9" cy="-2.7" r="1.45" fill="#ffffff" stroke="#991b1b" stroke-width="0.8"/>
+    <circle cx="1.9" cy="-2.7" r="1.45" fill="#ffffff" stroke="#991b1b" stroke-width="0.8"/>
+    <circle cx="0" cy="-0.4" r="0.9" fill="#ffffff" stroke="#991b1b" stroke-width="0.7"/>
+    <ellipse cx="0" cy="3.2" rx="3.5" ry="2.2" fill="#c7d2fe" stroke="#3730a3" stroke-width="0.8"/>
+  </g>
+  <g transform="translate(184.0,174.0) rotate(69.6) scale(0.56)">
+    <ellipse cx="0" cy="0" rx="5.5" ry="7.4" fill="#f8fafc" stroke="#1e293b" stroke-width="1.05"/>
+    <ellipse cx="0" cy="-2.2" rx="4.0" ry="3.2" fill="#fecaca" stroke="#991b1b" stroke-width="0.65"/>
+    <circle cx="-1.9" cy="-2.7" r="1.45" fill="#ffffff" stroke="#991b1b" stroke-width="0.8"/>
+    <circle cx="1.9" cy="-2.7" r="1.45" fill="#ffffff" stroke="#991b1b" stroke-width="0.8"/>
+    <circle cx="0" cy="-0.4" r="0.9" fill="#ffffff" stroke="#991b1b" stroke-width="0.7"/>
+    <ellipse cx="0" cy="3.2" rx="3.5" ry="2.2" fill="#c7d2fe" stroke="#3730a3" stroke-width="0.8"/>
+  </g>
+  <g transform="translate(206.0,192.0) rotate(47.5) scale(0.98)">
+    <ellipse cx="0" cy="0" rx="5.5" ry="7.4" fill="#f8fafc" stroke="#1e293b" stroke-width="1.05"/>
+    <ellipse cx="0" cy="-2.2" rx="4.0" ry="3.2" fill="#fecaca" stroke="#991b1b" stroke-width="0.65"/>
+    <circle cx="-1.9" cy="-2.7" r="1.45" fill="#ffffff" stroke="#991b1b" stroke-width="0.8"/>
+    <circle cx="1.9" cy="-2.7" r="1.45" fill="#ffffff" stroke="#991b1b" stroke-width="0.8"/>
+    <circle cx="0" cy="-0.4" r="0.9" fill="#ffffff" stroke="#991b1b" stroke-width="0.7"/>
+    <ellipse cx="0" cy="3.2" rx="3.5" ry="2.2" fill="#c7d2fe" stroke="#3730a3" stroke-width="0.8"/>
+  </g>
+  <g transform="translate(231.0,211.0) rotate(20.1) scale(0.68)">
+    <ellipse cx="0" cy="0" rx="5.5" ry="7.4" fill="#f8fafc" stroke="#1e293b" stroke-width="1.05"/>
+    <ellipse cx="0" cy="-2.2" rx="4.0" ry="3.2" fill="#fecaca" stroke="#991b1b" stroke-width="0.65"/>
+    <circle cx="-1.9" cy="-2.7" r="1.45" fill="#ffffff" stroke="#991b1b" stroke-width="0.8"/>
+    <circle cx="1.9" cy="-2.7" r="1.45" fill="#ffffff" stroke="#991b1b" stroke-width="0.8"/>
+    <circle cx="0" cy="-0.4" r="0.9" fill="#ffffff" stroke="#991b1b" stroke-width="0.7"/>
+    <ellipse cx="0" cy="3.2" rx="3.5" ry="2.2" fill="#c7d2fe" stroke="#3730a3" stroke-width="0.8"/>
+  </g>
+  <g transform="translate(258.0,212.0) rotate(-3.6) scale(1.12)">
+    <ellipse cx="0" cy="0" rx="5.5" ry="7.4" fill="#f8fafc" stroke="#1e293b" stroke-width="1.05"/>
+    <ellipse cx="0" cy="-2.2" rx="4.0" ry="3.2" fill="#fecaca" stroke="#991b1b" stroke-width="0.65"/>
+    <circle cx="-1.9" cy="-2.7" r="1.45" fill="#ffffff" stroke="#991b1b" stroke-width="0.8"/>
+    <circle cx="1.9" cy="-2.7" r="1.45" fill="#ffffff" stroke="#991b1b" stroke-width="0.8"/>
+    <circle cx="0" cy="-0.4" r="0.9" fill="#ffffff" stroke="#991b1b" stroke-width="0.7"/>
+    <ellipse cx="0" cy="3.2" rx="3.5" ry="2.2" fill="#c7d2fe" stroke="#3730a3" stroke-width="0.8"/>
+  </g>
+  <g transform="translate(282.0,206.0) rotate(-25.8) scale(0.68)">
+    <ellipse cx="0" cy="0" rx="5.5" ry="7.4" fill="#f8fafc" stroke="#1e293b" stroke-width="1.05"/>
+    <ellipse cx="0" cy="-2.2" rx="4.0" ry="3.2" fill="#fecaca" stroke="#991b1b" stroke-width="0.65"/>
+    <circle cx="-1.9" cy="-2.7" r="1.45" fill="#ffffff" stroke="#991b1b" stroke-width="0.8"/>
+    <circle cx="1.9" cy="-2.7" r="1.45" fill="#ffffff" stroke="#991b1b" stroke-width="0.8"/>
+    <circle cx="0" cy="-0.4" r="0.9" fill="#ffffff" stroke="#991b1b" stroke-width="0.7"/>
+    <ellipse cx="0" cy="3.2" rx="3.5" ry="2.2" fill="#c7d2fe" stroke="#3730a3" stroke-width="0.8"/>
+  </g>
+  <g transform="translate(306.0,182.0) rotate(-56.8) scale(0.96)">
+    <ellipse cx="0" cy="0" rx="5.5" ry="7.4" fill="#f8fafc" stroke="#1e293b" stroke-width="1.05"/>
+    <ellipse cx="0" cy="-2.2" rx="4.0" ry="3.2" fill="#fecaca" stroke="#991b1b" stroke-width="0.65"/>
+    <circle cx="-1.9" cy="-2.7" r="1.45" fill="#ffffff" stroke="#991b1b" stroke-width="0.8"/>
+    <circle cx="1.9" cy="-2.7" r="1.45" fill="#ffffff" stroke="#991b1b" stroke-width="0.8"/>
+    <circle cx="0" cy="-0.4" r="0.9" fill="#ffffff" stroke="#991b1b" stroke-width="0.7"/>
+    <ellipse cx="0" cy="3.2" rx="3.5" ry="2.2" fill="#c7d2fe" stroke="#3730a3" stroke-width="0.8"/>
+  </g>
+  <g transform="translate(316.0,144.0) rotate(266.3) scale(1.02)">
+    <ellipse cx="0" cy="0" rx="5.5" ry="7.4" fill="#f8fafc" stroke="#1e293b" stroke-width="1.05"/>
+    <ellipse cx="0" cy="-2.2" rx="4.0" ry="3.2" fill="#fecaca" stroke="#991b1b" stroke-width="0.65"/>
+    <circle cx="-1.9" cy="-2.7" r="1.45" fill="#ffffff" stroke="#991b1b" stroke-width="0.8"/>
+    <circle cx="1.9" cy="-2.7" r="1.45" fill="#ffffff" stroke="#991b1b" stroke-width="0.8"/>
+    <circle cx="0" cy="-0.4" r="0.9" fill="#ffffff" stroke="#991b1b" stroke-width="0.7"/>
+    <ellipse cx="0" cy="3.2" rx="3.5" ry="2.2" fill="#c7d2fe" stroke="#3730a3" stroke-width="0.8"/>
+  </g>
+  <g transform="translate(316.0,108.0) rotate(237.2) scale(0.68)">
+    <ellipse cx="0" cy="0" rx="5.5" ry="7.4" fill="#f8fafc" stroke="#1e293b" stroke-width="1.05"/>
+    <ellipse cx="0" cy="-2.2" rx="4.0" ry="3.2" fill="#fecaca" stroke="#991b1b" stroke-width="0.65"/>
+    <circle cx="-1.9" cy="-2.7" r="1.45" fill="#ffffff" stroke="#991b1b" stroke-width="0.8"/>
+    <circle cx="1.9" cy="-2.7" r="1.45" fill="#ffffff" stroke="#991b1b" stroke-width="0.8"/>
+    <circle cx="0" cy="-0.4" r="0.9" fill="#ffffff" stroke="#991b1b" stroke-width="0.7"/>
+    <ellipse cx="0" cy="3.2" rx="3.5" ry="2.2" fill="#c7d2fe" stroke="#3730a3" stroke-width="0.8"/>
+  </g>
+  <g transform="translate(288.0,72.0) rotate(204.1) scale(0.78)">
+    <ellipse cx="0" cy="0" rx="5.5" ry="7.4" fill="#f8fafc" stroke="#1e293b" stroke-width="1.05"/>
+    <ellipse cx="0" cy="-2.2" rx="4.0" ry="3.2" fill="#fecaca" stroke="#991b1b" stroke-width="0.65"/>
+    <circle cx="-1.9" cy="-2.7" r="1.45" fill="#ffffff" stroke="#991b1b" stroke-width="0.8"/>
+    <circle cx="1.9" cy="-2.7" r="1.45" fill="#ffffff" stroke="#991b1b" stroke-width="0.8"/>
+    <circle cx="0" cy="-0.4" r="0.9" fill="#ffffff" stroke="#991b1b" stroke-width="0.7"/>
+    <ellipse cx="0" cy="3.2" rx="3.5" ry="2.2" fill="#c7d2fe" stroke="#3730a3" stroke-width="0.8"/>
+  </g>
+
+  <!-- Sunken stomata flush inside deepest sheltered grooves -->
+  <ellipse cx="203.5" cy="206.1" rx="2.4" ry="1.4" transform="rotate(49.6 203.5 206.1)" fill="#0f172a"/>
+  <ellipse cx="320.3" cy="114.9" rx="2.4" ry="1.4" transform="rotate(212.8 320.3 114.9)" fill="#0f172a"/>
+  <ellipse cx="235.0" cy="210.1" rx="2.4" ry="1.4" transform="rotate(18.6 235.0 210.1)" fill="#0f172a"/>
+  <ellipse cx="278.4" cy="206.9" rx="2.4" ry="1.4" transform="rotate(-9.3 278.4 206.9)" fill="#0f172a"/>
+  <ellipse cx="297.9" cy="195.1" rx="2.4" ry="1.4" transform="rotate(-29.5 297.9 195.1)" fill="#0f172a"/>
+  <ellipse cx="187.7" cy="132.6" rx="2.4" ry="1.4" transform="rotate(116.4 187.7 132.6)" fill="#0f172a"/>
+  <ellipse cx="313.0" cy="172.3" rx="2.4" ry="1.4" transform="rotate(-83.6 313.0 172.3)" fill="#0f172a"/>
+  <ellipse cx="217.9" cy="195.9" rx="2.4" ry="1.4" transform="rotate(-54.1 217.9 195.9)" fill="#0f172a"/>
+
+  <!-- Left annotations -->
+  <!-- Thick waxy cuticle on outer surface -->
+  <line x1="164" y1="120" x2="140" y2="90" stroke="#231f20" stroke-width="1.1"/>
+  <circle cx="164" cy="120" r="2.3" fill="#231f20"/>
+  <text x="134" y="80" font-size="10" font-weight="700" text-anchor="end" fill="#000000">Thick waxy cuticle</text>
+  <text x="134" y="92" font-size="9.5" text-anchor="end" fill="#000000">waterproof outer layer</text>
+  <text x="134" y="104" font-size="9.5" text-anchor="end" fill="#000000">reduces evaporation</text>
+
+  <!-- Vascular bundle (pointing clearly to xylem + phloem of 9 o'clock bundle) -->
+  <line x1="191" y1="146" x2="140" y2="148" stroke="#231f20" stroke-width="1.1"/>
+  <circle cx="191" cy="146" r="2.3" fill="#231f20"/>
+  <text x="134" y="143" font-size="10" font-weight="700" text-anchor="end" fill="#000000">Vascular bundle</text>
+  <text x="134" y="155" font-size="9.5" text-anchor="end" fill="#000000">xylem (red) &amp; phloem (blue)</text>
+  <text x="134" y="167" font-size="9.5" text-anchor="end" fill="#000000">inside bundle sheath</text>
+
+  <!-- Sunken stomata bottom-left -->
+  <line x1="202.9" y1="206.7" x2="140" y2="216" stroke="#231f20" stroke-width="1.1"/>
+  <circle cx="202.9" cy="206.7" r="2.3" fill="#231f20"/>
+  <text x="134" y="210" font-size="10" font-weight="700" text-anchor="end" fill="#000000">Sunken stomata</text>
+  <text x="134" y="222" font-size="9.5" text-anchor="end" fill="#000000">in deep sheltered grooves</text>
+  <text x="134" y="234" font-size="9.5" text-anchor="end" fill="#000000">reduce water loss in wind</text>
+
+  <!-- Right annotations -->
+  <!-- Trapped moist air inside rolled chamber -->
+  <line x1="259" y1="68" x2="372" y2="64" stroke="#231f20" stroke-width="1.1"/>
+  <circle cx="259" cy="68" r="2.3" fill="#231f20"/>
+  <text x="378" y="62" font-size="10" font-weight="700" text-anchor="start" fill="#000000">Rolled leaf traps moist air</text>
+  <text x="378" y="74" font-size="9.5" text-anchor="start" fill="#000000">maintains high humidity inside;</text>
+  <text x="378" y="86" font-size="9.5" text-anchor="start" fill="#000000">lowers diffusion gradient</text>
+
+  <!-- Tapered fine hair extrusions -->
+  <line x1="274.2" y1="155.5" x2="372" y2="142" stroke="#231f20" stroke-width="1.1"/>
+  <circle cx="274.2" cy="155.5" r="2.3" fill="#231f20"/>
+  <text x="378" y="136" font-size="10" font-weight="700" text-anchor="start" fill="#000000">Fine hairs</text>
+  <text x="378" y="148" font-size="9.5" text-anchor="start" fill="#000000">tapered epidermal outgrowths</text>
+  <text x="378" y="160" font-size="9.5" text-anchor="start" fill="#000000">trap water vapour around stomata</text>
+
+  <!-- Sunken grooves bottom-right -->
+  <line x1="298.3" y1="195.8" x2="372" y2="208" stroke="#231f20" stroke-width="1.1"/>
+  <circle cx="298.3" cy="195.8" r="2.3" fill="#231f20"/>
+  <text x="378" y="204" font-size="10" font-weight="700" text-anchor="start" fill="#000000">Sunken grooves</text>
+  <text x="378" y="216" font-size="9.5" text-anchor="start" fill="#000000">hinge cells curl leaf tightly</text>
+  <text x="378" y="228" font-size="9.5" text-anchor="start" fill="#000000">in dry, windy conditions</text>
+
+  <text x="300" y="270" font-size="9.8" font-weight="600" text-anchor="middle" fill="#000000">Rolled shape, sunken stomata, and hairs reduce transpiration without blocking all gas exchange</text>
+</svg>

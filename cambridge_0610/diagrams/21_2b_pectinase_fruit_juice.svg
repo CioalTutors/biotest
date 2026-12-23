@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 230" width="540" height="230" font-family="'Segoe UI', Arial, sans-serif">
+  <rect width="540" height="230" fill="#ffffff"/>
+  <text x="270" y="19" text-anchor="middle" font-size="13" font-weight="700" fill="#000000">Use of Pectinase in Fruit Juice Production</text>
+
+  <!-- Left: Control (without pectinase) -->
+  <text x="135" y="42" text-anchor="middle" font-size="11" font-weight="700" fill="#000000">A. Crushed Fruit + Water (Control)</text>
+  <!-- Funnel -->
+  <polygon points="88,54 182,54 143,102 143,122 127,122 127,102" fill="#f8fafc" stroke="#000000" stroke-width="1.3"/>
+  <!-- Pulp inside funnel -->
+  <polygon points="96,58 174,58 142,96 128,96" fill="#fde68a" stroke="#b45309" stroke-width="0.9"/>
+  <text x="135" y="74" text-anchor="middle" font-size="8.6" font-weight="600" fill="#000000">Intact pectin</text>
+  <text x="135" y="84" text-anchor="middle" font-size="8.4" fill="#000000">traps juice</text>
+  <!-- Slow drop -->
+  <circle cx="135" cy="130" r="2.2" fill="#ca8a04"/>
+  <!-- Measuring cylinder -->
+  <rect x="112" y="138" width="46" height="54" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+  <rect x="113" y="176" width="44" height="15" fill="#fef08a" opacity="0.85"/>
+  <text x="198" y="168" font-size="9" font-weight="700" fill="#000000">Low volume</text>
+  <text x="198" y="180" font-size="8.8" fill="#000000">cloudy juice</text>
+  <text x="135" y="210" text-anchor="middle" font-size="9.2" fill="#000000">Cell walls stay intact; pulp clogs filter</text>
+
+  <line x1="270" y1="36" x2="270" y2="218" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4,3"/>
+
+  <!-- Right: + Pectinase -->
+  <text x="405" y="42" text-anchor="middle" font-size="11" font-weight="700" fill="#000000">B. Crushed Fruit + Pectinase</text>
+  <polygon points="358,54 452,54 413,102 413,122 397,122 397,102" fill="#f8fafc" stroke="#000000" stroke-width="1.3"/>
+  <polygon points="366,58 444,58 412,96 398,96" fill="#fef3c7" stroke="#ca8a04" stroke-width="0.9"/>
+  <text x="405" y="70" text-anchor="middle" font-size="8.2" font-weight="700" fill="#000000">Pectinase</text>
+  <text x="405" y="80" text-anchor="middle" font-size="8.0" fill="#000000">digests pectin</text>
+  <circle cx="405" cy="127" r="2.2" fill="#ca8a04"/>
+  <circle cx="405" cy="134" r="2.2" fill="#ca8a04"/>
+  <rect x="382" y="138" width="46" height="54" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+  <rect x="383" y="148" width="44" height="43" fill="#fde047" opacity="0.75"/>
+  <text x="468" y="164" font-size="9" font-weight="700" fill="#000000">High yield</text>
+  <text x="468" y="176" font-size="8.8" fill="#000000">clear juice</text>
+  <text x="405" y="210" text-anchor="middle" font-size="9.2" fill="#000000">More juice released; breaks down cloudiness</text>
+</svg>

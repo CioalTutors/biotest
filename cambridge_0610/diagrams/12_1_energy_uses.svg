@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="600" height="276" viewBox="0 0 600 276">
+<text x="300.0" y="19" text-anchor="middle" font-size="11.6" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Uses of Energy Released by Respiration in Living Organisms</text>
+<g transform="translate(244, 114)">
+<rect x="0" y="0" width="112" height="64" rx="32" fill="#f3c499" stroke="#231f20" stroke-width="1.35" />
+<rect x="5" y="5" width="102" height="54" rx="27" fill="#fbe8d3" stroke="#8c4f21" stroke-width="0.9" />
+<path d="M 15 32 C 15 16 26 11 33 11 C 37 11 38 14 38 22 L 38 28 L 46 28 L 46 14 C 46 11 54 11 56 11 C 59 11 60 14 60 22 L 60 28 L 69 28 L 69 14 C 69 11 77 11 80 11 C 87 11 97 16 97 32 C 97 48 87 53 80 53 C 77 53 76 50 76 42 L 76 36 L 67 36 L 67 50 C 67 53 59 53 56 53 C 54 53 53 50 53 42 L 53 36 L 43 36 L 43 50 C 43 53 36 53 33 53 C 26 53 15 48 15 32 Z" fill="#fef3c7" stroke="#7d3f14" stroke-width="1.0" stroke-linejoin="round" />
+</g>
+<text x="300" y="190" text-anchor="middle" font-size="8.6" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Respiration releases energy</text>
+<line x1="252.0" y1="120.0" x2="179.5" y2="73.5" stroke="#0f766e" stroke-width="1.7" stroke-linecap="round" /><polygon points="174.0,70.0 181.4,70.6 177.6,76.5" fill="#0f766e" />
+<text x="168" y="63" text-anchor="end" font-size="9.2" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">1. Muscle contraction</text>
+<text x="168" y="74" text-anchor="end" font-size="8.0" fill="#000000" font-family="Segoe UI, Arial, sans-serif">movement &amp; breathing</text>
+<line x1="240.0" y1="146.0" x2="158.4" y2="134.9" stroke="#0f766e" stroke-width="1.7" stroke-linecap="round" /><polygon points="152.0,134.0 158.9,131.4 158.0,138.3" fill="#0f766e" />
+<text x="146" y="131" text-anchor="end" font-size="9.2" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">2. Protein synthesis</text>
+<text x="146" y="142" text-anchor="end" font-size="8.0" fill="#000000" font-family="Segoe UI, Arial, sans-serif">joining amino acids</text>
+<line x1="252.0" y1="172.0" x2="179.8" y2="209.0" stroke="#0f766e" stroke-width="1.7" stroke-linecap="round" /><polygon points="174.0,212.0 178.2,205.9 181.4,212.1" fill="#0f766e" />
+<text x="168" y="211" text-anchor="end" font-size="9.2" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">3. Cell division</text>
+<text x="168" y="222" text-anchor="end" font-size="8.0" fill="#000000" font-family="Segoe UI, Arial, sans-serif">mitosis &amp; meiosis</text>
+<line x1="300.0" y1="110.0" x2="300.0" y2="62.5" stroke="#0f766e" stroke-width="1.7" stroke-linecap="round" /><polygon points="300.0,56.0 303.5,62.5 296.5,62.5" fill="#0f766e" />
+<text x="300" y="42" text-anchor="middle" font-size="9.2" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">4. Active transport</text>
+<text x="300" y="53" text-anchor="middle" font-size="8.0" fill="#000000" font-family="Segoe UI, Arial, sans-serif">pumping ions against gradient</text>
+<line x1="348.0" y1="120.0" x2="420.5" y2="73.5" stroke="#0f766e" stroke-width="1.7" stroke-linecap="round" /><polygon points="426.0,70.0 422.4,76.5 418.6,70.6" fill="#0f766e" />
+<text x="432" y="63" text-anchor="start" font-size="9.2" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">5. Growth</text>
+<text x="432" y="74" text-anchor="start" font-size="8.0" fill="#000000" font-family="Segoe UI, Arial, sans-serif">building new cells &amp; tissues</text>
+<line x1="360.0" y1="146.0" x2="441.6" y2="134.9" stroke="#0f766e" stroke-width="1.7" stroke-linecap="round" /><polygon points="448.0,134.0 442.0,138.3 441.1,131.4" fill="#0f766e" />
+<text x="454" y="131" text-anchor="start" font-size="9.2" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">6. Passage of nerve impulses</text>
+<text x="454" y="142" text-anchor="start" font-size="8.0" fill="#000000" font-family="Segoe UI, Arial, sans-serif">neurone signalling</text>
+<line x1="348.0" y1="172.0" x2="420.2" y2="209.0" stroke="#0f766e" stroke-width="1.7" stroke-linecap="round" /><polygon points="426.0,212.0 418.6,212.1 421.8,205.9" fill="#0f766e" />
+<text x="432" y="211" text-anchor="start" font-size="9.2" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">7. Constant body temperature</text>
+<text x="432" y="222" text-anchor="start" font-size="8.0" fill="#000000" font-family="Segoe UI, Arial, sans-serif">heat energy in mammals &amp; birds</text>
+</svg>

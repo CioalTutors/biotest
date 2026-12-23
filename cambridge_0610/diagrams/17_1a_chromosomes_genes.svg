@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 6 196 176" width="345" height="310"><style>text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #000000; }</style><g transform="translate(-46.0, 36.0) scale(0.92)"><path d="M185.32 25.90C178.95 13.75 162.95 12.00 154.47 12.00C146.00 12.00 138.54 14.37 132.44 14.37C126.34 14.37 117.53 12.00 110.41 14.04C103.29 16.07 94.14 28.95 88.72 31.33C83.29 33.70 71.09 51.33 71.09 65.91C71.09 80.49 86.34 100.16 108.38 100.16C130.41 100.16 158.20 78.12 168.37 59.81C178.54 41.50 192.78 40.14 185.32 25.90 Z" fill="#fefce8" stroke="none" /><path d="M155.83 34.72C150.81 28.60 129.05 28.95 123.29 31.33C117.53 33.70 87.26 50.65 95.50 68.96C101.60 82.53 124.16 80.15 129.73 76.76C137.53 72.01 166.68 47.94 155.83 34.72 Z" fill="#e0e7ff" stroke="none" /><path d="M185.32 25.90C178.95 13.75 162.95 12.00 154.47 12.00C146.00 12.00 138.54 14.37 132.44 14.37C126.34 14.37 117.53 12.00 110.41 14.04C103.29 16.07 94.14 28.95 88.72 31.33C83.29 33.70 71.09 51.33 71.09 65.91C71.09 80.49 86.34 100.16 108.38 100.16C130.41 100.16 158.20 78.12 168.37 59.81C178.54 41.50 192.78 40.14 185.32 25.90M155.83 34.72C150.81 28.60 129.05 28.95 123.29 31.33C117.53 33.70 87.26 50.65 95.50 68.96C101.60 82.53 124.16 80.15 129.73 76.76C137.53 72.01 166.68 47.94 155.83 34.72" fill="none" stroke="#231f20" stroke-width="0.95" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M104.99 52.01C104.99 52.01 116.85 46.92 124.65 46.58C132.44 46.25 147.36 41.16 147.36 41.16M107.36 59.81C107.36 59.81 121.93 52.69 127.70 52.69C133.46 52.69 143.29 51.33 147.36 48.62" fill="none" stroke="#3730a3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="124.5" y="43.5" width="7.5" height="4.4" rx="1.0" fill="#fb7185" stroke="#231f20" stroke-width="0.5" /><rect x="126.5" y="50.0" width="7.5" height="4.4" rx="1.0" fill="#fb7185" stroke="#231f20" stroke-width="0.5" /></g><g fill="none">
+    <polyline points="56,74 36,36 32,36" stroke="#231f20" stroke-width="0.7" />
+    <polyline points="71,76 92,36 96,36" stroke="#231f20" stroke-width="0.7" />
+    <polyline points="62,88 38,144 34,144" stroke="#231f20" stroke-width="0.7" />
+    <polyline points="82,114 96,144 100,144" stroke="#231f20" stroke-width="0.7" />
+  </g>
+  <text x="30" y="35" font-size="6.9" font-weight="700" fill="#000000" text-anchor="end">Nucleus</text>
+  <text x="98" y="35" font-size="6.9" font-weight="700" fill="#000000">Gene</text>
+  <text x="98" y="42" font-size="6.0" fill="#000000">(codes for a protein)</text>
+  <text x="36" y="153" font-size="6.9" font-weight="700" fill="#000000" text-anchor="middle">Chromosomes</text>
+  <text x="36" y="160" font-size="5.9" fill="#000000" text-anchor="middle">(long DNA molecules)</text>
+  <text x="108" y="153" font-size="6.9" font-weight="700" fill="#000000" text-anchor="middle">Cytoplasm</text>
+  <text x="79" y="176" font-size="6.5" fill="#000000" text-anchor="middle">Chromosomes contain DNA carrying genes</text>
+
+  
+  <text x="96" y="18" font-size="9.5" font-weight="700" text-anchor="middle" fill="#000000">Nucleus, Chromosomes &amp; Gene</text></svg>

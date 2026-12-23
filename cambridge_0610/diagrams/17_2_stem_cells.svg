@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 165" width="560" height="185">
+<style>text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #000000; }</style>
+
+<text x="250" y="16" font-size="11.5" font-weight="700" text-anchor="middle" fill="#000000">Stem Cells: Unspecialised Cells Dividing by Mitosis</text>
+
+
+<g transform="translate(88,88)">
+  <circle cx="0" cy="0" r="28" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" />
+  <circle cx="0" cy="0" r="10" fill="#93c5fd" stroke="#1e40af" stroke-width="1.2" />
+</g>
+<text x="88" y="48" font-size="9.5" font-weight="700" text-anchor="middle" fill="#000000">Stem cell</text>
+<text x="88" y="128" font-size="8" text-anchor="middle" fill="#000000">(unspecialised; divides</text>
+<text x="88" y="138" font-size="8" text-anchor="middle" fill="#000000">by mitosis)</text>
+
+
+<line x1="122" y1="88" x2="178" y2="88" stroke="#000" stroke-width="1.4" />
+<text x="150" y="81" font-size="8.2" font-weight="700" text-anchor="middle" fill="#000000">Mitosis</text>
+
+<line x1="178" y1="48" x2="178" y2="108" stroke="#000" stroke-width="1.3" />
+<line x1="178" y1="48" x2="218" y2="48" stroke="#000" stroke-width="1.3" /><polygon points="216,44 224,48 216,52" fill="#000" />
+<line x1="178" y1="108" x2="218" y2="108" stroke="#000" stroke-width="1.3" /><polygon points="216,104 224,108 216,112" fill="#000" />
+
+
+<g transform="translate(254,48)">
+  <circle cx="0" cy="0" r="18" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6" />
+  <circle cx="0" cy="0" r="6" fill="#93c5fd" stroke="#1e40af" stroke-width="1" />
+</g>
+<text x="282" y="45" font-size="8.8" font-weight="700" fill="#000000">More unspecialised stem cells</text>
+<text x="282" y="55" font-size="7.8" fill="#000000">(self-renewal &amp; tissue repair)</text>
+
+
+<text x="290" y="86" font-size="8.5" font-weight="700" fill="#000000">Daughter cells become specialised:</text>
+
+
+<g transform="translate(250,115)">
+  <ellipse cx="0" cy="0" rx="14" ry="9" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.4" />
+  <ellipse cx="0" cy="0" rx="7" ry="4" fill="#ef4444" fill-opacity="0.35" />
+</g>
+<text x="250" y="138" font-size="7.8" font-weight="700" text-anchor="middle" fill="#000000">Red blood cell</text>
+<text x="250" y="148" font-size="7" text-anchor="middle" fill="#000000">(carries O₂)</text>
+
+
+<g transform="translate(345,115)">
+  <path d="M-22,0 Q0,-10 22,0 Q0,10 -22,0 Z" fill="#fecaca" stroke="#991b1b" stroke-width="1.3" />
+  <ellipse cx="0" cy="0" rx="5" ry="2.5" fill="#7e22ce" />
+</g>
+<text x="345" y="138" font-size="7.8" font-weight="700" text-anchor="middle" fill="#000000">Muscle cell</text>
+<text x="345" y="148" font-size="7" text-anchor="middle" fill="#000000">(contracts)</text>
+
+
+<g transform="translate(442,115)">
+  <circle cx="-12" cy="0" r="8" fill="#fef08a" stroke="#ca8a04" stroke-width="1.3" />
+  <circle cx="-12" cy="0" r="3" fill="#7e22ce" />
+  <line x1="-4" y1="0" x2="22" y2="0" stroke="#ca8a04" stroke-width="2.2" />
+  <line x1="-18" y1="-6" x2="-24" y2="-11" stroke="#ca8a04" stroke-width="1" />
+  <line x1="-18" y1="6" x2="-24" y2="11" stroke="#ca8a04" stroke-width="1" />
+</g>
+<text x="442" y="138" font-size="7.8" font-weight="700" text-anchor="middle" fill="#000000">Neurone</text>
+<text x="442" y="148" font-size="7" text-anchor="middle" fill="#000000">(conducts impulses)</text>
+
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 236" width="580" height="236" font-family="'Segoe UI', Arial, sans-serif">
+  <rect width="580" height="236" fill="#ffffff"/>
+  <text x="290" y="19" text-anchor="middle" font-size="13" font-weight="700" fill="#000000">Biological Washing Powders: Enzyme Action &amp; Temperature Effect</text>
+
+  <!-- Left: Enzyme targets on fabric stains -->
+  <text x="130" y="42" text-anchor="middle" font-size="10.8" font-weight="700" fill="#000000">Enzymes Digest Insoluble Stains</text>
+
+  <rect x="22" y="54" width="216" height="44" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="130" y="71" text-anchor="middle" font-size="9.8" font-weight="700" fill="#000000">Protease (breaks down proteins)</text>
+  <text x="130" y="86" text-anchor="middle" font-size="9" fill="#000000">Blood / egg stains → soluble amino acids</text>
+
+  <rect x="22" y="108" width="216" height="44" rx="6" fill="#fefce8" stroke="#ca8a04" stroke-width="1.2"/>
+  <text x="130" y="125" text-anchor="middle" font-size="9.8" font-weight="700" fill="#000000">Lipase (breaks down fats &amp; oils)</text>
+  <text x="130" y="140" text-anchor="middle" font-size="9" fill="#000000">Grease / oil stains → soluble fatty acids + glycerol</text>
+
+  <rect x="22" y="162" width="216" height="44" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.2"/>
+  <text x="130" y="179" text-anchor="middle" font-size="9.8" font-weight="700" fill="#000000">Amylase (optional in powders)</text>
+  <text x="130" y="194" text-anchor="middle" font-size="9" fill="#000000">Starch food stains → soluble maltose sugars</text>
+
+  <!-- Right: Authentic 0610_s20_qp_41 Fig. 2.1 comparison graph -->
+  <text x="415" y="40" text-anchor="middle" font-size="10.8" font-weight="700" fill="#000000">Stain Removal vs Wash Temperature</text>
+
+  <!-- Axes -->
+  <line x1="305" y1="184" x2="305" y2="54" stroke="#000000" stroke-width="1.6"/>
+  <polygon points="305.0,48.0 307.9,54.5 302.1,54.5" fill="#000000"/>
+  <line x1="305" y1="184" x2="540" y2="184" stroke="#000000" stroke-width="1.6"/>
+  <polygon points="546.0,184.0 539.5,186.9 539.5,181.1" fill="#000000"/>
+
+  <text x="268" y="118" text-anchor="middle" font-size="9.2" font-weight="700" fill="#000000" transform="rotate(-90 268 118)">% light reflected (cleaner)</text>
+  <text x="422" y="218" text-anchor="middle" font-size="9.5" font-weight="700" fill="#000000">Wash temperature (°C)</text>
+
+  <!-- X ticks -->
+  <text x="305" y="198" text-anchor="middle" font-size="8.6" fill="#000000">10</text>
+  <text x="349" y="198" text-anchor="middle" font-size="8.6" fill="#000000">20</text>
+  <text x="393" y="198" text-anchor="middle" font-size="8.6" fill="#000000">30</text>
+  <text x="437" y="198" text-anchor="middle" font-size="8.6" fill="#000000">40</text>
+  <text x="481" y="198" text-anchor="middle" font-size="8.6" fill="#000000">50</text>
+  <text x="525" y="198" text-anchor="middle" font-size="8.6" fill="#000000">60</text>
+
+  <!-- Y ticks -->
+  <text x="299" y="178" text-anchor="end" font-size="8.4" fill="#000000">40</text>
+  <text x="299" y="144" text-anchor="end" font-size="8.4" fill="#000000">60</text>
+  <text x="299" y="110" text-anchor="end" font-size="8.4" fill="#000000">80</text>
+  <text x="299" y="75" text-anchor="end" font-size="8.4" fill="#000000">100</text>
+
+  <!-- Curves -->
+  <polyline points="305.0,127.2 349.0,110.0 393.0,72.2 437.0,72.2 459.0,141.0 481.0,123.8 525.0,80.8" fill="none" stroke="#16a34a" stroke-width="2.4"/>
+  <polyline points="305.0,175.4 349.0,168.5 393.0,154.8 437.0,134.1 481.0,106.6 525.0,72.2" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-dasharray="5,3"/>
+
+  <text x="415" y="61" text-anchor="middle" font-size="8.6" font-weight="700" fill="#000000">Biological (best at 30–40 °C)</text>
+  <text x="478" y="164" font-size="8.3" fill="#000000">Enzymes</text>
+  <text x="478" y="174" font-size="8.3" fill="#000000">denature &gt;45 °C</text>
+  <text x="402" y="173" text-anchor="middle" font-size="8.4" font-weight="600" fill="#000000">Non-biological</text>
+</svg>

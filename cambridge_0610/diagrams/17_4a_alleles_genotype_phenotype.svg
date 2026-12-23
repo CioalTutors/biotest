@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 10 245 130" width="560" height="297"><style>text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #000000; }</style><rect x="22" y="29" width="7" height="32" rx="3.5" fill="#e2e8f0" stroke="#231f20" stroke-width="0.8" />
+  <rect x="22" y="40" width="7" height="7" fill="#b45309" stroke="#231f20" stroke-width="0.6" />
+  <rect x="33" y="29" width="7" height="32" rx="3.5" fill="#e2e8f0" stroke="#231f20" stroke-width="0.8" />
+  <rect x="33" y="40" width="7" height="7" fill="#b45309" stroke="#231f20" stroke-width="0.6" />
+  <text x="15" y="46" font-size="7.0" font-weight="700" fill="#000000" text-anchor="end">B</text>
+  <text x="47" y="46" font-size="7.0" font-weight="700" fill="#000000">B</text>
+  <text x="62" y="41" font-size="7.1" font-weight="700" fill="#000000">Homozygous dominant (BB)</text>
+  <text x="62" y="50" font-size="6.4" fill="#000000">Brown fur phenotype (pure-breeding)</text>
+
+  
+  <rect x="22" y="67" width="7" height="32" rx="3.5" fill="#e2e8f0" stroke="#231f20" stroke-width="0.8" />
+  <rect x="22" y="78" width="7" height="7" fill="#b45309" stroke="#231f20" stroke-width="0.6" />
+  <rect x="33" y="67" width="7" height="32" rx="3.5" fill="#e2e8f0" stroke="#231f20" stroke-width="0.8" />
+  <rect x="33" y="78" width="7" height="7" fill="#ffffff" stroke="#231f20" stroke-width="0.6" />
+  <text x="15" y="84" font-size="7.0" font-weight="700" fill="#000000" text-anchor="end">B</text>
+  <text x="47" y="84" font-size="7.0" font-weight="700" fill="#000000">b</text>
+  <text x="62" y="79" font-size="7.1" font-weight="700" fill="#000000">Heterozygous (Bb)</text>
+  <text x="62" y="88" font-size="6.4" fill="#000000">Brown fur phenotype (not pure-breeding)</text>
+
+  
+  <rect x="22" y="105" width="7" height="32" rx="3.5" fill="#e2e8f0" stroke="#231f20" stroke-width="0.8" />
+  <rect x="22" y="116" width="7" height="7" fill="#ffffff" stroke="#231f20" stroke-width="0.6" />
+  <rect x="33" y="105" width="7" height="32" rx="3.5" fill="#e2e8f0" stroke="#231f20" stroke-width="0.8" />
+  <rect x="33" y="116" width="7" height="7" fill="#ffffff" stroke="#231f20" stroke-width="0.6" />
+  <text x="15" y="122" font-size="7.0" font-weight="700" fill="#000000" text-anchor="end">b</text>
+  <text x="47" y="122" font-size="7.0" font-weight="700" fill="#000000">b</text>
+  <text x="62" y="117" font-size="7.1" font-weight="700" fill="#000000">Homozygous recessive (bb)</text>
+  <text x="62" y="126" font-size="6.4" fill="#000000">White fur phenotype (pure-breeding)</text>
+
+  
+  <text x="126" y="20" font-size="10" font-weight="700" text-anchor="middle" fill="#000000">Alleles, Genotype, Phenotype &amp; Dominance</text></svg>

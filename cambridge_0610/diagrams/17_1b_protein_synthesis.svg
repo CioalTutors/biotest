@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 186" width="560" height="208">
+<style>text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #000000; }</style>
+
+<text x="250" y="16" font-size="11.5" font-weight="700" text-anchor="middle" fill="#000000">Protein Synthesis: From Gene in Nucleus to Protein at Ribosome</text>
+
+
+<rect x="8" y="32" width="188" height="140" rx="14" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8" />
+<rect x="193" y="92" width="6" height="26" fill="#ffffff" />
+<text x="102" y="46" font-size="9.5" font-weight="700" text-anchor="middle" fill="#000000">Nucleus</text>
+
+
+<line x1="24" y1="68" x2="174" y2="68" stroke="#1e3a8a" stroke-width="2.2" stroke-linecap="round" />
+<line x1="24" y1="84" x2="174" y2="84" stroke="#1e3a8a" stroke-width="2.2" stroke-linecap="round" />
+<text x="36" y="79" font-size="7.5" font-weight="700" fill="#000000">T</text>
+<text x="58" y="79" font-size="7.5" font-weight="700" fill="#000000">A</text>
+<text x="80" y="79" font-size="7.5" font-weight="700" fill="#000000">C</text>
+<text x="102" y="79" font-size="7.5" font-weight="700" fill="#000000">G</text>
+<text x="124" y="79" font-size="7.5" font-weight="700" fill="#000000">G</text>
+<text x="146" y="79" font-size="7.5" font-weight="700" fill="#000000">A</text>
+<text x="99" y="59" font-size="8" font-weight="700" text-anchor="middle" fill="#000000">Gene on DNA (remains in nucleus)</text>
+
+
+<path d="M28,105 L182,105 L240,105 L466,105" fill="none" stroke="#ea580c" stroke-width="2.2" stroke-linecap="round" />
+<polygon points="222,100 230,105 222,110" fill="#ea580c" />
+<text x="36" y="99" font-size="7.5" font-weight="700" fill="#000000">A</text>
+<text x="58" y="99" font-size="7.5" font-weight="700" fill="#000000">U</text>
+<text x="80" y="99" font-size="7.5" font-weight="700" fill="#000000">G</text>
+<text x="102" y="99" font-size="7.5" font-weight="700" fill="#000000">C</text>
+<text x="124" y="99" font-size="7.5" font-weight="700" fill="#000000">C</text>
+<text x="146" y="99" font-size="7.5" font-weight="700" fill="#000000">U</text>
+<text x="99" y="122" font-size="8.2" font-weight="700" text-anchor="middle" fill="#000000">mRNA copy made in nucleus</text>
+<text x="99" y="132" font-size="7.5" text-anchor="middle" fill="#000000">base sequence copies gene</text>
+
+
+<polyline points="196,116 176,146 168,146" fill="none" stroke="#000" stroke-width="0.9" />
+<text x="165" y="148" font-size="8" font-weight="700" text-anchor="end" fill="#000000">Nuclear pore</text>
+<text x="165" y="157" font-size="7.2" text-anchor="end" fill="#000000">mRNA moves to cytoplasm</text>
+
+
+<text x="415" y="36" font-size="9.5" font-weight="700" text-anchor="middle" fill="#000000">Cytoplasm</text>
+
+
+<g transform="translate(345,105)">
+  <ellipse cx="0" cy="-14" rx="44" ry="22" fill="#fef08a" stroke="#ca8a04" stroke-width="1.4" />
+  <ellipse cx="0" cy="12" rx="34" ry="13" fill="#fde047" stroke="#ca8a04" stroke-width="1.4" />
+</g>
+
+<line x1="234" y1="105" x2="466" y2="105" stroke="#ea580c" stroke-width="2.4" />
+<text x="316" y="114" font-size="7.5" font-weight="700" fill="#000000">A</text>
+<text x="328" y="114" font-size="7.5" font-weight="700" fill="#000000">U</text>
+<text x="340" y="114" font-size="7.5" font-weight="700" fill="#000000">G</text>
+<text x="354" y="114" font-size="7.5" font-weight="700" fill="#000000">C</text>
+<text x="366" y="114" font-size="7.5" font-weight="700" fill="#000000">C</text>
+<text x="378" y="114" font-size="7.5" font-weight="700" fill="#000000">U</text>
+<text x="415" y="114" font-size="7.5" font-weight="700" fill="#000000">G</text>
+<text x="427" y="114" font-size="7.5" font-weight="700" fill="#000000">U</text>
+<text x="439" y="114" font-size="7.5" font-weight="700" fill="#000000">A</text>
+
+
+<path d="M338,76 Q320,60 296,62 Q272,64 256,54" fill="none" stroke="#334155" stroke-width="1.6" />
+<circle cx="256" cy="54" r="6.5" fill="#fed7aa" stroke="#9a3412" stroke-width="1" />
+<circle cx="274" cy="60" r="6.5" fill="#d8b4fe" stroke="#6b21a8" stroke-width="1" />
+<circle cx="294" cy="62" r="6.5" fill="#fca5a5" stroke="#991b1b" stroke-width="1" />
+<circle cx="315" cy="64" r="6.5" fill="#86efac" stroke="#166534" stroke-width="1" />
+<circle cx="336" cy="74" r="6.5" fill="#93c5fd" stroke="#1e40af" stroke-width="1" />
+
+
+<circle cx="430" cy="72" r="6.5" fill="#fde047" stroke="#854d0e" stroke-width="1" />
+<line x1="422" y1="76" x2="395" y2="88" stroke="#000" stroke-width="1.1" />
+<polygon points="395,84 389,90 398,91" fill="#000" />
+<text x="432" y="60" font-size="8" font-weight="700" text-anchor="middle" fill="#000000">Amino acids</text>
+
+<text x="275" y="36" font-size="8.2" font-weight="700" text-anchor="middle" fill="#000000">Protein molecule assembled</text>
+<polyline points="345,131 345,144" fill="none" stroke="#000" stroke-width="0.9" />
+<text x="345" y="154" font-size="8.5" font-weight="700" text-anchor="middle" fill="#000000">Ribosome</text>
+<text x="345" y="164" font-size="7.5" text-anchor="middle" fill="#000000">reads mRNA base sequence &amp; joins amino acids</text>
+
+</svg>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 6 254 186" width="423" height="310"><style>text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #000000; }</style><g transform="translate(-6.0, 16.0) scale(0.58)"><path d="M128.00 50.91C128.00 57.86 122.37 63.48 115.42 63.48C108.47 63.48 102.84 57.86 102.84 50.91C102.84 43.97 108.47 38.34 115.42 38.34C122.37 38.34 128.00 43.97 128.00 50.91M171.34 38.34h25.16v25.14h-25.16ZM315.96 90.32h20.65v20.63h-20.65Z" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M171.34 50.91L128.00 50.91M239.49 125.42C239.49 118.47 245.13 112.84 252.08 112.84C259.02 112.84 264.66 118.47 264.66 125.42C264.66 132.36 259.02 137.99 252.08 137.99C245.13 137.99 239.49 132.36 239.49 125.42M315.96 125.42C315.96 119.72 320.58 115.10 326.29 115.10C331.99 115.10 336.61 119.72 336.61 125.42C336.61 131.11 331.99 135.73 326.29 135.73C320.58 135.73 315.96 131.11 315.96 125.42" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M315.96 139.87h20.65v20.63h-20.65ZM59.50 125.42L102.84 125.42M149.67 50.91L149.67 96.78M81.87 125.42L81.87 171.28" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M219.92 125.42L219.92 171.28M115.42 112.84L115.42 96.78L183.92 96.78L183.92 112.84" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M128.00 125.42C128.00 132.36 122.37 137.99 115.42 137.99C108.47 137.99 102.84 132.36 102.84 125.42C102.84 118.47 108.47 112.84 115.42 112.84C122.37 112.84 128.00 118.47 128.00 125.42M171.34 112.84h25.16v25.14h-25.16Z" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M34.34 112.84h25.16v25.14h-25.16Z" fill="#fbbf24" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M315.96 174.96C315.96 169.26 320.58 164.65 326.29 164.65C331.99 164.65 336.61 169.26 336.61 174.96C336.61 180.66 331.99 185.28 326.29 185.28C320.58 185.28 315.96 180.66 315.96 174.96M196.16 125.42L239.49 125.42" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M315.96 139.87h20.65v20.63h-20.65Z" fill="#fbbf24" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M315.96 174.96C315.96 169.26 320.58 164.65 326.29 164.65C331.99 164.65 336.61 169.26 336.61 174.96C336.61 180.66 331.99 185.28 326.29 185.28C320.58 185.28 315.96 180.66 315.96 174.96" fill="#fbbf24" stroke="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M68.94 171.28h25.16v25.15h-25.16Z" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M207.34 183.85C207.34 176.91 212.97 171.28 219.92 171.28C226.87 171.28 232.50 176.91 232.50 183.85C232.50 190.80 226.87 196.43 219.92 196.43C212.97 196.43 207.34 190.80 207.34 183.85" fill="#fbbf24" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<text x="112.4" y="77.4" font-size="11.0" font-weight="700" fill="#000000">1</text>
+  <text x="180.5" y="77.4" font-size="11.0" font-weight="700" fill="#000000">2</text>
+  <text x="112.4" y="151.9" font-size="11.0" font-weight="700" fill="#000000">4</text>
+  <text x="44.2" y="151.9" font-size="11.0" font-weight="700" fill="#000000">3</text>
+  <text x="180.5" y="151.9" font-size="11.0" font-weight="700" fill="#000000">5</text>
+  <text x="249.4" y="151.9" font-size="11.0" font-weight="700" fill="#000000">6</text>
+  <text x="78.1" y="210.3" font-size="11.0" font-weight="700" fill="#000000">7</text>
+  <text x="217.2" y="210.3" font-size="11.0" font-weight="700" fill="#000000">8</text>
+  </g><text x="180" y="64" font-size="6.8" font-weight="700" fill="#000000">Key:</text>
+  <text x="194" y="77" font-size="6.3" fill="#000000">Unaffected male</text>
+  <text x="194" y="92" font-size="6.3" fill="#000000">Unaffected female</text>
+  <text x="194" y="107" font-size="6.3" fill="#000000">Affected male (aa)</text>
+  <text x="194" y="121" font-size="6.3" fill="#000000">Affected female (aa)</text>
+
+  
+  <text x="53" y="56" font-size="6.5" font-weight="700" fill="#000000" text-anchor="end">Aa</text>
+  <text x="115" y="56" font-size="6.5" font-weight="700" fill="#000000">Aa</text>
+  <text x="20" y="112" font-size="6.5" font-weight="700" fill="#000000" text-anchor="end">aa</text>
+  <text x="99" y="112" font-size="6.5" font-weight="700" fill="#000000">Aa</text>
+  <text x="148" y="112" font-size="6.5" font-weight="700" fill="#000000">Aa</text>
+  <text x="128" y="146" font-size="6.5" font-weight="700" fill="#000000">aa</text>
+
+  
+  <text x="127" y="164" font-size="6.7" font-weight="700" fill="#000000" text-anchor="middle">Rule: Parents 1 &amp; 2 are unaffected, yet child 3 is affected (aa)</text>
+  <text x="127" y="173" font-size="6.3" fill="#000000" text-anchor="middle">→ Albinism allele (a) must be recessive; 1 &amp; 2 are both Aa carriers.</text>
+  <text x="127" y="182" font-size="6.3" fill="#000000" text-anchor="middle">Individuals 5 &amp; 6 also have affected child 8 (aa), so both are Aa.</text>
+<text x="127" y="18" font-size="10" font-weight="700" text-anchor="middle" fill="#000000">Interpreting a Family Pedigree Diagram</text></svg>

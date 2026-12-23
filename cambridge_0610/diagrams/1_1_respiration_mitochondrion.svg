@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="580" height="205" viewBox="0 0 580 205">
+  <defs>
+    <clipPath id="clipMitoLens">
+      <circle cx="352.0" cy="96.0" r="86.0" />
+    </clipPath>
+    <marker id="arrOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#c86419" />
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#2e6eb5" />
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#2e7d32" />
+    </marker>
+  </defs>
+
+  
+  <path d="M22 92 C19 64 38 45 69 44 C101 43 121 63 120 96 C119 128 97 148 67 147 C36 146 25 123 22 92 Z" fill="#fdf5f7" stroke="#231f20" stroke-width="1.15" />
+  
+  <circle cx="52" cy="96" r="16.5" fill="#e6d6ee" stroke="#58595b" stroke-width="0.9" />
+  <circle cx="49" cy="94" r="4.5" fill="#b49bc4" stroke="none" />
+  
+  <g transform="translate(66,62) rotate(-18)">
+      <rect x="-8" y="-3.8" width="16" height="7.6" rx="3.8" fill="#f3c499" stroke="#7d3f14" stroke-width="0.65" />
+      <path d="M-5.2 0 L-3.6 -1.9 L-1.8 1.8 L0 -1.9 L1.8 1.8 L3.6 -1.9 L5.2 0" fill="none" stroke="#7d3f14" stroke-width="0.55" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+  <g transform="translate(95,84) rotate(15)">
+      <rect x="-8" y="-3.8" width="16" height="7.6" rx="3.8" fill="#f3c499" stroke="#7d3f14" stroke-width="0.65" />
+      <path d="M-5.2 0 L-3.6 -1.9 L-1.8 1.8 L0 -1.9 L1.8 1.8 L3.6 -1.9 L5.2 0" fill="none" stroke="#7d3f14" stroke-width="0.55" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+  <g transform="translate(86,123) rotate(-32)">
+      <rect x="-8" y="-3.8" width="16" height="7.6" rx="3.8" fill="#f3c499" stroke="#7d3f14" stroke-width="0.65" />
+      <path d="M-5.2 0 L-3.6 -1.9 L-1.8 1.8 L0 -1.9 L1.8 1.8 L3.6 -1.9 L5.2 0" fill="none" stroke="#7d3f14" stroke-width="0.55" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+  <g transform="translate(42,125) rotate(28)">
+      <rect x="-8" y="-3.8" width="16" height="7.6" rx="3.8" fill="#f3c499" stroke="#7d3f14" stroke-width="0.65" />
+      <path d="M-5.2 0 L-3.6 -1.9 L-1.8 1.8 L0 -1.9 L1.8 1.8 L3.6 -1.9 L5.2 0" fill="none" stroke="#7d3f14" stroke-width="0.55" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+
+  
+  <text x="68" y="167" font-family="'Segoe UI', Arial, sans-serif" font-size="9.6" font-weight="600" fill="#000000" text-anchor="middle">Living cell (cytoplasm)</text>
+  <text x="68" y="178.5" font-family="'Segoe UI', Arial, sans-serif" font-size="8.2" font-weight="400" fill="#000000" text-anchor="middle">initial glucose breakdown</text>
+  <text x="68" y="188.5" font-family="'Segoe UI', Arial, sans-serif" font-size="8.2" font-weight="400" fill="#000000" text-anchor="middle">(small ATP yield)</text>
+
+  
+  <g clip-path="url(#clipMitoLens)">
+    <rect x="260" y="5" width="190" height="190" fill="#fdf5f7" />
+
+    
+    
+    <rect x="312" y="64" width="112" height="64" rx="32" fill="#f3c499" stroke="#231f20" stroke-width="1.2" />
+    
+    <rect x="317" y="69" width="102" height="54" rx="27" fill="#fbe8d3" stroke="#8c4f21" stroke-width="0.85" />
+    
+    <path d="M322 96              C322 80 332 74 341 74              L342 90 C342 93 347 93 347 90 L348 74              L359 74              L360 92 C360 95 365 95 365 92 L366 74              L379 74              L380 91 C380 94 385 94 385 91 L386 74              L397 74              L398 92 C398 95 403 95 403 92 L404 74              C412 74 414 82 414 96              C414 110 412 118 402 118              L401 102 C401 99 396 99 396 102 L395 118              L382 118              L381 101 C381 98 376 98 376 101 L375 118              L362 118              L361 102 C361 99 356 99 356 102 L355 118              L344 118              L343 103 C343 100 338 100 338 103 L337 118              C329 118 322 111 322 96 Z" fill="#fae2be" stroke="#7d3f14" stroke-width="1.05" stroke-linejoin="round" />
+
+    
+    <g fill="none" stroke-linecap="round">
+      
+      <path d="M324 46 L345 64.5" stroke="#ffffff" stroke-width="2.0" />
+      <path d="M324 46 L345 64.5" stroke="#231f20" stroke-width="0.8" />
+      <circle cx="345" cy="64.5" r="1.3" fill="#231f20" stroke="none" />
+
+      
+      <path d="M376 46 L382.5 92" stroke="#ffffff" stroke-width="2.0" />
+      <path d="M376 46 L382.5 92" stroke="#231f20" stroke-width="0.8" />
+      <circle cx="382.5" cy="92" r="1.3" fill="#231f20" stroke="none" />
+
+      
+      <path d="M352 145 L352 108" stroke="#ffffff" stroke-width="2.0" />
+      <path d="M352 145 L352 108" stroke="#231f20" stroke-width="0.8" />
+      <circle cx="352" cy="108" r="1.3" fill="#231f20" stroke="none" />
+    </g>
+
+    <g font-family="'Segoe UI', Arial, sans-serif">
+      <text x="322" y="34" font-size="8.6" font-weight="600" fill="#000000" text-anchor="middle">Outer</text>
+      <text x="322" y="42.5" font-size="8.6" font-weight="600" fill="#000000" text-anchor="middle">membrane</text>
+
+      <text x="376" y="34" font-size="8.6" font-weight="600" fill="#000000" text-anchor="middle">Cristae</text>
+      <text x="376" y="42.5" font-size="7.5" font-weight="400" fill="#000000" text-anchor="middle">(ATP enzyme site)</text>
+
+      <text x="352" y="155" font-size="8.6" font-weight="600" fill="#000000" text-anchor="middle">Matrix</text>
+      <text x="352" y="164.5" font-size="7.4" font-weight="400" fill="#000000" text-anchor="middle">(respiration enzymes)</text>
+    </g>
+  </g>
+
+  
+  <circle cx="352.0" cy="96.0" r="86.0" fill="none" stroke="#58595b" stroke-width="1.1" />
+  <circle cx="95.0" cy="84.0" r="13.5" fill="none" stroke="#231f20" stroke-width="1.15" />
+  <line x1="90.60" y1="96.76" x2="323.94" y2="177.29" stroke="#58595b" stroke-width="0.9" stroke-dasharray="3.5,2.5" />
+  <line x1="91.80" y1="70.88" x2="331.64" y2="12.44" stroke="#58595b" stroke-width="0.9" stroke-dasharray="3.5,2.5" />
+
+  
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <text x="256" y="79" font-size="8.8" font-weight="600" fill="#000000" text-anchor="end">Products of glucose</text>
+    <text x="256" y="88.5" font-size="7.7" font-weight="400" fill="#000000" text-anchor="end">from cytoplasm</text>
+    <path d="M260 83 L304 83" fill="none" stroke="#c86419" stroke-width="1.6" marker-end="url(#arrOrange)" />
+
+    <text x="256" y="108" font-size="8.8" font-weight="600" fill="#000000" text-anchor="end">Oxygen (O₂) enters</text>
+    <text x="256" y="117.5" font-size="7.7" font-weight="400" fill="#000000" text-anchor="end">for aerobic respiration</text>
+    <path d="M260 109 L304 109" fill="none" stroke="#2e6eb5" stroke-width="1.6" marker-end="url(#arrBlue)" />
+  </g>
+
+  
+  <path d="M429 96 L468 96" fill="none" stroke="#2e7d32" stroke-width="1.8" marker-end="url(#arrGreen)" />
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <text x="473" y="89" font-size="9.6" font-weight="700" fill="#000000" text-anchor="start">Large yield of ATP</text>
+    <text x="473" y="100.5" font-size="8.2" font-weight="400" fill="#000000" text-anchor="start">+ CO₂ &amp; water</text>
+    <text x="473" y="110.5" font-size="8.2" font-weight="400" fill="#000000" text-anchor="start">+ heat energy</text>
+  </g>
+
+  
+  <text x="352.0" y="196" font-family="'Segoe UI', Arial, sans-serif" font-size="9.6" font-weight="600" fill="#000000" text-anchor="middle">Mitochondrion (magnified)</text>
+</svg>

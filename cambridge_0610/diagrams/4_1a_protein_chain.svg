@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="368" height="62" viewBox="54 14 368 62">
+<path d="M92.29 56.53C185.36 12.00 235.15 33.67 279.93 44.16C319.31 53.39 364.03 46.16 399.18 29.93" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M389.19 39.68L407.07 31.71L407.56 31.48L413.05 22.77L403.17 21.20L402.68 21.38L384.55 29.45L389.19 39.68" fill="#d7c4f3" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M205.00 36.48L224.54 37.65L225.09 37.66L233.97 32.47L225.93 26.52L225.40 26.45L205.59 25.27L205.00 36.48" fill="#fadbd8" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M156.82 40.70L176.05 37.01L176.58 36.89L183.91 29.66L174.65 25.88L174.12 25.95L154.63 29.69L156.82 40.70" fill="#d6eaf8" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M250.71 42.92L269.72 47.57L270.26 47.68L279.93 44.16L273.08 36.87L272.58 36.71L253.30 32.00L250.71 42.92" fill="#fdebd0" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M165.69 34.66L176.03 51.65" fill="none" stroke="#231f20" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M344.78 51.11L364.03 47.56L364.56 47.44L371.94 40.27L362.71 36.42L362.19 36.48L342.67 40.08L344.78 51.11" fill="#d5f5e3" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M111.56 54.64L129.85 47.65L130.35 47.44L136.30 39.04L126.52 36.94L126.01 37.09L107.48 44.18L111.56 54.64" fill="#d7c4f3" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M297.51 51.98L317.05 53.15L317.60 53.16L326.48 47.96L318.44 42.01L317.91 41.95L298.10 40.76L297.51 51.98" fill="#fadbd8" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M67.56 72.14L85.84 65.14L86.35 64.93L92.29 56.53L82.51 54.43L82.01 54.59L63.47 61.68L67.56 72.14" fill="#fdebd0" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<g font-family="'Segoe UI', Arial, sans-serif">
+  <text x="158" y="64" font-size="10.5" font-weight="600" fill="#000000">amino acid</text>
+  </g>
+</svg>

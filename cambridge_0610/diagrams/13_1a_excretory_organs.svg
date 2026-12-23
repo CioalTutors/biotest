@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="580" height="228" viewBox="0 0 580 228">
+<text x="290.0" y="19" text-anchor="middle" font-size="11.4" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Main Excretory Organs &amp; Metabolic Wastes Removed in Humans</text>
+<line x1="290" y1="36" x2="290" y2="188" stroke="#cbd5e1" stroke-width="1.0" stroke-dasharray="4,3" />
+<text x="145" y="38" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">1. Lungs</text>
+<line x1="145" y1="68" x2="145" y2="100" stroke="#231f20" stroke-width="4.2" stroke-linecap="round" />
+<line x1="145" y1="68" x2="145" y2="100" stroke="#cbd5e1" stroke-width="2.0" stroke-linecap="round" />
+<line x1="145" y1="94" x2="124" y2="108" stroke="#231f20" stroke-width="2.4" stroke-linecap="round" />
+<line x1="145" y1="94" x2="166" y2="108" stroke="#231f20" stroke-width="2.4" stroke-linecap="round" />
+<path d="M 140 84 C 118 80 100 104 98 128 C 97 146 110 152 126 148 C 136 146 140 136 140 124 Z" fill="#fbcfe8" stroke="#231f20" stroke-width="1.25" />
+<path d="M 150 84 C 172 80 190 104 192 128 C 193 146 180 152 164 148 C 154 146 150 136 150 124 Z" fill="#fbcfe8" stroke="#231f20" stroke-width="1.25" />
+<line x1="145.0" y1="64.0" x2="145.0" y2="50.2" stroke="#0284c7" stroke-width="1.9" stroke-linecap="round" /><polygon points="145.0,45.0 148.6,51.2 141.4,51.2" fill="#0284c7" />
+<text x="155" y="59" font-size="8.2" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">CO₂ out</text>
+<text x="145" y="168" text-anchor="middle" font-size="8.6" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Excretes carbon dioxide (CO₂)</text>
+<text x="145" y="180" text-anchor="middle" font-size="7.8" fill="#000000" font-family="Segoe UI, Arial, sans-serif">waste gas produced by aerobic respiration</text>
+<text x="435" y="38" text-anchor="middle" font-size="10.0" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">2. Kidneys</text>
+<path d="M 398 76 C 382 74 374 96 382 112 C 390 124 406 116 406 100 C 406 86 406 78 398 76 Z" fill="#e47b75" stroke="#231f20" stroke-width="1.25" />
+<path d="M 472 76 C 488 74 496 96 488 112 C 480 124 464 116 464 100 C 464 86 464 78 472 76 Z" fill="#e47b75" stroke="#231f20" stroke-width="1.25" />
+<path d="M 404 102 Q 410 130 427 136" fill="none" stroke="#eab308" stroke-width="2.2" stroke-linecap="round" />
+<path d="M 466 102 Q 460 130 443 136" fill="none" stroke="#eab308" stroke-width="2.2" stroke-linecap="round" />
+<path d="M 424 134 C 424 126 446 126 446 134 C 446 144 439 150 435 152 C 431 150 424 144 424 134 Z" fill="#fef08a" stroke="#231f20" stroke-width="1.2" />
+<line x1="435.0" y1="152.0" x2="435.0" y2="154.8" stroke="#ca8a04" stroke-width="1.6" stroke-linecap="round" /><polygon points="435.0,160.0 431.4,153.8 438.6,153.8" fill="#ca8a04" />
+<text x="435" y="172" text-anchor="middle" font-size="8.6" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Excrete urea, excess water &amp; ions</text>
+<text x="435" y="184" text-anchor="middle" font-size="7.8" fill="#000000" font-family="Segoe UI, Arial, sans-serif">dissolved in water as urine via bladder &amp; urethra</text>
+<text x="290.0" y="210" text-anchor="middle" font-size="8.3" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Excretion removes toxic metabolic wastes (e.g. urea, CO₂) &amp; excess substances — distinct from egestion of undigested faeces.</text>
+</svg>

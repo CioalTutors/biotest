@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="560" height="156" viewBox="0 0 560 156">
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <text x="64" y="14" text-anchor="middle" font-size="9.0" font-weight="700" fill="#000000">1. Boil in water</text>
+    <path d="M29,46 L99,46 L99,88 C99,90.5 97,92 94.5,92 L33.5,92 C31,92 29,90.5 29,88 Z" fill="#e0f2fe" stroke="none" /><line x1="29" y1="46" x2="99" y2="46" stroke="#64748b" stroke-width="0.65" /><path d="M24,32 C27,32 28.5,33.5 28.5,36 L28.5,88 C28.5,90.5 30.5,92.5 33,92.5 L95,92.5 C97.5,92.5 99.5,90.5 99.5,88 L99.5,36 C99.5,33.5 101,32 104,32" fill="none" stroke="#231f20" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M46 66 C56 54 74 54 84 66 C74 78 56 78 46 66 Z" fill="#22c55e" stroke="#14532d" stroke-width="0.9" />
+    <circle cx="52" cy="54" r="1.6" fill="#ffffff" stroke="#58595b" stroke-width="0.5" />
+    <circle cx="72" cy="50" r="2.0" fill="#ffffff" stroke="#58595b" stroke-width="0.5" />
+    <path d="M52 103 C52 96 64 91 64 88 C64 91 76 96 76 103 Z" fill="#fb923c" stroke="#ea580c" stroke-width="0.6" />
+    <text x="64" y="122" text-anchor="middle" font-size="7.6" fill="#000000">Kills leaf cells &amp;</text>
+    <text x="64" y="132" text-anchor="middle" font-size="7.6" fill="#000000">softens cell walls</text>
+
+    <path d="M108 64 L126 64" fill="none" stroke="#58595b" stroke-width="1.5" />
+    <polygon points="124,60.5 124,67.5 131,64" fill="#58595b" />
+
+    <text x="200" y="14" text-anchor="middle" font-size="9.0" font-weight="700" fill="#000000">2. Hot ethanol bath</text>
+    <path d="M161,48 L239,48 L239,90 C239,92.5 237,94 234.5,94 L165.5,94 C163,94 161,92.5 161,90 Z" fill="#e0f2fe" stroke="none" /><line x1="161" y1="48" x2="188" y2="48" stroke="#64748b" stroke-width="0.65" /><line x1="212" y1="48" x2="239" y2="48" stroke="#64748b" stroke-width="0.65" /><path d="M156,34 C159,34 160.5,35.5 160.5,38 L160.5,90 C160.5,92.5 162.5,94.5 165,94.5 L235,94.5 C237.5,94.5 239.5,92.5 239.5,90 L239.5,38 C239.5,35.5 241,34 244,34" fill="none" stroke="#231f20" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M188,24 L212,24 L212,78 C212,86 188,86 188,78 Z" fill="#f8fafc" fill-opacity="0.75" stroke="none" /><path d="M188.5,46 L211.5,46 L211.5,78 C211.5,85.2 188.5,85.2 188.5,78 Z" fill="#bbf7d0" stroke="none" /><path d="M188.5,46 Q200,47.8 211.5,46" fill="none" stroke="#15803d" stroke-width="0.75" /><path d="M184.5,21.5 C187,21.5 188,22.8 188,25 L188,78 C188,86.2 212,86.2 212,78 L212,25 C212,22.8 213,21.5 215.5,21.5" fill="none" stroke="#231f20" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" /><g transform="rotate(-16 200 66)"><path d="M200 50 C208 60 208 72 200 81 C192 72 192 60 200 50 Z" fill="#fefce8" stroke="#58595b" stroke-width="0.9" /><line x1="200" y1="52" x2="200" y2="79" stroke="#94a3b8" stroke-width="0.6" /></g>
+    <text x="200" y="106" text-anchor="middle" font-size="7.6" font-weight="700" fill="#000000">Flame OFF (flammable)</text>
+    <text x="200" y="122" text-anchor="middle" font-size="7.6" fill="#000000">Dissolves green chlorophyll</text>
+    <text x="200" y="132" text-anchor="middle" font-size="7.6" fill="#000000">(leaf turns pale white)</text>
+
+    <path d="M248 64 L266 64" fill="none" stroke="#58595b" stroke-width="1.5" />
+    <polygon points="264,60.5 264,67.5 271,64" fill="#58595b" />
+
+    <text x="334" y="14" text-anchor="middle" font-size="9.0" font-weight="700" fill="#000000">3. Warm water rinse</text>
+    <path d="M299,48 L369,48 L369,88 C369,90.5 367,92 364.5,92 L303.5,92 C301,92 299,90.5 299,88 Z" fill="#e0f2fe" stroke="none" /><line x1="299" y1="48" x2="369" y2="48" stroke="#64748b" stroke-width="0.65" /><path d="M294,32 C297,32 298.5,33.5 298.5,36 L298.5,88 C298.5,90.5 300.5,92.5 303,92.5 L365,92.5 C367.5,92.5 369.5,90.5 369.5,88 L369.5,36 C369.5,33.5 371,32 374,32" fill="none" stroke="#231f20" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M316 68 C326 56 344 56 354 68 C344 80 326 80 316 68 Z" fill="#fefce8" stroke="#58595b" stroke-width="0.9" />
+    <text x="334" y="122" text-anchor="middle" font-size="7.6" fill="#000000">Washes off ethanol &amp;</text>
+    <text x="334" y="132" text-anchor="middle" font-size="7.6" fill="#000000">softens brittle leaf</text>
+
+    <path d="M378 64 L396 64" fill="none" stroke="#58595b" stroke-width="1.5" />
+    <polygon points="394,60.5 394,67.5 401,64" fill="#58595b" />
+
+    <text x="480" y="14" text-anchor="middle" font-size="9.0" font-weight="700" fill="#000000">4. Add iodine on tile</text>
+    <rect x="412" y="42" width="136" height="52" rx="4" fill="#f8fafc" stroke="#231f20" stroke-width="1.1" />
+    <path d="M424 68 C436 55 456 55 468 68 C456 81 436 81 424 68 Z" fill="#1e1b4b" stroke="#0f172a" stroke-width="0.9" />
+    <text x="446" y="106" text-anchor="middle" font-size="7.6" font-weight="700" fill="#000000">Blue-black</text>
+    <text x="446" y="116" text-anchor="middle" font-size="7.2" fill="#000000">(starch present)</text>
+    <path d="M492 68 C504 55 524 55 536 68 C524 81 504 81 492 68 Z" fill="#f59e0b" stroke="#78350f" stroke-width="0.9" />
+    <text x="514" y="106" text-anchor="middle" font-size="7.6" font-weight="700" fill="#000000">Orange-brown</text>
+    <text x="514" y="116" text-anchor="middle" font-size="7.2" fill="#000000">(no starch)</text>
+    <path d="M477 23 L483 23 L481.5 36 L478.5 36 Z" fill="#d97706" stroke="#231f20" stroke-width="0.7" />
+    <circle cx="480" cy="40" r="2.2" fill="#d97706" />
+  </g>
+</svg>

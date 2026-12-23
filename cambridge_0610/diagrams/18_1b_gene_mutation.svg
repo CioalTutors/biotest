@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 205" width="560" height="213" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrMutBlk" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M0,1 L8,4 L0,7 Z" fill="#231f20" />
+    </marker>
+    <marker id="arrMutRed" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M0,1 L8,4 L0,7 Z" fill="#dc2626" />
+    </marker>
+  </defs>
+
+  <text x="270" y="18" font-size="12.5" font-weight="700" text-anchor="middle" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Gene Mutation: Random Change in DNA Base Sequence</text>
+
+  
+  <text x="12" y="48" font-size="10.5" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Normal</text>
+  <text x="12" y="61" font-size="10" fill="#000000" font-family="Segoe UI, Arial, sans-serif">DNA allele</text>
+
+  <rect x="74" y="37" width="42" height="26" rx="4" fill="#dbeafe" stroke="#231f20" stroke-width="1.2" />
+  <text x="95" y="54" font-size="11" font-weight="700" text-anchor="middle" fill="#000000" font-family="Segoe UI, Arial, sans-serif">ATG</text>
+  <rect x="122" y="37" width="42" height="26" rx="4" fill="#dbeafe" stroke="#231f20" stroke-width="1.2" />
+  <text x="143" y="54" font-size="11" font-weight="700" text-anchor="middle" fill="#000000" font-family="Segoe UI, Arial, sans-serif">GCT</text>
+  <rect x="170" y="37" width="42" height="26" rx="4" fill="#dbeafe" stroke="#231f20" stroke-width="1.2" />
+  <text x="191" y="54" font-size="11" font-weight="700" text-anchor="middle" fill="#000000" font-family="Segoe UI, Arial, sans-serif">TTT</text>
+
+  <line x1="218" y1="50" x2="244" y2="50" stroke="#231f20" stroke-width="1.4" marker-end="url(#arrMutBlk)" />
+  <text x="230" y="34" font-size="9" font-weight="600" text-anchor="middle" fill="#000000" font-family="Segoe UI, Arial, sans-serif">codes for</text>
+
+  <rect x="252" y="39" width="40" height="22" rx="11" fill="#fde68a" stroke="#231f20" stroke-width="1.1" />
+  <text x="272" y="54" font-size="10" font-weight="700" text-anchor="middle" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Tyr</text>
+  <line x1="292" y1="50" x2="300" y2="50" stroke="#231f20" stroke-width="1.3" />
+  <rect x="300" y="39" width="40" height="22" rx="11" fill="#bbf7d0" stroke="#231f20" stroke-width="1.1" />
+  <text x="320" y="54" font-size="10" font-weight="700" text-anchor="middle" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Arg</text>
+  <line x1="340" y1="50" x2="348" y2="50" stroke="#231f20" stroke-width="1.3" />
+  <rect x="348" y="39" width="40" height="22" rx="11" fill="#fbcfe8" stroke="#231f20" stroke-width="1.1" />
+  <text x="368" y="54" font-size="10" font-weight="700" text-anchor="middle" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Lys</text>
+
+  <line x1="394" y1="50" x2="418" y2="50" stroke="#231f20" stroke-width="1.4" marker-end="url(#arrMutBlk)" />
+
+  <path d="M 426 34 L 494 34 L 494 43 L 474 50 L 494 57 L 494 66 L 426 66 Q 421 50 426 34 Z" fill="#86efac" stroke="#231f20" stroke-width="1.3" />
+  <polygon points="512,43 488,50 512,57" fill="#3b82f6" stroke="#231f20" stroke-width="1" />
+  <text x="470" y="81" font-size="10" font-weight="700" text-anchor="middle" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Normal active site</text>
+
+  
+  <line x1="143" y1="65" x2="143" y2="132" stroke="#dc2626" stroke-width="1.9" marker-end="url(#arrMutRed)" />
+  <text x="154" y="96" font-size="10" font-weight="700" text-anchor="start" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Random base mutation</text>
+  <text x="154" y="109" font-size="9.5" text-anchor="start" fill="#000000" font-family="Segoe UI, Arial, sans-serif">(C replaced by A in DNA)</text>
+
+  
+  <text x="12" y="146" font-size="10.5" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Mutated</text>
+  <text x="12" y="159" font-size="10" fill="#000000" font-family="Segoe UI, Arial, sans-serif">new allele</text>
+
+  <rect x="74" y="136" width="42" height="26" rx="4" fill="#dbeafe" stroke="#231f20" stroke-width="1.2" />
+  <text x="95" y="153" font-size="11" font-weight="700" text-anchor="middle" fill="#000000" font-family="Segoe UI, Arial, sans-serif">ATG</text>
+  <rect x="122" y="136" width="42" height="26" rx="4" fill="#fecaca" stroke="#dc2626" stroke-width="1.8" />
+  <text x="143" y="153" font-size="11" font-weight="700" text-anchor="middle" fill="#000000" font-family="Segoe UI, Arial, sans-serif">GAT</text>
+  <rect x="170" y="136" width="42" height="26" rx="4" fill="#dbeafe" stroke="#231f20" stroke-width="1.2" />
+  <text x="191" y="153" font-size="11" font-weight="700" text-anchor="middle" fill="#000000" font-family="Segoe UI, Arial, sans-serif">TTT</text>
+
+  <line x1="218" y1="149" x2="244" y2="149" stroke="#231f20" stroke-width="1.4" marker-end="url(#arrMutBlk)" />
+  <text x="230" y="133" font-size="9" font-weight="600" text-anchor="middle" fill="#000000" font-family="Segoe UI, Arial, sans-serif">codes for</text>
+
+  <rect x="252" y="138" width="40" height="22" rx="11" fill="#fde68a" stroke="#231f20" stroke-width="1.1" />
+  <text x="272" y="153" font-size="10" font-weight="700" text-anchor="middle" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Tyr</text>
+  <line x1="292" y1="149" x2="300" y2="149" stroke="#231f20" stroke-width="1.3" />
+  <rect x="300" y="138" width="40" height="22" rx="11" fill="#fca5a5" stroke="#dc2626" stroke-width="1.6" />
+  <text x="320" y="153" font-size="10" font-weight="700" text-anchor="middle" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Leu</text>
+  <line x1="340" y1="149" x2="348" y2="149" stroke="#231f20" stroke-width="1.3" />
+  <rect x="348" y="138" width="40" height="22" rx="11" fill="#fbcfe8" stroke="#231f20" stroke-width="1.1" />
+  <text x="368" y="153" font-size="10" font-weight="700" text-anchor="middle" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Lys</text>
+  <text x="320" y="175" font-size="9.5" font-weight="700" text-anchor="middle" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Amino acid changed</text>
+
+  <line x1="394" y1="149" x2="418" y2="149" stroke="#231f20" stroke-width="1.4" marker-end="url(#arrMutBlk)" />
+
+  <path d="M 426 132 L 494 132 L 494 140 L 484 149 L 494 158 L 494 166 L 426 166 Q 421 149 426 132 Z" fill="#fecaca" stroke="#231f20" stroke-width="1.3" />
+  <polygon points="516,143 496,149 516,155" fill="#3b82f6" stroke="#231f20" stroke-width="1" />
+  <text x="470" y="180" font-size="10" font-weight="700" text-anchor="middle" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Altered protein shape</text>
+
+  <line x1="24" y1="188" x2="516" y2="188" stroke="#cbd5e1" stroke-width="1" />
+  <text x="270" y="200" font-size="10" text-anchor="middle" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Mutation forms new alleles: most have little effect, some harm protein function, rarely create a helpful trait.</text>
+</svg>

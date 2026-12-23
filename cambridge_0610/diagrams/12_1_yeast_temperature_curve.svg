@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="520" height="236" viewBox="0 0 520 236">
+<text x="260.0" y="18" text-anchor="middle" font-size="11.4" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Effect of Temperature on Rate of Respiration in Yeast</text>
+<line x1="80" y1="40" x2="80" y2="190" stroke="#1e293b" stroke-width="1.5" />
+<line x1="80" y1="190" x2="482" y2="190" stroke="#1e293b" stroke-width="1.5" />
+<polygon points="80,34 76.5,42 83.5,42" fill="#1e293b" />
+<polygon points="488,190 480,186.5 480,193.5" fill="#1e293b" />
+<line x1="80" y1="190" x2="80" y2="195" stroke="#1e293b" stroke-width="1.2" />
+<text x="80" y="207" text-anchor="middle" font-size="8.6" fill="#000000" font-family="Segoe UI, Arial, sans-serif">0</text>
+<line x1="145" y1="190" x2="145" y2="195" stroke="#1e293b" stroke-width="1.2" />
+<text x="145" y="207" text-anchor="middle" font-size="8.6" fill="#000000" font-family="Segoe UI, Arial, sans-serif">10</text>
+<line x1="210" y1="190" x2="210" y2="195" stroke="#1e293b" stroke-width="1.2" />
+<text x="210" y="207" text-anchor="middle" font-size="8.6" fill="#000000" font-family="Segoe UI, Arial, sans-serif">20</text>
+<line x1="275" y1="190" x2="275" y2="195" stroke="#1e293b" stroke-width="1.2" />
+<text x="275" y="207" text-anchor="middle" font-size="8.6" fill="#000000" font-family="Segoe UI, Arial, sans-serif">30</text>
+<line x1="340" y1="190" x2="340" y2="195" stroke="#1e293b" stroke-width="1.2" />
+<text x="340" y="207" text-anchor="middle" font-size="8.6" fill="#000000" font-family="Segoe UI, Arial, sans-serif">40</text>
+<line x1="405" y1="190" x2="405" y2="195" stroke="#1e293b" stroke-width="1.2" />
+<text x="405" y="207" text-anchor="middle" font-size="8.6" fill="#000000" font-family="Segoe UI, Arial, sans-serif">50</text>
+<line x1="470" y1="190" x2="470" y2="195" stroke="#1e293b" stroke-width="1.2" />
+<text x="470" y="207" text-anchor="middle" font-size="8.6" fill="#000000" font-family="Segoe UI, Arial, sans-serif">60</text>
+<text x="275" y="224" text-anchor="middle" font-size="9.4" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Temperature (°C)</text>
+<text x="28" y="116" text-anchor="middle" font-size="9.2" font-weight="700" transform="rotate(-90 28 116)" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Rate of respiration (CO₂ bubbles min⁻¹)</text>
+<line x1="327" y1="62" x2="327" y2="190" stroke="#0f766e" stroke-width="1.2" stroke-dasharray="4,3" />
+<path d="M 80 187 C 130 183 190 165 245 128 C 285 100 306 62 327 62 C 350 62 375 94 405 142 C 424 172 436 188 446 190" fill="none" stroke="#0f766e" stroke-width="2.6" stroke-linecap="round" />
+<circle cx="327" cy="62" r="3.6" fill="#0f766e" stroke="#ffffff" stroke-width="1.0" />
+<line x1="196.0" y1="114.0" x2="232.0" y2="136.0" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" /><line x1="196.0" y1="114.0" x2="232.0" y2="136.0" stroke="#1e293b" stroke-width="1.15" stroke-linecap="round" /><circle cx="232.0" cy="136.0" r="2.0" fill="#1e293b" />
+<text x="176" y="84" text-anchor="middle" font-size="8.6" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">1. Rising kinetic energy</text>
+<text x="176" y="94" text-anchor="middle" font-size="7.7" fill="#000000" font-family="Segoe UI, Arial, sans-serif">more frequent enzyme–substrate</text>
+<text x="176" y="104" text-anchor="middle" font-size="7.7" fill="#000000" font-family="Segoe UI, Arial, sans-serif">collisions → faster respiration</text>
+<text x="327" y="42" text-anchor="middle" font-size="8.8" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">2. Optimum (~37–40°C)</text>
+<text x="327" y="52" text-anchor="middle" font-size="7.7" fill="#000000" font-family="Segoe UI, Arial, sans-serif">maximum respiration rate</text>
+<line x1="422.0" y1="102.0" x2="392.0" y2="122.0" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" /><line x1="422.0" y1="102.0" x2="392.0" y2="122.0" stroke="#1e293b" stroke-width="1.15" stroke-linecap="round" /><circle cx="392.0" cy="122.0" r="2.0" fill="#1e293b" />
+<text x="444" y="72" text-anchor="middle" font-size="8.6" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">3. Denaturation (&gt;45°C)</text>
+<text x="444" y="82" text-anchor="middle" font-size="7.7" fill="#000000" font-family="Segoe UI, Arial, sans-serif">enzymes denature; yeast killed,</text>
+<text x="444" y="92" text-anchor="middle" font-size="7.7" fill="#000000" font-family="Segoe UI, Arial, sans-serif">rate drops rapidly to zero</text>
+</svg>

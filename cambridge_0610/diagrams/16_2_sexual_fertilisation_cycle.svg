@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="275 10 225 178" width="225" height="178"><style>text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #000000; }</style><g transform="translate(290.0, 18.0) scale(0.72)"><path d="M163.62 24.06C163.62 30.71 158.22 36.11 151.56 36.11C144.91 36.11 139.51 30.71 139.51 24.06C139.51 17.40 144.91 12.00 151.56 12.00C158.22 12.00 163.62 17.40 163.62 24.06" fill="#fce7f3" stroke="#be185d" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M69.99 26.09C69.99 26.09 68.67 25.14 68.80 23.95C68.92 22.75 71.50 22.00 72.51 21.75C73.52 21.49 77.10 20.24 81.19 20.61C85.28 20.99 87.29 23.07 86.47 27.22C85.66 31.37 81.44 31.43 79.74 31.24C78.05 31.06 71.19 28.23 69.99 26.09" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M86.47 27.22C86.47 27.22 90.75 31.69 97.29 28.85C103.83 26.02 105.97 23.82 110.63 23.32C115.28 22.82 117.80 25.00 118.99 25.92" fill="none" stroke="#1d4ed8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M143.88 38.46L117.11 73.66" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M90.33 38.46L117.11 73.66" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M105.24 50.48L106.25 59.38" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M128.98 50.48L127.97 59.38" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M135.97 55.81L127.97 59.38" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M97.75 56.12L106.25 59.38" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M117.11 73.66L117.15 112.35" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M121.46 89.16L117.13 96.85" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M112.54 89.16L117.14 96.85" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M129.29 127.35C129.29 134.01 123.89 139.41 117.24 139.41C110.58 139.41 105.18 134.01 105.18 127.35C105.18 120.70 110.58 115.30 117.24 115.30C123.89 115.30 129.29 120.70 129.29 127.35" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M117.14 165.60L117.14 142.27" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M112.54 157.91L117.14 165.60L121.46 157.91" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M114.72 173.25C114.72 174.97 113.33 176.37 111.60 176.37C109.88 176.37 108.48 174.97 108.48 173.25C108.48 171.53 109.88 170.13 111.60 170.13C113.33 170.13 114.72 171.53 114.72 173.25" fill="#ddd6fe" stroke="#6d28d9" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M121.65 173.43C121.65 175.15 120.25 176.54 118.53 176.54C116.81 176.54 115.41 175.15 115.41 173.43C115.41 171.70 116.81 170.31 118.53 170.31C120.25 170.31 121.65 171.70 121.65 173.43" fill="#ddd6fe" stroke="#6d28d9" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M127.72 174.72C127.72 176.44 126.33 177.84 124.60 177.84C122.88 177.84 121.48 176.44 121.48 174.72C121.48 172.99 122.88 171.60 124.60 171.60C126.33 171.60 127.72 172.99 127.72 174.72" fill="#ddd6fe" stroke="#6d28d9" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M117.73 177.36C117.73 179.08 116.34 180.48 114.61 180.48C112.89 180.48 111.49 179.08 111.49 177.36C111.49 175.64 112.89 174.24 114.61 174.24C116.34 174.24 117.73 175.64 117.73 177.36" fill="#ddd6fe" stroke="#6d28d9" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M124.60 177.84C124.60 179.56 123.21 180.96 121.49 180.96C119.76 180.96 118.37 179.56 118.37 177.84C118.37 176.11 119.76 174.72 121.49 174.72C123.21 174.72 124.60 176.11 124.60 177.84" fill="#ddd6fe" stroke="#6d28d9" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M131.57 178.20C131.57 179.92 130.17 181.31 128.45 181.31C126.73 181.31 125.33 179.92 125.33 178.20C125.33 176.47 126.73 175.08 128.45 175.08C130.17 175.08 131.57 176.47 131.57 178.20" fill="#ddd6fe" stroke="#6d28d9" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M112.11 178.75C112.11 180.47 110.72 181.87 108.99 181.87C107.27 181.87 105.87 180.47 105.87 178.75C105.87 177.03 107.27 175.63 108.99 175.63C110.72 175.63 112.11 177.03 112.11 178.75" fill="#ddd6fe" stroke="#6d28d9" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M118.80 181.03C118.80 182.75 117.40 184.15 115.68 184.15C113.95 184.15 112.56 182.75 112.56 181.03C112.56 179.30 113.95 177.91 115.68 177.91C117.40 177.91 118.80 179.30 118.80 181.03" fill="#ddd6fe" stroke="#6d28d9" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M126.00 181.75C126.00 183.47 124.61 184.86 122.89 184.86C121.16 184.86 119.77 183.47 119.77 181.75C119.77 180.02 121.16 178.63 122.89 178.63C124.61 178.63 126.00 180.02 126.00 181.75" fill="#ddd6fe" stroke="#6d28d9" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M129.29 184.40C129.29 186.13 127.89 187.52 126.17 187.52C124.45 187.52 123.05 186.13 123.05 184.40C123.05 182.68 124.45 181.28 126.17 181.28C127.89 181.28 129.29 182.68 129.29 184.40" fill="#ddd6fe" stroke="#6d28d9" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M114.15 184.77C114.15 186.50 112.75 187.89 111.03 187.89C109.31 187.89 107.91 186.50 107.91 184.77C107.91 183.05 109.31 181.65 111.03 181.65C112.75 181.65 114.15 183.05 114.15 184.77" fill="#ddd6fe" stroke="#6d28d9" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M122.03 185.36C122.03 187.08 120.64 188.48 118.91 188.48C117.19 188.48 115.79 187.08 115.79 185.36C115.79 183.63 117.19 182.24 118.91 182.24C120.64 182.24 122.03 183.63 122.03 185.36" fill="#ddd6fe" stroke="#6d28d9" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M117.24 190.24C117.24 191.96 115.84 193.36 114.12 193.36C112.39 193.36 111.00 191.96 111.00 190.24C111.00 188.52 112.39 187.12 114.12 187.12C115.84 187.12 117.24 188.52 117.24 190.24" fill="#ddd6fe" stroke="#6d28d9" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M123.97 190.24C123.97 191.96 122.57 193.36 120.85 193.36C119.13 193.36 117.73 191.96 117.73 190.24C117.73 188.52 119.13 187.12 120.85 187.12C122.57 187.12 123.97 188.52 123.97 190.24" fill="#ddd6fe" stroke="#6d28d9" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="76.5" cy="25.8" r="3.0" fill="#1d4ed8" /><circle cx="151.5" cy="24.0" r="4.5" fill="#be185d" /><circle cx="117.2" cy="127.4" r="5.8" fill="#6d28d9" /></g><text x="334" y="39" font-size="7.4" font-weight="700" fill="#000000" text-anchor="end">Sperm cell</text>
+  <text x="334" y="47" font-size="6.5" fill="#000000" text-anchor="end">male gamete (n)</text>
+
+  <text x="415" y="34" font-size="7.4" font-weight="700" fill="#000000">Egg cell</text>
+  <text x="415" y="42" font-size="6.5" fill="#000000">female gamete (n)</text>
+
+  <text x="383" y="81" font-size="7.3" font-weight="700" fill="#000000">Fertilisation</text>
+  <text x="383" y="89" font-size="6.4" fill="#000000">(nuclei fuse)</text>
+
+  <text x="389" y="109" font-size="7.4" font-weight="700" fill="#000000">Zygote (2n)</text>
+  <text x="389" y="117" font-size="6.4" fill="#000000">(diploid single cell)</text>
+
+  <text x="383" y="131" font-size="6.9" font-weight="700" fill="#000000">Mitosis</text>
+  <text x="389" y="149" font-size="7.4" font-weight="700" fill="#000000">Embryo</text>
+  <text x="389" y="157" font-size="6.4" fill="#000000">(ball of diploid cells)</text>
+
+  <text x="375" y="175" font-size="7.2" fill="#000000" text-anchor="middle">Fusion of gametes gives genetic variation in offspring</text>
+<text x="387" y="21" font-size="10" font-weight="700" text-anchor="middle" fill="#000000">Sexual Reproduction &amp; Fertilisation</text></svg>

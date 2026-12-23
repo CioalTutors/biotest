@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="650" height="236" viewBox="0 0 650 236">
+<text x="160" y="20" text-anchor="middle" font-size="11.5" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Well-Watered (Turgid Cells)</text>
+<polygon points="75,180 125,180 118,216 82,216" fill="#d97706" opacity="0.7" stroke="#231f20" stroke-width="1.0" />
+<ellipse cx="100" cy="180" rx="25" ry="5" fill="#78350f" stroke="#231f20" stroke-width="0.9" />
+<line x1="100" y1="180" x2="100" y2="95" stroke="#15803d" stroke-width="4.0" stroke-linecap="round" />
+<path d="M100,145 Q72,126 56,130 Q74,148 100,145 Z" fill="#4ade80" stroke="#14532d" stroke-width="1.0" />
+<path d="M100,126 Q128,108 145,112 Q128,132 100,126 Z" fill="#4ade80" stroke="#14532d" stroke-width="1.0" />
+<path d="M100,104 Q76,82 62,86 Q78,105 100,104 Z" fill="#4ade80" stroke="#14532d" stroke-width="1.0" />
+<rect x="180" y="88" width="94" height="68" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2.4" />
+<rect x="190" y="96" width="74" height="52" rx="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.1" />
+<text x="227" y="120" text-anchor="middle" font-size="9" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Full vacuole</text>
+<text x="227" y="132" text-anchor="middle" font-size="8.2" fill="#000000" font-family="Segoe UI, Arial, sans-serif">turgor pressure</text>
+<text x="160" y="38" text-anchor="middle" font-size="9.4" font-weight="600" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Water uptake ≥ transpiration loss</text>
+<text x="160" y="230" text-anchor="middle" font-size="9" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Cells press firmly against cell walls → stem stays upright</text>
+<line x1="325" y1="30" x2="325" y2="225" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,3" />
+<text x="490" y="20" text-anchor="middle" font-size="11.5" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Water Deficit (Wilting / Flaccid Cells)</text>
+<polygon points="405,180 455,180 448,216 412,216" fill="#d97706" opacity="0.7" stroke="#231f20" stroke-width="1.0" />
+<ellipse cx="430" cy="180" rx="25" ry="5" fill="#78350f" stroke="#231f20" stroke-width="0.9" />
+<path d="M430,180 Q428,132 454,122" fill="none" stroke="#65a30d" stroke-width="3.8" stroke-linecap="round" />
+<path d="M432,148 Q405,152 396,174 Q414,166 432,148 Z" fill="#bef264" stroke="#365314" stroke-width="1.0" />
+<path d="M442,132 Q466,142 470,165 Q452,155 442,132 Z" fill="#bef264" stroke="#365314" stroke-width="1.0" />
+<rect x="510" y="88" width="94" height="68" rx="10" fill="#fef9c3" stroke="#65a30d" stroke-width="2.0" />
+<path d="M524,104 Q557,112 590,104 Q584,122 590,140 Q557,132 524,140 Q530,122 524,104 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.0" />
+<text x="557" y="120" text-anchor="middle" font-size="8.8" font-weight="700" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Shrunk vacuole</text>
+<text x="557" y="131" text-anchor="middle" font-size="8" fill="#000000" font-family="Segoe UI, Arial, sans-serif">loss of turgor</text>
+<text x="490" y="38" text-anchor="middle" font-size="9.4" font-weight="600" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Transpiration loss &gt; water uptake</text>
+<text x="490" y="230" text-anchor="middle" font-size="9" fill="#000000" font-family="Segoe UI, Arial, sans-serif">Cells become flaccid → soft stem &amp; leaves droop</text>
+</svg>

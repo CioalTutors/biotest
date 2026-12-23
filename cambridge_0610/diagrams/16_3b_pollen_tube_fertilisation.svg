@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 14 234 166" width="234" height="166"><style>text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #000000; }</style><g transform="translate(48.0, 18.0) scale(0.92)"><path d="M20.09 153.56C33.91 153.56 37.78 153.56 37.78 149.81C37.78 139.87 12.00 140.13 12.00 116.31C12.00 82.41 37.26 84.33 37.26 65.86C37.26 49.07 14.15 34.47 21.94 24.52C27.82 17.01 31.71 22.46 48.25 22.46C61.94 22.46 67.69 15.97 72.66 21.30C83.25 32.66 57.93 43.38 57.93 64.82C57.93 79.93 81.83 82.78 81.83 114.68C81.83 137.29 58.23 140.41 58.23 148.67C58.23 153.07 62.38 152.40 74.85 152.40" fill="#dcfce7" stroke="none" /><ellipse cx="47" cy="114" rx="20" ry="24" fill="#fef9c3" /><path d="M52.57 17.23C52.57 20.12 50.23 22.46 47.34 22.46C44.45 22.46 42.11 20.12 42.11 17.23C42.11 14.34 44.45 12.00 47.34 12.00C50.23 12.00 52.57 14.34 52.57 17.23" fill="#facc15" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M20.09 153.56C33.91 153.56 37.78 153.56 37.78 149.81C37.78 139.87 12.00 140.13 12.00 116.31C12.00 82.41 37.26 84.33 37.26 65.86C37.26 49.07 14.15 34.47 21.94 24.52C27.82 17.01 31.71 22.46 48.25 22.46C61.94 22.46 67.69 15.97 72.66 21.30C83.25 32.66 57.93 43.38 57.93 64.82C57.93 79.93 81.83 82.78 81.83 114.68C81.83 137.29 58.23 140.41 58.23 148.67C58.23 153.07 62.38 152.40 74.85 152.40" fill="none" stroke="#231f20" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M47.41 20.20 L47.41 58.0 C47.41 74.0 54.0 79.0 65.5 87.5 C73.8 93.6 76.2 103.5 75.6 114.0 C74.8 127.0 68.5 135.5 57.5 137.0 C51.0 137.8 48.9 135.5 48.9 131.5 L48.9 124.8" fill="none" stroke="#d97706" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M41.29 131.29C41.43 140.92 22.07 127.86 22.07 112.48C22.07 97.11 35.98 87.63 47.73 87.63C58.09 87.63 69.89 94.79 69.89 110.42C69.89 122.21 65.25 128.00 60.04 130.65C56.73 132.33 56.10 130.17 58.27 128.50" fill="none" stroke="#231f20" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M60.90 102.02C65.02 111.16 62.47 117.83 59.18 121.97C56.27 125.61 52.70 127.11 53.78 128.96C55.52 131.93 67.10 124.76 67.10 110.55C67.10 96.34 55.09 91.57 46.72 91.57C36.89 91.57 26.80 99.70 26.80 112.46C26.80 124.63 44.90 135.66 45.96 130.25C46.51 127.40 39.81 126.11 36.16 121.42C31.64 115.60 30.29 111.58 32.88 104.35" fill="none" stroke="#231f20" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M50.84 124.84C50.84 124.84 56.73 118.96 57.90 111.01C57.90 111.01 59.08 97.77 49.66 97.18C49.66 97.18 40.25 95.12 36.72 105.71C36.72 105.71 33.77 113.07 43.19 121.31L47.02 124.84" fill="#fde68a" stroke="#231f20" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M47.02 124.84C48.25 125.53 46.79 129.14 43.60 127.14" fill="#be185d" stroke="#231f20" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M50.84 124.84C49.67 126.18 51.90 129.05 55.02 126.10" fill="#be185d" stroke="#231f20" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="65.5" cy="87.5" r="2.1" fill="#1d4ed8" /><circle cx="46.5" cy="114.0" r="3.0" fill="#be185d" /></g><g fill="none">
+    <polyline points="94,34 128,34 134,34" stroke="#ffffff" stroke-width="1.8" />
+    <polyline points="94,34 128,34 134,34" stroke="#231f20" stroke-width="0.75" />
+
+    <polyline points="82,45 58,45 52,45" stroke="#ffffff" stroke-width="1.8" />
+    <polyline points="82,45 58,45 52,45" stroke="#231f20" stroke-width="0.75" />
+
+    <polyline points="93.5,62 130,68 135,68" stroke="#ffffff" stroke-width="1.8" />
+    <polyline points="93.5,62 130,68 135,68" stroke="#231f20" stroke-width="0.75" />
+
+    <polyline points="85,78 58,82 52,82" stroke="#ffffff" stroke-width="1.8" />
+    <polyline points="85,78 58,82 52,82" stroke="#231f20" stroke-width="0.75" />
+
+    <polyline points="111,98 130,98 135,98" stroke="#ffffff" stroke-width="1.8" />
+    <polyline points="111,98 130,98 135,98" stroke="#231f20" stroke-width="0.75" />
+
+    <polyline points="91,123 130,126 135,126" stroke="#ffffff" stroke-width="1.8" />
+    <polyline points="91,123 130,126 135,126" stroke="#231f20" stroke-width="0.75" />
+
+    <polyline points="116,144 130,152 135,152" stroke="#ffffff" stroke-width="1.8" />
+    <polyline points="116,144 130,152 135,152" stroke="#231f20" stroke-width="0.75" />
+  </g>
+
+  <text x="49" y="47" font-size="7.4" font-weight="700" fill="#000000" text-anchor="end">Stigma</text>
+  <text x="49" y="84" font-size="7.4" font-weight="700" fill="#000000" text-anchor="end">Style</text>
+
+  <text x="138" y="33" font-size="7.4" font-weight="700" fill="#000000">Pollen grain</text>
+  <text x="138" y="41" font-size="6.4" fill="#000000">(germinates on stigma)</text>
+
+  <text x="138" y="67" font-size="7.4" font-weight="700" fill="#000000">Pollen tube</text>
+  <text x="138" y="75" font-size="6.4" fill="#000000">(grows down style using enzymes)</text>
+
+  <text x="138" y="97" font-size="7.4" font-weight="700" fill="#000000">Male gamete nucleus</text>
+  <text x="138" y="105" font-size="6.4" fill="#000000">(travels down tube to ovule)</text>
+
+  <text x="138" y="125" font-size="7.4" font-weight="700" fill="#000000">Ovule &amp; female nucleus</text>
+  <text x="138" y="133" font-size="6.4" fill="#000000">(fertilised via micropyle → seed)</text>
+
+  <text x="138" y="151" font-size="7.4" font-weight="700" fill="#000000">Ovary wall</text>
+  <text x="138" y="159" font-size="6.4" fill="#000000">(develops into fruit)</text>
+
+  
+  
+  
+  
+  <text x="125" y="23" font-size="10" font-weight="700" text-anchor="middle" fill="#000000">Pollen Tube Growth &amp; Fertilisation</text></svg>
