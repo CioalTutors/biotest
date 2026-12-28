@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 228" width="560" height="228">
+  <!-- Left plot: Pure substance -->
+  <text x="148" y="18" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1d4ed8" text-anchor="middle">Pure substance (e.g. pure water)</text>
+  <line x1="56" y1="62" x2="244" y2="62" stroke="#e2e8f0" stroke-width="1.0" stroke-dasharray="3 3"/>
+  <line x1="56" y1="142" x2="244" y2="142" stroke="#e2e8f0" stroke-width="1.0" stroke-dasharray="3 3"/>
+  <path d="M56 32 V186 H248" fill="none" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M62 174 L90 142 H138 L166 62 H214 L236 36" fill="none" stroke="#1d4ed8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text x="50" y="145" font-family="Segoe UI, Arial, sans-serif" font-size="8.6" fill="#475569" text-anchor="end">0 &#176;C</text>
+  <text x="50" y="65" font-family="Segoe UI, Arial, sans-serif" font-size="8.6" fill="#475569" text-anchor="end">100 &#176;C</text>
+  <text x="150" y="204" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" fill="#475569" text-anchor="middle">Time / heating</text>
+  <text x="18" y="109" transform="rotate(-90 18 109)" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#1e293b" text-anchor="middle">Temperature</text>
+
+  <text x="114" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#1d4ed8" text-anchor="middle">fixed m.p.</text>
+  <text x="122" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="8.3" fill="#475569" text-anchor="middle">flat plateau (melting)</text>
+  <text x="190" y="52" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#1d4ed8" text-anchor="middle">fixed b.p.</text>
+  <text x="202" y="76" font-family="Segoe UI, Arial, sans-serif" font-size="8.3" fill="#475569" text-anchor="middle">flat plateau (boiling)</text>
+
+  <!-- Right plot: Mixture -->
+  <text x="414" y="18" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#b45309" text-anchor="middle">Mixture (e.g. salt water)</text>
+  <line x1="322" y1="62" x2="510" y2="62" stroke="#e2e8f0" stroke-width="1.0" stroke-dasharray="3 3"/>
+  <line x1="322" y1="142" x2="510" y2="142" stroke="#e2e8f0" stroke-width="1.0" stroke-dasharray="3 3"/>
+  <path d="M322 32 V186 H514" fill="none" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M328 176 L354 156 L404 143 L432 58 L480 43 L502 28" fill="none" stroke="#d97706" stroke-width="2.3" stroke-dasharray="6 3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text x="316" y="145" font-family="Segoe UI, Arial, sans-serif" font-size="8.6" fill="#475569" text-anchor="end">0 &#176;C</text>
+  <text x="316" y="65" font-family="Segoe UI, Arial, sans-serif" font-size="8.6" fill="#475569" text-anchor="end">100 &#176;C</text>
+  <text x="416" y="204" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" fill="#475569" text-anchor="middle">Time / heating</text>
+
+  <text x="380" y="133" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#b45309" text-anchor="middle">melts over a range</text>
+  <text x="382" y="167" font-family="Segoe UI, Arial, sans-serif" font-size="8.3" fill="#475569" text-anchor="middle">(starts below 0 &#176;C)</text>
+  <text x="454" y="34" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#b45309" text-anchor="middle">boils over a range</text>
+  <text x="466" y="75" font-family="Segoe UI, Arial, sans-serif" font-size="8.3" fill="#475569" text-anchor="middle">(above 100 &#176;C)</text>
+</svg>

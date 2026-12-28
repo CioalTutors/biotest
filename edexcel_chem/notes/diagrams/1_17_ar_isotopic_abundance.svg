@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 182" width="480" height="182">
+  <!-- Axes -->
+  <line x1="74" y1="20" x2="74" y2="140" stroke="#334155" stroke-width="1.2"/>
+  <line x1="74" y1="140" x2="424" y2="140" stroke="#334155" stroke-width="1.2"/>
+
+  <!-- Exact proportional Y grid (35px per 25%) -->
+  <line x1="74" y1="35" x2="416" y2="35" stroke="#e2e8f0" stroke-width="0.8" stroke-dasharray="3 3"/>
+  <text x="66" y="38" font-family="Segoe UI, Arial, sans-serif" font-size="8.6" fill="#64748b" text-anchor="end">75%</text>
+  <line x1="74" y1="70" x2="416" y2="70" stroke="#e2e8f0" stroke-width="0.8" stroke-dasharray="3 3"/>
+  <text x="66" y="73" font-family="Segoe UI, Arial, sans-serif" font-size="8.6" fill="#64748b" text-anchor="end">50%</text>
+  <line x1="74" y1="105" x2="416" y2="105" stroke="#e2e8f0" stroke-width="0.8" stroke-dasharray="3 3"/>
+  <text x="66" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="8.6" fill="#64748b" text-anchor="end">25%</text>
+  <text x="66" y="143" font-family="Segoe UI, Arial, sans-serif" font-size="8.6" fill="#64748b" text-anchor="end">0%</text>
+  <text x="28" y="82" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="600" fill="#334155" text-anchor="middle" transform="rotate(-90 28 82)">Abundance (%)</text>
+
+  <!-- Crisp flat-bottomed bars in unified teal palette (35 at x=152, 37 at x=340 -> 94px per unit mass) -->
+  <rect x="135" y="35" width="34" height="105" fill="#0f766e" fill-opacity="0.84" stroke="#115e59" stroke-width="0.8"/>
+  <text x="152" y="27" font-family="Segoe UI, Arial, sans-serif" font-size="9.4" font-weight="700" fill="#0f766e" text-anchor="middle">&#179;&#8309;Cl (75%)</text>
+
+  <rect x="323" y="105" width="34" height="35" fill="#14b8a6" fill-opacity="0.72" stroke="#0f766e" stroke-width="0.8"/>
+  <text x="340" y="97" font-family="Segoe UI, Arial, sans-serif" font-size="9.4" font-weight="700" fill="#0f766e" text-anchor="middle">&#179;&#8311;Cl (25%)</text>
+
+  <!-- Unweighted 50/50 midpoint 36.0 at x=246 -->
+  <line x1="246" y1="88" x2="246" y2="140" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 2"/>
+  <text x="246" y="82" font-family="Segoe UI, Arial, sans-serif" font-size="8.0" fill="#64748b" text-anchor="middle">midpoint</text>
+  <text x="246" y="155" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" fill="#64748b" text-anchor="middle">36.0</text>
+
+  <!-- Weighted average Ar = 35.5 at x=199 (1/4 way from 35 to 37), clean label without box -->
+  <text x="199" y="48" font-family="Segoe UI, Arial, sans-serif" font-size="9.4" font-weight="700" fill="#b91c1c" text-anchor="middle">A&#7523; = 35.5</text>
+  <text x="199" y="59" font-family="Segoe UI, Arial, sans-serif" font-size="8.0" fill="#64748b" text-anchor="middle">(closer to 35)</text>
+  <line x1="199" y1="65" x2="199" y2="138" stroke="#b91c1c" stroke-width="1.5"/>
+  <polygon points="199,140 195.8,133 202.2,133" fill="#b91c1c"/>
+
+  <!-- X-axis ticks & labels -->
+  <line x1="152" y1="140" x2="152" y2="144" stroke="#334155" stroke-width="1.1"/>
+  <line x1="199" y1="140" x2="199" y2="144" stroke="#b91c1c" stroke-width="1.1"/>
+  <line x1="246" y1="140" x2="246" y2="144" stroke="#94a3b8" stroke-width="1.0"/>
+  <line x1="340" y1="140" x2="340" y2="144" stroke="#334155" stroke-width="1.1"/>
+
+  <text x="152" y="155" font-family="Segoe UI, Arial, sans-serif" font-size="9.4" font-weight="700" fill="#0f172a" text-anchor="middle">35</text>
+  <text x="199" y="155" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#b91c1c" text-anchor="middle">35.5</text>
+  <text x="340" y="155" font-family="Segoe UI, Arial, sans-serif" font-size="9.4" font-weight="700" fill="#0f172a" text-anchor="middle">37</text>
+  <text x="246" y="173" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="600" fill="#334155" text-anchor="middle">Isotopic mass</text>
+</svg>

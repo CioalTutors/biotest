@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="chrom-svg" class="play" viewBox="0 0 435 244" width="435" height="244">
+  <defs>
+    <clipPath id="clip-paper"><rect x="135" y="42" width="52" height="122"/></clipPath>
+    <style>
+      @keyframes solFront { 0%,8%{transform:translateY(88px)} 100%{transform:translateY(0)} }
+      @keyframes spotFast { 0%,12%{transform:translateY(0);opacity:0.9} 100%{transform:translateY(-72px);opacity:0.9} }
+      @keyframes spotMed  { 0%,12%{transform:translateY(0);opacity:0.9} 100%{transform:translateY(-46px);opacity:0.9} }
+      @keyframes spotSlow { 0%,12%{transform:translateY(0);opacity:0.9} 100%{transform:translateY(-22px);opacity:0.9} }
+      .play .sf-rise { animation: solFront 5.5s ease-in-out forwards; }
+      .play .s-fast { animation: spotFast 5.5s ease-in-out forwards; }
+      .play .s-med  { animation: spotMed 5.5s ease-in-out forwards; }
+      .play .s-slow { animation: spotSlow 5.5s ease-in-out forwards; }
+      .paused .sf-rise,
+      .paused .s-fast,
+      .paused .s-med,
+      .paused .s-slow { animation-play-state: paused; }
+      .ctrl-btn { cursor: pointer; user-select: none; }
+      .ctrl-bg { transition: fill 0.15s ease; }
+      #btn-ctrl:hover .ctrl-bg { fill: #166534; }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+
+  <!-- Lid on beaker -->
+  <rect x="110" y="34" width="102" height="6" rx="2" fill="#e2e8f0" stroke="#334155" stroke-width="1.2"/>
+
+  <!-- Beaker interior solvent pool (BELOW baseline) -->
+  <path d="M119 152 H203 V178 C203 182 200 185 196 185 H126 C122 185 119 182 119 178 Z" fill="#bae6fd" stroke="none"/>
+  <line x1="119" y1="152" x2="203" y2="152" stroke="#0284c7" stroke-width="1.15"/>
+  <!-- Beaker glass outline -->
+  <path d="M113 40 C116.5 40 119 42.5 119 46 V178 C119 182 122 185 126 185 H196 C200 185 203 182 203 178 V46 C203 42.5 205.5 40 209 40" fill="none" stroke="#263347" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Chromatography paper suspended vertically inside beaker -->
+  <rect x="135" y="42" width="52" height="122" fill="#fffdf9" stroke="#475569" stroke-width="1.1"/>
+  <g clip-path="url(#clip-paper)">
+    <g id="sf-main" class="sf-rise">
+      <rect x="135" y="56" width="52" height="108" fill="#e0f2fe" fill-opacity="0.55"/>
+      <line x1="135" y1="56" x2="187" y2="56" stroke="#0284c7" stroke-width="1.2" stroke-dasharray="3 2"/>
+    </g>
+    <line x1="135" y1="144" x2="187" y2="144" stroke="#334155" stroke-width="1.1"/>
+    <circle class="s-fast" cx="161" cy="144" r="3.1" fill="#2563eb"/>
+    <circle class="s-med"  cx="161" cy="144" r="3.1" fill="#16a34a"/>
+    <circle class="s-slow" cx="161" cy="144" r="3.1" fill="#dc2626"/>
+  </g>
+
+  <!-- Right-side labels: open vertical track between lid and solvent level for rising front label -->
+  <line x1="204" y1="36" x2="232" y2="32" stroke="#475569" stroke-width="1"/>
+  <text x="236" y="32" font-family="Segoe UI, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#0f172a">lid / watch glass</text>
+  <text x="236" y="43" font-family="Segoe UI, Arial, sans-serif" font-size="8.4" fill="#475569">(stops solvent evaporating)</text>
+
+  <g class="sf-rise">
+    <line x1="187" y1="56" x2="232" y2="56" stroke="#0284c7" stroke-width="1.15"/>
+    <text x="236" y="56" font-family="Segoe UI, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#0284c7">solvent front</text>
+    <text x="236" y="67" font-family="Segoe UI, Arial, sans-serif" font-size="8.3" fill="#475569">(remove before reaching top)</text>
+  </g>
+
+  <line x1="196" y1="173" x2="232" y2="173" stroke="#0284c7" stroke-width="1"/>
+  <text x="236" y="173" font-family="Segoe UI, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#0369a1">solvent level</text>
+  <text x="236" y="184" font-family="Segoe UI, Arial, sans-serif" font-size="8.4" fill="#475569">(kept BELOW baseline so dyes</text>
+  <text x="236" y="194" font-family="Segoe UI, Arial, sans-serif" font-size="8.4" fill="#475569">do not wash directly into solvent)</text>
+
+  <!-- Left-side labels -->
+  <text x="98" y="66" font-family="Segoe UI, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="end">chromatography</text>
+  <text x="98" y="77" font-family="Segoe UI, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="end">paper</text>
+  <line x1="102" y1="70" x2="135" y2="70" stroke="#475569" stroke-width="1"/>
+
+  <text x="98" y="141" font-family="Segoe UI, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="end">pencil baseline</text>
+  <text x="98" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="8.3" fill="#475569" text-anchor="end">(graphite is insoluble)</text>
+  <line x1="102" y1="144" x2="135" y2="144" stroke="#334155" stroke-width="1"/>
+
+  <!-- Smart icon-only control pill: Pause (running) <-> Play (paused) -> Replay (ended) -->
+  <g id="btn-ctrl" class="ctrl-btn" aria-label="Pause, play, or replay chromatography animation">
+    <title id="btn-title">Pause</title>
+    <rect class="ctrl-bg" x="200.5" y="212" width="34" height="22" rx="11" fill="#15803d"/>
+    <g id="ico-pause" display="inline" pointer-events="none">
+      <rect x="213.6" y="218.6" width="2.6" height="8.8" rx="0.8" fill="#ffffff"/>
+      <rect x="218.8" y="218.6" width="2.6" height="8.8" rx="0.8" fill="#ffffff"/>
+    </g>
+    <polygon id="ico-play" points="214.8,218.2 214.8,227.8 222.4,223" fill="#ffffff" display="none" pointer-events="none"/>
+    <g id="ico-replay" display="none" pointer-events="none">
+      <path d="M220.8 226.8 A5.0 5.0 0 1 1 221.0 219.5" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round"/>
+      <polygon points="223.5,222.3 223.2,216.9 218.3,221.6" fill="#ffffff"/>
+    </g>
+  </g>
+
+  <script><![CDATA[
+    (function () {
+      var root = document.getElementById('chrom-svg');
+      var sfMain = document.getElementById('sf-main');
+      var btn = document.getElementById('btn-ctrl');
+      var ttl = document.getElementById('btn-title');
+      var iPause = document.getElementById('ico-pause');
+      var iPlay = document.getElementById('ico-play');
+      var iReplay = document.getElementById('ico-replay');
+      var state = 'playing';
+
+      function setMode(next) {
+        state = next;
+        iPause.setAttribute('display', next === 'playing' ? 'inline' : 'none');
+        iPlay.setAttribute('display', next === 'paused' ? 'inline' : 'none');
+        iReplay.setAttribute('display', next === 'ended' ? 'inline' : 'none');
+        if (ttl) ttl.textContent = next === 'playing' ? 'Pause' : (next === 'paused' ? 'Play' : 'Replay');
+        root.setAttribute('data-state', next);
+      }
+
+      if (sfMain) {
+        sfMain.addEventListener('animationend', function () {
+          setMode('ended');
+        });
+      }
+
+      if (btn && root) {
+        btn.addEventListener('click', function () {
+          if (state === 'playing') {
+            root.classList.add('paused');
+            setMode('paused');
+          } else if (state === 'paused') {
+            root.classList.remove('paused');
+            setMode('playing');
+          } else {
+            root.classList.remove('paused');
+            root.classList.remove('play');
+            void root.getBoundingClientRect();
+            root.classList.add('play');
+            setMode('playing');
+          }
+        });
+      }
+
+      setMode('playing');
+    })();
+  ]]></script>
+</svg>

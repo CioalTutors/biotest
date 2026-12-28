@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 170" width="520" height="170">
+  <text x="260" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="700" fill="#0f172a" text-anchor="middle">At rtp (20 &#176;C, 1 atm), 1 mole of ANY gas occupies 24 dm&#179; (24 000 cm&#179;)</text>
+  <line x1="69" y1="40" x2="139" y2="40" stroke="#334155" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M73 40 V97 Q73 102 78 102 H130 Q135 102 135 97 V40" fill="none" stroke="#334155" stroke-width="1.2"/>
+  <circle cx="84.7" cy="57.0" r="2.6" fill="#0f766e"/>
+  <circle cx="89.3" cy="57.0" r="2.6" fill="#0f766e"/>
+  <circle cx="116.7" cy="53.0" r="2.6" fill="#0f766e"/>
+  <circle cx="121.3" cy="53.0" r="2.6" fill="#0f766e"/>
+  <circle cx="97.7" cy="71.0" r="2.6" fill="#0f766e"/>
+  <circle cx="102.3" cy="71.0" r="2.6" fill="#0f766e"/>
+  <circle cx="82.7" cy="87.0" r="2.6" fill="#0f766e"/>
+  <circle cx="87.3" cy="87.0" r="2.6" fill="#0f766e"/>
+  <circle cx="118.7" cy="85.0" r="2.6" fill="#0f766e"/>
+  <circle cx="123.3" cy="85.0" r="2.6" fill="#0f766e"/>
+  <text x="104" y="121" font-family="Segoe UI, Arial, sans-serif" font-size="10.4" font-weight="700" fill="#0f172a" text-anchor="middle">1 mol H&#8322;</text>
+  <text x="104" y="135" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" fill="#475569" text-anchor="middle">mass = 2.0 g</text>
+  <text x="104" y="149" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#0f766e" text-anchor="middle">volume = 24 dm&#179;</text>
+  <line x1="225" y1="40" x2="295" y2="40" stroke="#334155" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M229 40 V97 Q229 102 234 102 H286 Q291 102 291 97 V40" fill="none" stroke="#334155" stroke-width="1.2"/>
+  <circle cx="243.0" cy="57.0" r="4.0" fill="#0369a1"/>
+  <circle cx="239.2" cy="60.2" r="2.2" fill="#e2e8f0" stroke="#334155" stroke-width="0.6"/>
+  <circle cx="246.8" cy="60.2" r="2.2" fill="#e2e8f0" stroke="#334155" stroke-width="0.6"/>
+  <circle cx="243.0" cy="52.8" r="2.2" fill="#e2e8f0" stroke="#334155" stroke-width="0.6"/>
+  <circle cx="275.0" cy="53.0" r="4.0" fill="#0369a1"/>
+  <circle cx="271.2" cy="56.2" r="2.2" fill="#e2e8f0" stroke="#334155" stroke-width="0.6"/>
+  <circle cx="278.8" cy="56.2" r="2.2" fill="#e2e8f0" stroke="#334155" stroke-width="0.6"/>
+  <circle cx="275.0" cy="48.8" r="2.2" fill="#e2e8f0" stroke="#334155" stroke-width="0.6"/>
+  <circle cx="256.0" cy="71.0" r="4.0" fill="#0369a1"/>
+  <circle cx="252.2" cy="74.2" r="2.2" fill="#e2e8f0" stroke="#334155" stroke-width="0.6"/>
+  <circle cx="259.8" cy="74.2" r="2.2" fill="#e2e8f0" stroke="#334155" stroke-width="0.6"/>
+  <circle cx="256.0" cy="66.8" r="2.2" fill="#e2e8f0" stroke="#334155" stroke-width="0.6"/>
+  <circle cx="241.0" cy="87.0" r="4.0" fill="#0369a1"/>
+  <circle cx="237.2" cy="90.2" r="2.2" fill="#e2e8f0" stroke="#334155" stroke-width="0.6"/>
+  <circle cx="244.8" cy="90.2" r="2.2" fill="#e2e8f0" stroke="#334155" stroke-width="0.6"/>
+  <circle cx="241.0" cy="82.8" r="2.2" fill="#e2e8f0" stroke="#334155" stroke-width="0.6"/>
+  <circle cx="277.0" cy="85.0" r="4.0" fill="#0369a1"/>
+  <circle cx="273.2" cy="88.2" r="2.2" fill="#e2e8f0" stroke="#334155" stroke-width="0.6"/>
+  <circle cx="280.8" cy="88.2" r="2.2" fill="#e2e8f0" stroke="#334155" stroke-width="0.6"/>
+  <circle cx="277.0" cy="80.8" r="2.2" fill="#e2e8f0" stroke="#334155" stroke-width="0.6"/>
+  <text x="260" y="121" font-family="Segoe UI, Arial, sans-serif" font-size="10.4" font-weight="700" fill="#0f172a" text-anchor="middle">1 mol NH&#8323;</text>
+  <text x="260" y="135" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" fill="#475569" text-anchor="middle">mass = 17.0 g</text>
+  <text x="260" y="149" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#0369a1" text-anchor="middle">volume = 24 dm&#179;</text>
+  <line x1="381" y1="40" x2="451" y2="40" stroke="#334155" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M385 40 V97 Q385 102 390 102 H442 Q447 102 447 97 V40" fill="none" stroke="#334155" stroke-width="1.2"/>
+  <circle cx="393.8" cy="57.0" r="3.6" fill="#dc2626"/>
+  <circle cx="404.2" cy="57.0" r="3.6" fill="#dc2626"/>
+  <circle cx="399.0" cy="57.0" r="4.1" fill="#334155"/>
+  <circle cx="425.8" cy="53.0" r="3.6" fill="#dc2626"/>
+  <circle cx="436.2" cy="53.0" r="3.6" fill="#dc2626"/>
+  <circle cx="431.0" cy="53.0" r="4.1" fill="#334155"/>
+  <circle cx="406.8" cy="71.0" r="3.6" fill="#dc2626"/>
+  <circle cx="417.2" cy="71.0" r="3.6" fill="#dc2626"/>
+  <circle cx="412.0" cy="71.0" r="4.1" fill="#334155"/>
+  <circle cx="391.8" cy="87.0" r="3.6" fill="#dc2626"/>
+  <circle cx="402.2" cy="87.0" r="3.6" fill="#dc2626"/>
+  <circle cx="397.0" cy="87.0" r="4.1" fill="#334155"/>
+  <circle cx="427.8" cy="85.0" r="3.6" fill="#dc2626"/>
+  <circle cx="438.2" cy="85.0" r="3.6" fill="#dc2626"/>
+  <circle cx="433.0" cy="85.0" r="4.1" fill="#334155"/>
+  <text x="416" y="121" font-family="Segoe UI, Arial, sans-serif" font-size="10.4" font-weight="700" fill="#0f172a" text-anchor="middle">1 mol CO&#8322;</text>
+  <text x="416" y="135" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" fill="#475569" text-anchor="middle">mass = 44.0 g</text>
+  <text x="416" y="149" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#b45309" text-anchor="middle">volume = 24 dm&#179;</text>
+  <text x="260" y="165" font-family="Segoe UI, Arial, sans-serif" font-size="8.4" fill="#64748b" text-anchor="middle">Gas volume depends on empty space between molecules, not molecule size or mass</text>
+</svg>

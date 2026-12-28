@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 184" width="530" height="184">
+  <text x="90" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="middle">Lithium (Z = 3)</text>
+  <text x="90.0" y="81.8" font-family="Segoe UI, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#0f172a" text-anchor="middle">Li</text>
+  <circle cx="90.0" cy="78.0" r="15.0" fill="none" stroke="#94a3b8" stroke-width="0.95"/>
+  <path d="M87.80 60.80 L92.20 65.20 M87.80 65.20 L92.20 60.80" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M87.80 90.80 L92.20 95.20 M87.80 95.20 L92.20 90.80" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <circle cx="90.0" cy="78.0" r="27.5" fill="none" stroke="#94a3b8" stroke-width="0.95"/>
+  <path d="M87.40 102.90 L92.60 108.10 M87.40 108.10 L92.60 102.90" stroke="#b91c1c" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="90" y="148" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#0f766e" text-anchor="middle">2,1</text>
+
+  <text x="252" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="middle">Sulfur (Z = 16)</text>
+  <text x="252.0" y="81.8" font-family="Segoe UI, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#0f172a" text-anchor="middle">S</text>
+  <circle cx="252.0" cy="78.0" r="15.0" fill="none" stroke="#94a3b8" stroke-width="0.95"/>
+  <path d="M249.80 60.80 L254.20 65.20 M249.80 65.20 L254.20 60.80" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M249.80 90.80 L254.20 95.20 M249.80 95.20 L254.20 90.80" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <circle cx="252.0" cy="78.0" r="27.5" fill="none" stroke="#94a3b8" stroke-width="0.95"/>
+  <path d="M246.05 48.10 L251.25 53.30 M246.05 53.30 L251.25 48.10" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M252.75 48.10 L257.95 53.30 M252.75 53.30 L257.95 48.10" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M276.70 72.05 L281.90 77.25 M276.70 77.25 L281.90 72.05" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M276.70 78.75 L281.90 83.95 M276.70 83.95 L281.90 78.75" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M252.75 102.70 L257.95 107.90 M252.75 107.90 L257.95 102.70" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M246.05 102.70 L251.25 107.90 M246.05 107.90 L251.25 102.70" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M222.10 78.75 L227.30 83.95 M222.10 83.95 L227.30 78.75" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M222.10 72.05 L227.30 77.25 M222.10 77.25 L227.30 72.05" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <circle cx="252.0" cy="78.0" r="40.0" fill="none" stroke="#94a3b8" stroke-width="0.95"/>
+  <path d="M242.45 36.01 L247.65 41.21 M242.45 41.21 L247.65 36.01" stroke="#b91c1c" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M256.35 36.01 L261.55 41.21 M256.35 41.21 L261.55 36.01" stroke="#b91c1c" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M256.35 114.79 L261.55 119.99 M256.35 119.99 L261.55 114.79" stroke="#b91c1c" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M242.45 114.79 L247.65 119.99 M242.45 119.99 L247.65 114.79" stroke="#b91c1c" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M209.40 75.40 L214.60 80.60 M209.40 80.60 L214.60 75.40" stroke="#b91c1c" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M289.40 75.40 L294.60 80.60 M289.40 80.60 L294.60 75.40" stroke="#b91c1c" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="252" y="148" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#0f766e" text-anchor="middle">2,8,6</text>
+
+  <text x="430" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="middle">Calcium (Z = 20)</text>
+  <text x="430.0" y="81.8" font-family="Segoe UI, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#0f172a" text-anchor="middle">Ca</text>
+  <circle cx="430.0" cy="78.0" r="14.5" fill="none" stroke="#94a3b8" stroke-width="0.95"/>
+  <path d="M427.80 61.30 L432.20 65.70 M427.80 65.70 L432.20 61.30" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M427.80 90.30 L432.20 94.70 M427.80 94.70 L432.20 90.30" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <circle cx="430.0" cy="78.0" r="26.7" fill="none" stroke="#94a3b8" stroke-width="0.95"/>
+  <path d="M424.15 48.90 L429.35 54.10 M424.15 54.10 L429.35 48.90" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M430.65 48.90 L435.85 54.10 M430.65 54.10 L435.85 48.90" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M453.90 72.15 L459.10 77.35 M453.90 77.35 L459.10 72.15" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M453.90 78.65 L459.10 83.85 M453.90 83.85 L459.10 78.65" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M430.65 101.90 L435.85 107.10 M430.65 107.10 L435.85 101.90" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M424.15 101.90 L429.35 107.10 M424.15 107.10 L429.35 101.90" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M400.90 78.65 L406.10 83.85 M400.90 83.85 L406.10 78.65" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M400.90 72.15 L406.10 77.35 M400.90 77.35 L406.10 72.15" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <circle cx="430.0" cy="78.0" r="38.9" fill="none" stroke="#94a3b8" stroke-width="0.95"/>
+  <path d="M422.66 36.79 L427.86 41.99 M422.66 41.99 L427.86 36.79" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M432.14 36.79 L437.34 41.99 M432.14 41.99 L437.34 36.79" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M466.01 70.66 L471.21 75.86 M466.01 75.86 L471.21 70.66" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M466.01 80.14 L471.21 85.34 M466.01 85.34 L471.21 80.14" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M432.14 114.01 L437.34 119.21 M432.14 119.21 L437.34 114.01" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M422.66 114.01 L427.86 119.21 M422.66 119.21 L427.86 114.01" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M388.79 80.14 L393.99 85.34 M388.79 85.34 L393.99 80.14" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M388.79 70.66 L393.99 75.86 M388.79 75.86 L393.99 70.66" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <circle cx="430.0" cy="78.0" r="51.1" fill="none" stroke="#94a3b8" stroke-width="0.95"/>
+  <path d="M427.40 24.30 L432.60 29.50 M427.40 29.50 L432.60 24.30" stroke="#b91c1c" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M427.40 126.50 L432.60 131.70 M427.40 131.70 L432.60 126.50" stroke="#b91c1c" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="430" y="148" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#0f766e" text-anchor="middle">2,8,8,2</text>
+
+  <text x="265" y="172" font-family="Segoe UI, Arial, sans-serif" font-size="8.6" fill="#475569" text-anchor="middle">Shell order (elements 1&#8211;20): fill inner shell first &#8594; max 2 (1st), 8 (2nd), 8 (3rd), then 4th</text>
+</svg>

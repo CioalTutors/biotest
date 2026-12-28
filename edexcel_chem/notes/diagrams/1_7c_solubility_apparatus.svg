@@ -1,0 +1,387 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 276" width="400" height="276">
+  <defs>
+    <clipPath id="clip-tube"><path d="M177.2 62 V166.5 C177.2 173.5 182.9 179.2 190 179.2 C197.1 179.2 202.8 173.5 202.8 166.5 V62 Z"/></clipPath>
+    <clipPath id="clip-flask"><path d="M180 124 V142 L159 182 C157.5 185 159.5 189 163 189 H217 C220.5 189 222.5 185 221 182 L200 142 V124 Z"/></clipPath>
+    <clipPath id="clip-pour-flask"><path d="M-8 -30 V-13 L-26 22 C-27.5 25 -25.5 28 -22 28 H22 C25.5 28 27.5 25 26 22 L8 -13 V-30 Z"/></clipPath>
+    <clipPath id="clip-basin-s4"><path d="M150.5 119.5 Q190 145.5 229.5 119.5 Z"/></clipPath>
+    <clipPath id="clip-basin-s5"><path d="M150.5 119.5 Q190 145.5 229.5 119.5 Z"/></clipPath>
+    <style>
+      .glass { fill: none; stroke: #263347; stroke-width: 1.3; stroke-linecap: round; stroke-linejoin: round; }
+      .lbl-bold { font-family: "Segoe UI", Arial, sans-serif; font-size: 9.5px; font-weight: 700; fill: #263347; }
+      .lbl-sub { font-family: "Segoe UI", Arial, sans-serif; font-size: 8.3px; fill: #475569; }
+      .st-title { font-family: "Segoe UI", Arial, sans-serif; font-size: 10.8px; font-weight: 700; fill: #1d4ed8; text-anchor: middle; }
+      .lcd-txt { font-family: "Consolas", "Courier New", monospace; font-size: 10.5px; font-weight: 700; fill: #0f172a; text-anchor: middle; }
+      .hand-hdr { font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", Georgia, cursive; font-size: 10.5px; font-weight: 700; fill: #1e3a8a; }
+      .hand-ln { font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", Georgia, cursive; font-size: 11px; fill: #0f172a; }
+      .hand-ans { font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", Georgia, cursive; font-size: 11.4px; font-weight: 700; fill: #1d4ed8; }
+
+      /* Active stage visibility (toggled via JS buttons) */
+      .stage-panel { display: none; }
+      .stage-panel.active { display: block; }
+
+      /* Local animations per active stage */
+      @keyframes mercCol { 0%{transform:scaleY(0.55)} 100%{transform:scaleY(1)} }
+      @keyframes heatPulse { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-3px)} }
+      @keyframes filtDrop { 0%{transform:translateY(0);opacity:0} 20%{transform:translateY(0);opacity:1} 82%{transform:translateY(36px);opacity:0.95} 100%{transform:translateY(42px);opacity:0} }
+      @keyframes flaskRise { 0%{transform:translateY(20px)} 100%{transform:translateY(0)} }
+      @keyframes pourStream { 0%{opacity:0;transform:scaleY(0.1)} 20%,85%{opacity:0.95;transform:scaleY(1)} 100%{opacity:0.75;transform:scaleY(1)} }
+      @keyframes pourBasinRise { 0%{transform:translateY(14px)} 100%{transform:translateY(0)} }
+      @keyframes s5BasinEvap { 0%{transform:translateY(0);opacity:0.95} 100%{transform:translateY(17px);opacity:0} }
+      @keyframes steamUp { 0%{transform:translateY(8px);opacity:0} 40%{transform:translateY(-4px);opacity:0.78} 100%{transform:translateY(-18px);opacity:0} }
+      @keyframes dryCry { 0%,35%{opacity:0} 100%{opacity:1} }
+
+      /* Stage 6: crisp 14s hand-scribed solution with 2.0s pause after each line */
+      @keyframes wMask1 { 0%,2%{transform:scaleX(1)} 10%,100%{transform:scaleX(0)} }
+      @keyframes wMask2 { 0%,24%{transform:scaleX(1)} 32%,100%{transform:scaleX(0)} }
+      @keyframes wMask3 { 0%,46%{transform:scaleX(1)} 55%,100%{transform:scaleX(0)} }
+      @keyframes wMask4 { 0%,69%{transform:scaleX(1)} 78%,100%{transform:scaleX(0)} }
+      @keyframes ansBox { 0%,78%{opacity:0;transform:scale(0.96)} 83%,100%{opacity:1;transform:scale(1)} }
+      @keyframes penMove {
+        0%         { transform: translate(70px, 78px); opacity: 0; }
+        2%         { transform: translate(70px, 78px); opacity: 1; }
+        10%        { transform: translate(296px, 78px); opacity: 1; }
+        23.5%      { transform: translate(296px, 78px); opacity: 1; }
+        24%        { transform: translate(70px, 111px); opacity: 1; }
+        32%        { transform: translate(298px, 111px); opacity: 1; }
+        45.5%      { transform: translate(298px, 111px); opacity: 1; }
+        46%        { transform: translate(70px, 144px); opacity: 1; }
+        55%        { transform: translate(292px, 144px); opacity: 1; }
+        68.5%      { transform: translate(292px, 144px); opacity: 1; }
+        69%        { transform: translate(84px, 175px); opacity: 1; }
+        78%        { transform: translate(278px, 175px); opacity: 1; }
+        81%,100%   { transform: translate(284px, 168px); opacity: 0; }
+      }
+
+      .stage-panel.active .merc { transform-origin: 190px 158px; animation: mercCol 1.8s ease-out forwards; }
+      .stage-panel.active .heat-arrow { animation: heatPulse 1.1s ease-in-out infinite; }
+      .stage-panel.active .fdrop { animation: filtDrop 1.4s ease-in infinite; }
+      .stage-panel.active .flask-liq { animation: flaskRise 2.4s ease-out forwards; }
+      .stage-panel.active .pstream { transform-origin: 186px 90px; animation: pourStream 2.4s ease-out forwards; }
+      .stage-panel.active .s4-liq { animation: pourBasinRise 2.4s ease-out forwards; }
+      .stage-panel.active .s5-liq { animation: s5BasinEvap 2.8s ease-in-out forwards; }
+      .stage-panel.active .steam { animation: steamUp 2.2s ease-out infinite; }
+      .stage-panel.active .dry-crystals { animation: dryCry 2.8s ease-in-out forwards; }
+
+      .stage-panel.active .wm1 { transform-origin: 296px 72px; animation: wMask1 14s linear forwards; }
+      .stage-panel.active .wm2 { transform-origin: 302px 105px; animation: wMask2 14s linear forwards; }
+      .stage-panel.active .wm3 { transform-origin: 292px 138px; animation: wMask3 14s linear forwards; }
+      .stage-panel.active .wm4 { transform-origin: 278px 171px; animation: wMask4 14s linear forwards; }
+      .stage-panel.active .ans-hl { transform-origin: 185px 173px; animation: ansBox 14s ease-out forwards; }
+      .stage-panel.active .pen { animation: penMove 14s linear forwards; }
+
+      /* Bottom UI controls */
+      .ctrl-btn { cursor: pointer; user-select: none; }
+      .ctrl-btn.disabled { opacity: 0.42; cursor: default; }
+      .ctrl-bg { transition: fill 0.15s ease; }
+      #btn-prev:not(.disabled):hover .ctrl-bg { fill: #f1f5f9; }
+      #btn-next:hover .ctrl-bg { fill: #166534; }
+      #btn-auto:hover .ctrl-bg { fill: #ecfdf5; }
+      .ctrl-txt { font-family: "Segoe UI", Arial, sans-serif; font-size: 9.6px; font-weight: 700; text-anchor: middle; pointer-events: none; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .stage-panel.active * { animation: none !important; }
+        .stage-panel.active .wm1,
+        .stage-panel.active .wm2,
+        .stage-panel.active .wm3,
+        .stage-panel.active .wm4 { transform: scaleX(0) !important; }
+        .stage-panel.active .pen { opacity: 0 !important; }
+        .stage-panel.active .dry-crystals { opacity: 1 !important; }
+        .stage-panel.active .s5-liq { opacity: 0 !important; }
+      }
+    </style>
+  </defs>
+
+  <g transform="translate(10,0)">
+    <!-- ==================== STAGE 1 ==================== -->
+    <g id="stage-1" class="stage-panel active">
+      <path d="M148 118 H232 V190 C232 194 229 197 225 197 H155 C151 197 148 194 148 190 Z" fill="#e6f5ff"/>
+      <line x1="148" y1="118" x2="232" y2="118" stroke="#263347" stroke-width="1.1"/>
+      <path class="glass" d="M144 96 C146.5 96 148 98 148 100 V190 C148 194.5 151.2 197 155 197 H225 C228.8 197 232 194.5 232 190 V100 C232 98 233.5 96 236 96"/>
+      <g clip-path="url(#clip-tube)">
+        <rect x="176" y="138" width="28" height="44" fill="#c7e6fc"/>
+        <line x1="176" y1="138" x2="204" y2="138" stroke="#263347" stroke-width="1.0"/>
+        <circle cx="183" cy="171" r="2.0" fill="#2563eb"/><circle cx="186" cy="174" r="2.0" fill="#2563eb"/><circle cx="190" cy="175" r="2.0" fill="#2563eb"/><circle cx="194" cy="174" r="2.0" fill="#2563eb"/><circle cx="197" cy="171" r="2.0" fill="#2563eb"/><circle cx="185" cy="169" r="2.0" fill="#2563eb"/><circle cx="189" cy="171" r="2.0" fill="#2563eb"/><circle cx="193" cy="171" r="2.0" fill="#2563eb"/><circle cx="195" cy="168" r="2.0" fill="#2563eb"/><circle cx="187" cy="167" r="2.0" fill="#2563eb"/><circle cx="191" cy="168" r="2.0" fill="#2563eb"/>
+      </g>
+      <path class="glass" d="M173.5 52 C175.8 52 177.2 54 177.2 56 V166.5 C177.2 173.5 182.9 179.2 190 179.2 C197.1 179.2 202.8 173.5 202.8 166.5 V56 C202.8 54 204.2 52 206.5 52"/>
+      <rect x="186.8" y="20" width="6.4" height="143" rx="3.2" fill="#ffffff" stroke="#263347" stroke-width="1.15"/>
+      <line x1="191.5" y1="44" x2="195.2" y2="44" stroke="#475569" stroke-width="0.7"/><line x1="191.5" y1="54" x2="195.2" y2="54" stroke="#475569" stroke-width="0.7"/><line x1="191.5" y1="64" x2="195.2" y2="64" stroke="#475569" stroke-width="0.7"/><line x1="191.5" y1="74" x2="195.2" y2="74" stroke="#475569" stroke-width="0.7"/><line x1="191.5" y1="84" x2="195.2" y2="84" stroke="#475569" stroke-width="0.7"/><line x1="191.5" y1="94" x2="195.2" y2="94" stroke="#475569" stroke-width="0.7"/><line x1="191.5" y1="104" x2="195.2" y2="104" stroke="#475569" stroke-width="0.7"/><line x1="191.5" y1="114" x2="195.2" y2="114" stroke="#475569" stroke-width="0.7"/><line x1="191.5" y1="124" x2="195.2" y2="124" stroke="#475569" stroke-width="0.7"/><line x1="191.5" y1="134" x2="195.2" y2="134" stroke="#475569" stroke-width="0.7"/><line x1="191.5" y1="144" x2="195.2" y2="144" stroke="#475569" stroke-width="0.7"/>
+      <rect class="merc" x="188.9" y="76" width="2.2" height="82" rx="1.1" fill="#dc2626"/>
+      <circle cx="190" cy="159.5" r="4.3" fill="#dc2626" stroke="#263347" stroke-width="1.05"/>
+      <line x1="135" y1="36" x2="186" y2="36" stroke="#475569" stroke-width="1"/>
+      <text class="lbl-bold" x="130" y="39" fill="#b91c1c" text-anchor="end">thermometer</text>
+      <line x1="203" y1="78" x2="245" y2="78" stroke="#475569" stroke-width="1"/>
+      <text class="lbl-bold" x="251" y="81">boiling tube</text>
+      <line x1="120" y1="145" x2="160" y2="145" stroke="#475569" stroke-width="1"/>
+      <text class="lbl-bold" x="115" y="148" fill="#1d4ed8" text-anchor="end">water bath</text>
+      <line x1="198" y1="171" x2="245" y2="171" stroke="#475569" stroke-width="1"/>
+      <text class="lbl-bold" x="251" y="172" fill="#1d4ed8">excess solid</text>
+      <text class="lbl-sub" x="251" y="183">(in water at T)</text>
+      <g class="heat-arrow">
+        <line x1="190" y1="209" x2="190" y2="199" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M186.5 204 L190 199 L193.5 204" fill="none" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round"/>
+      </g>
+      <text class="lbl-bold" x="190" y="218" fill="#dc2626" text-anchor="middle">heat to T</text>
+      <text class="st-title" x="190" y="234">Stage 1 of 6: Prepare saturated solution at T</text>
+    </g>
+
+    <!-- ==================== STAGE 2 ==================== -->
+    <g id="stage-2" class="stage-panel">
+      <g clip-path="url(#clip-flask)">
+        <rect class="flask-liq" x="155" y="156" width="70" height="36" fill="#bae6fd"/>
+        <line class="flask-liq" x1="155" y1="156" x2="225" y2="156" stroke="#263347" stroke-width="0.95"/>
+      </g>
+      <path class="glass" d="M177 118 C179 118 180 120 180 122 V142 L159 182 C157.5 185 159.5 189 163 189 H217 C220.5 189 222.5 185 221 182 L200 142 V122 C200 120 201 118 203 118"/>
+      <polygon points="165,68 215,68 190,104" fill="#fffbeb" stroke="#94a3b8" stroke-width="0.9"/>
+      <line x1="172" y1="78" x2="208" y2="78" stroke="#60a5fa" stroke-width="0.8" stroke-dasharray="2 2"/>
+      <circle cx="186" cy="94" r="1.9" fill="#2563eb"/><circle cx="190" cy="95" r="1.9" fill="#2563eb"/><circle cx="194" cy="94" r="1.9" fill="#2563eb"/><circle cx="188" cy="91" r="1.9" fill="#2563eb"/><circle cx="192" cy="91" r="1.9" fill="#2563eb"/>
+      <path class="glass" d="M161 65 L186.5 103 V130 M219 65 L193.5 103 V130"/>
+      <circle class="fdrop" cx="190" cy="133" r="2.6" fill="#38bdf8"/>
+      <line x1="204" y1="86" x2="246" y2="86" stroke="#475569" stroke-width="1"/>
+      <text class="lbl-bold" x="252" y="85" fill="#1d4ed8">excess crystals</text>
+      <text class="lbl-sub" x="252" y="96">(residue left on filter)</text>
+      <line x1="206" y1="168" x2="246" y2="168" stroke="#475569" stroke-width="1"/>
+      <text class="lbl-bold" x="252" y="167">clear saturated</text>
+      <text class="lbl-sub" x="252" y="178">(saturated solution)</text>
+      <text class="st-title" x="190" y="234">Stage 2 of 6: Filter off excess undissolved solid</text>
+    </g>
+
+    <!-- ==================== STAGE 3 ==================== -->
+    <g id="stage-3" class="stage-panel">
+      <rect x="134" y="136" width="112" height="5" rx="2" fill="#cbd5e1" stroke="#334155" stroke-width="1.1"/>
+      <rect x="184" y="141" width="12" height="7" fill="#64748b"/>
+      <rect x="118" y="148" width="144" height="44" rx="6" fill="#f1f5f9" stroke="#334155" stroke-width="1.3"/>
+      <rect x="148" y="159" width="84" height="22" rx="3" fill="#dbeafe" stroke="#64748b" stroke-width="1"/>
+      <text class="lcd-txt" x="190" y="174">60.5 g</text>
+      <path d="M148 118 Q190 148 232 118 L228 116 Q190 143 152 116 Z" fill="#ffffff" stroke="#263347" stroke-width="1.3"/>
+      <path d="M148 118 Q190 148 232 118" fill="none" stroke="#263347" stroke-width="1.4" stroke-linecap="round"/>
+      <ellipse cx="190" cy="117.5" rx="41" ry="4.5" fill="#f8fafc" stroke="#263347" stroke-width="1.1"/>
+      <line x1="226" y1="115" x2="254" y2="104" stroke="#475569" stroke-width="1"/>
+      <text class="lbl-bold" x="258" y="103">empty evaporating</text>
+      <text class="lbl-bold" x="258" y="114">basin</text>
+      <text class="lbl-bold" x="190" y="206" fill="#334155" text-anchor="middle">digital balance</text>
+      <text class="st-title" x="190" y="234">Stage 3 of 6: Weigh empty evaporating basin (60.5 g)</text>
+    </g>
+
+    <!-- ==================== STAGE 4 ==================== -->
+    <g id="stage-4" class="stage-panel">
+      <rect x="134" y="136" width="112" height="5" rx="2" fill="#cbd5e1" stroke="#334155" stroke-width="1.1"/>
+      <rect x="184" y="141" width="12" height="7" fill="#64748b"/>
+      <rect x="118" y="148" width="144" height="44" rx="6" fill="#f1f5f9" stroke="#334155" stroke-width="1.3"/>
+      <rect x="148" y="159" width="84" height="22" rx="3" fill="#dbeafe" stroke="#64748b" stroke-width="1"/>
+      <text class="lcd-txt" x="190" y="174">128.1 g</text>
+      <!-- Dish back wall & back rim (behind pouring stream and liquid) -->
+      <path d="M148 118 Q190 148 232 118" fill="#ffffff" fill-opacity="0.55" stroke="none"/>
+      <path d="M149 117.5 A41 4.5 0 0 1 231 117.5" fill="#f8fafc" fill-opacity="0.7" stroke="#263347" stroke-width="1.1"/>
+      <!-- Liquid inside inset dish cavity -->
+      <g clip-path="url(#clip-basin-s4)">
+        <g class="s4-liq">
+          <rect x="146" y="123" width="88" height="26" fill="#93c5fd" fill-opacity="0.52"/>
+          <ellipse cx="190" cy="123" rx="33" ry="2.8" fill="#bae6fd" fill-opacity="0.75" stroke="#0284c7" stroke-width="0.65" stroke-opacity="0.55"/>
+        </g>
+      </g>
+      <!-- Tilted conical flask from Stage 2 pouring filtrate into the basin -->
+      <g transform="translate(158, 72) rotate(118)">
+        <g clip-path="url(#clip-pour-flask)">
+          <g transform="rotate(-118)">
+            <rect x="-45" y="9" width="90" height="45" fill="#bae6fd" fill-opacity="0.72"/>
+            <line x1="-45" y1="9" x2="45" y2="9" stroke="#263347" stroke-width="0.9"/>
+          </g>
+        </g>
+        <path class="glass" d="M-10 -33 C-8.5 -33 -8 -31.5 -8 -30 V-13 L-26 22 C-27.5 25 -25.5 28 -22 28 H22 C25.5 28 27.5 25 26 22 L8 -13 V-30 C8 -31.5 8.5 -33 10 -33"/>
+      </g>
+      <path class="pstream" d="M187 89 C189 101 190 112 190 124" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
+      <!-- Dish front rim & outer glass outline ON TOP of water and stream -->
+      <path d="M149 117.5 A41 4.5 0 0 0 231 117.5" fill="none" stroke="#263347" stroke-width="1.15"/>
+      <path d="M148 118 Q190 148 232 118" fill="none" stroke="#263347" stroke-width="1.4" stroke-linecap="round"/>
+      <line x1="191" y1="104" x2="214" y2="78" stroke="#475569" stroke-width="0.95"/>
+      <text class="lbl-bold" x="218" y="75" fill="#1d4ed8">saturated solution</text>
+      <text class="lbl-sub" x="218" y="86">(poured from conical flask)</text>
+      <text class="st-title" x="190" y="234">Stage 4 of 6: Pour clear saturated solution (128.1 g)</text>
+    </g>
+
+    <!-- ==================== STAGE 5 ==================== -->
+    <g id="stage-5" class="stage-panel">
+      <g class="steam">
+        <path d="M174 102 Q170 92 175 82" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="round"/>
+        <path d="M190 98 Q195 87 189 76" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="round"/>
+        <path d="M206 102 Q202 92 207 82" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="round"/>
+      </g>
+      <text class="lbl-sub" x="218" y="88" fill="#475569">water evaporates</text>
+      <!-- Water-bath beaker fill BEFORE outlines for crisp glass look -->
+      <path d="M159 148 H221 V164 C221 166.5 219.5 168 217 168 H163 C160.5 168 159 166.5 159 164 Z" fill="#e0f2fe" fill-opacity="0.72"/>
+      <line x1="159" y1="148" x2="221" y2="148" stroke="#263347" stroke-width="0.95"/>
+      <path class="glass" d="M158 136 V164 C158 167 160 169 163 169 H217 C220 169 222 167 222 164 V136"/>
+      <!-- Evaporating dish back wall + back rim -->
+      <path d="M148 118 Q190 148 232 118" fill="#ffffff" fill-opacity="0.55" stroke="none"/>
+      <path d="M149 117.5 A41 4.5 0 0 1 231 117.5" fill="#f8fafc" fill-opacity="0.7" stroke="#263347" stroke-width="1.1"/>
+      <!-- Translucent liquid + crystals inside inset dish cavity -->
+      <g clip-path="url(#clip-basin-s5)">
+        <g class="s5-liq">
+          <rect x="146" y="123" width="88" height="26" fill="#93c5fd" fill-opacity="0.52"/>
+          <ellipse cx="190" cy="123" rx="33" ry="2.8" fill="#bae6fd" fill-opacity="0.75" stroke="#0284c7" stroke-width="0.65" stroke-opacity="0.55"/>
+        </g>
+        <g class="dry-crystals"><circle cx="172" cy="134" r="2.1" fill="#2563eb"/><circle cx="178" cy="135" r="2.1" fill="#2563eb"/><circle cx="184" cy="136" r="2.1" fill="#2563eb"/><circle cx="190" cy="136" r="2.1" fill="#2563eb"/><circle cx="196" cy="136" r="2.1" fill="#2563eb"/><circle cx="202" cy="135" r="2.1" fill="#2563eb"/><circle cx="208" cy="134" r="2.1" fill="#2563eb"/><circle cx="176" cy="131" r="2.1" fill="#2563eb"/><circle cx="182" cy="132" r="2.1" fill="#2563eb"/><circle cx="188" cy="133" r="2.1" fill="#2563eb"/><circle cx="194" cy="133" r="2.1" fill="#2563eb"/><circle cx="200" cy="132" r="2.1" fill="#2563eb"/><circle cx="205" cy="131" r="2.1" fill="#2563eb"/></g>
+      </g>
+      <!-- Dish front rim & outer glass outline ON TOP of water and crystals -->
+      <path d="M149 117.5 A41 4.5 0 0 0 231 117.5" fill="none" stroke="#263347" stroke-width="1.15"/>
+      <path d="M148 118 Q190 148 232 118" fill="none" stroke="#263347" stroke-width="1.4" stroke-linecap="round"/>
+      <g class="heat-arrow">
+        <line x1="190" y1="184" x2="190" y2="173" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M186.5 178 L190 173 L193.5 178" fill="none" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round"/>
+      </g>
+      <text class="lbl-bold" x="190" y="196" fill="#dc2626" text-anchor="middle">heat to constant mass = 78.1 g</text>
+      <line x1="205" y1="133" x2="245" y2="133" stroke="#475569" stroke-width="1"/>
+      <text class="lbl-bold" x="250" y="135" fill="#1d4ed8">dry salt = 17.6 g</text>
+      <text class="lbl-sub" x="250" y="146">(78.1 &#8722; 60.5 g)</text>
+      <text class="st-title" x="190" y="234">Stage 5 of 6: Evaporate water to constant mass (78.1 g)</text>
+    </g>
+  </g>
+
+  <!-- ==================== STAGE 6: Hand-Scribed Calculation Notebook Sheet ==================== -->
+  <g id="stage-6" class="stage-panel">
+    <rect x="34" y="24" width="332" height="182" rx="9" fill="#fffdf7" stroke="#cbd5e1" stroke-width="1.3"/>
+    <line x1="60" y1="24" x2="60" y2="206" stroke="#fca5a5" stroke-width="1.0"/>
+    <line x1="34" y1="53" x2="366" y2="53" stroke="#bfdbfe" stroke-width="0.9"/>
+    <line x1="34" y1="86" x2="366" y2="86" stroke="#e2e8f0" stroke-width="0.8"/>
+    <line x1="34" y1="119" x2="366" y2="119" stroke="#e2e8f0" stroke-width="0.8"/>
+    <line x1="34" y1="152" x2="366" y2="152" stroke="#e2e8f0" stroke-width="0.8"/>
+    <line x1="34" y1="185" x2="366" y2="185" stroke="#e2e8f0" stroke-width="0.8"/>
+
+    <text class="hand-hdr" x="70" y="45">Working from balance readings:</text>
+
+    <text class="hand-ln" x="70" y="79">1) dry salt = 78.1 &#8722; 60.5 = 17.6 g</text>
+    <rect class="wm1" x="68" y="61" width="228" height="22" fill="#fffdf7"/>
+
+    <text class="hand-ln" x="70" y="112">2) water = 128.1 &#8722; 78.1 = 50.0 g</text>
+    <rect class="wm2" x="68" y="94" width="234" height="22" fill="#fffdf7"/>
+
+    <text class="hand-ln" x="70" y="145">3) solubility = (17.6 &#247; 50.0) &#215; 100</text>
+    <rect class="wm3" x="68" y="127" width="224" height="22" fill="#fffdf7"/>
+
+    <rect class="ans-hl" x="76" y="159" width="212" height="24" rx="5" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.2"/>
+    <text class="hand-ans" x="84" y="176">= 35.2 g per 100 g of water</text>
+    <rect class="wm4" x="82" y="157" width="196" height="28" fill="#fffdf7"/>
+
+    <g class="pen">
+      <g transform="rotate(-48)">
+        <polygon points="0,0 8,-2.3 8,2.3" fill="#e2e8f0" stroke="#1e293b" stroke-width="0.85" stroke-linejoin="round"/>
+        <polygon points="0,0 3,-0.85 3,0.85" fill="#0f172a"/>
+        <rect x="8" y="-2.5" width="2.5" height="5.0" fill="#cbd5e1" stroke="#1e293b" stroke-width="0.75"/>
+        <rect x="10.5" y="-2.5" width="21.5" height="5.0" rx="1.6" fill="#2563eb" stroke="#1e293b" stroke-width="0.85"/>
+        <line x1="12.5" y1="-1.1" x2="29.5" y2="-1.1" stroke="#93c5fd" stroke-width="0.8" stroke-linecap="round"/>
+        <rect x="32" y="-1.8" width="2.2" height="3.6" rx="0.8" fill="#94a3b8" stroke="#1e293b" stroke-width="0.7"/>
+      </g>
+    </g>
+    <text class="st-title" x="200" y="234">Stage 6 of 6: Calculate solubility (35.2 g per 100 g water)</text>
+  </g>
+
+  <!-- ==================== Interactive Stage Controls (compact arrow icons) ==================== -->
+  <g transform="translate(0, 2)">
+    <g id="btn-prev" class="ctrl-btn disabled" aria-label="Previous stage">
+      <title>Previous stage</title>
+      <rect class="ctrl-bg" x="120" y="246" width="30" height="22" rx="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.1"/>
+      <path d="M137 252.8 L132.4 257 L137 261.2" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+    </g>
+
+    <rect x="157" y="246" width="46" height="22" rx="11" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+    <text id="step-badge" class="ctrl-txt" x="180" y="260.3" fill="#475569">1 / 6</text>
+
+    <g id="btn-next" class="ctrl-btn" aria-label="Next stage">
+      <title>Next stage</title>
+      <rect class="ctrl-bg" x="210" y="246" width="34" height="22" rx="11" fill="#15803d"/>
+      <path d="M225.2 252.8 L229.8 257 L225.2 261.2" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+    </g>
+
+    <g id="btn-auto" class="ctrl-btn" aria-label="Auto play stages">
+      <title>Auto play / pause</title>
+      <rect id="auto-bg" class="ctrl-bg" x="251" y="246" width="29" height="22" rx="11" fill="#ffffff" stroke="#15803d" stroke-width="1.1"/>
+      <polygon id="auto-play-ico" points="262.8,253 262.8,261 269.6,257" fill="#15803d" pointer-events="none"/>
+      <g id="auto-pause-ico" display="none" pointer-events="none">
+        <rect x="262" y="253" width="2.4" height="8" rx="0.8" fill="#15803d"/>
+        <rect x="266.6" y="253" width="2.4" height="8" rx="0.8" fill="#15803d"/>
+      </g>
+    </g>
+  </g>
+
+  <script><![CDATA[
+    (function () {
+      var total = 6;
+      var current = 1;
+      var autoTimer = null;
+
+      var btnPrev = document.getElementById('btn-prev');
+      var btnNext = document.getElementById('btn-next');
+      var btnAuto = document.getElementById('btn-auto');
+      var stepBadge = document.getElementById('step-badge');
+      var autoBg = document.getElementById('auto-bg');
+      var autoPlayIco = document.getElementById('auto-play-ico');
+      var autoPauseIco = document.getElementById('auto-pause-ico');
+
+      function showStage(n) {
+        if (n < 1) n = 1;
+        if (n > total) n = 1;
+        current = n;
+        for (var i = 1; i <= total; i++) {
+          var el = document.getElementById('stage-' + i);
+          if (el) {
+            if (i === current) {
+              el.classList.remove('active');
+              void el.getBoundingClientRect();
+              el.classList.add('active');
+            } else {
+              el.classList.remove('active');
+            }
+          }
+        }
+        stepBadge.textContent = current + ' / ' + total;
+        if (current === 1) {
+          btnPrev.classList.add('disabled');
+        } else {
+          btnPrev.classList.remove('disabled');
+        }
+      }
+
+      function stopAuto() {
+        if (autoTimer) {
+          clearTimeout(autoTimer);
+          autoTimer = null;
+        }
+        autoBg.setAttribute('fill', '#ffffff');
+        autoPlayIco.setAttribute('display', 'inline');
+        autoPauseIco.setAttribute('display', 'none');
+      }
+
+      function scheduleNextAuto() {
+        var delay = current === 6 ? 14500 : 3400;
+        autoTimer = setTimeout(function () {
+          showStage(current < total ? current + 1 : 1);
+          if (autoTimer !== null) scheduleNextAuto();
+        }, delay);
+      }
+
+      btnPrev.addEventListener('click', function () {
+        if (current <= 1) return;
+        stopAuto();
+        showStage(current - 1);
+      });
+
+      btnNext.addEventListener('click', function () {
+        stopAuto();
+        showStage(current < total ? current + 1 : 1);
+      });
+
+      btnAuto.addEventListener('click', function () {
+        if (autoTimer) {
+          stopAuto();
+        } else {
+          autoBg.setAttribute('fill', '#dcfce7');
+          autoPlayIco.setAttribute('display', 'none');
+          autoPauseIco.setAttribute('display', 'inline');
+          scheduleNextAuto();
+        }
+      });
+
+      showStage(1);
+    })();
+  ]]></script>
+</svg>

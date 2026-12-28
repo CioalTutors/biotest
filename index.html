@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>IGCSE Biology · Revision Notes &amp; Past Papers</title>
+  <title>IGCSE Revision Notes &amp; Past Papers</title>
   <style>
     :root {
-      --bg: #f8fafc;
+      --bg: #f2f5f9;
       --surface: #ffffff;
       --text: #0f172a;
       --muted: #64748b;
@@ -17,14 +17,14 @@
       --accent-border: #cbd5e1;
     }
     body[data-board="cambridge"] {
-      --accent: #0f7b4c;
-      --accent-soft: #ecfdf5;
+      --accent: #15803d;
+      --accent-soft: #f0fdf4;
       --accent-border: #86efac;
     }
     body[data-board="edexcel"] {
-      --accent: #0056d2;
-      --accent-soft: #eff6ff;
-      --accent-border: #93c5fd;
+      --accent: #15803d;
+      --accent-soft: #f0fdf4;
+      --accent-border: #86efac;
     }
     * { box-sizing: border-box; }
     html, body {
@@ -281,6 +281,14 @@
               notesDesc: "77 specification topics (1.1–5.20B) with clean revision notes.",
               papersHref: "edexcel/past_papers/index.html",
               papersDesc: "34 papers (2019–2025 · Papers 1B & 2B) with interactive checking."
+            },
+            {
+              id: "chemistry",
+              label: "Chemistry (4CH1)",
+              notesHref: "edexcel_chem/notes/index.html",
+              notesDesc: "1a–1e (1.1–1.36) ready · syllabus notes in progress.",
+              papersHref: null,
+              papersDesc: "48 papers (2019–2025 · Papers 1C & 2C) coming next after notes."
             }
           ]
         }
@@ -316,17 +324,25 @@
         }
         subjSection.classList.add("visible");
 
+        const papersCard = chosenSubj.papersHref
+          ? `<a class="res-card" href="${chosenSubj.papersHref}">
+              <span class="res-kicker">${chosenSubj.label}</span>
+              <span class="res-title">Past Papers</span>
+              <span class="res-desc">${chosenSubj.papersDesc}</span>
+            </a>`
+          : `<div class="res-card" style="opacity:0.6;cursor:default;pointer-events:none;" aria-disabled="true">
+              <span class="res-kicker">${chosenSubj.label}</span>
+              <span class="res-title">Past Papers <span style="font-size:11.5px;font-weight:600;color:var(--muted);">After Notes</span></span>
+              <span class="res-desc">${chosenSubj.papersDesc}</span>
+            </div>`;
+
         cardsGrid.innerHTML = `
           <a class="res-card" href="${chosenSubj.notesHref}">
             <span class="res-kicker">${chosenSubj.label}</span>
-            <span class="res-title">Revision Notes <span class="res-arrow">&rarr;</span></span>
+            <span class="res-title">Revision Notes</span>
             <span class="res-desc">${chosenSubj.notesDesc}</span>
           </a>
-          <a class="res-card" href="${chosenSubj.papersHref}">
-            <span class="res-kicker">${chosenSubj.label}</span>
-            <span class="res-title">Past Papers <span class="res-arrow">&rarr;</span></span>
-            <span class="res-desc">${chosenSubj.papersDesc}</span>
-          </a>
+          ${papersCard}
         `;
         cardsSection.classList.add("visible");
 

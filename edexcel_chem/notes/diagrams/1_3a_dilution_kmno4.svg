@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 198" width="360" height="198">
+  <defs>
+    <clipPath id="clip-beaker"><path d="M232 24 C228.2 24 225 27.2 225 31 V121 C225 124.9 221.9 128 218 128 H142 C138.1 128 135 124.9 135 121 V31 C135 27.2 131.8 24 128 24 H232 Z"/></clipPath>
+    <style>
+      .beaker { fill: none; stroke: #263347; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+      .meniscus { fill: none; stroke: #263347; stroke-width: 1.3; stroke-linecap: round; animation: meniscusMove 15s ease-in-out infinite; }
+      .liquid { animation: liqRect 15s ease-in-out infinite; }
+      .crystal { fill: #731aa6; stroke: #470d6b; stroke-width: 0.9; transform-origin: 180px 124px; animation: crystalFade 15s ease-in-out infinite; }
+      .plume { fill: #9333ea; transform-origin: 180px 121px; animation: plumeSpread 15s ease-out infinite; }
+      .pour-group { animation: pourWater 15s ease-in-out infinite; }
+      .st-title { font-family: "Segoe UI", Arial, sans-serif; font-size: 10.5px; font-weight: 700; fill: #59148c; text-anchor: middle; }
+      .st-sub { font-family: "Segoe UI", Arial, sans-serif; font-size: 9px; fill: #475569; text-anchor: middle; }
+      .cap1 { animation: cap1 15s ease-in-out infinite; }
+      .cap2 { opacity: 0; animation: cap2 15s ease-in-out infinite; }
+      .cap3 { opacity: 0; animation: cap3 15s ease-in-out infinite; }
+      .d1 { animation: dot1 15s ease-in-out infinite; }
+      .d2 { animation: dot2 15s ease-in-out infinite; }
+      .d3 { animation: dot3 15s ease-in-out infinite; }
+      .badge-txt { font-family: "Segoe UI", Arial, sans-serif; font-size: 8.5px; font-weight: 700; fill: #1d4ed8; text-anchor: middle; }
+      @keyframes liqRect { 0%,28%{transform:translateY(0);fill:#e6f4fe} 44%,61%{transform:translateY(0);fill:#cfa2f8} 73%,94%{transform:translateY(-32px);fill:#f3e8ff} 98%,100%{transform:translateY(0);fill:#e6f4fe} } @keyframes meniscusMove { 0%,61%{transform:translateY(0)} 73%,94%{transform:translateY(-32px)} 98%,100%{transform:translateY(0)} } @keyframes crystalFade { 0%,27%{opacity:1;transform:scale(1)} 44%,59%{opacity:0.45;transform:scale(0.68)} 69%,94%{opacity:0;transform:scale(0.2)} 98%,100%{opacity:1;transform:scale(1)} } @keyframes plumeSpread { 0%,25%{opacity:0;transform:scale(0.25)} 38%{opacity:0.65;transform:scale(0.85)} 54%,61%{opacity:0.32;transform:scale(1.35)} 71%,100%{opacity:0;transform:scale(1.6)} } @keyframes pourWater { 0%,60%{opacity:0;transform:translateY(-4px)} 64%,72%{opacity:0.95;transform:translateY(0)} 76%,100%{opacity:0;transform:translateY(6px)} } @keyframes cap1 { 0%,28%{opacity:1} 32%,96%{opacity:0} 99%,100%{opacity:1} } @keyframes cap2 { 0%,29%{opacity:0} 33%,61%{opacity:1} 65%,100%{opacity:0} } @keyframes cap3 { 0%,62%{opacity:0} 66%,94%{opacity:1} 98%,100%{opacity:0} } @keyframes dot1 { 0%,29%{fill:#731aa6} 33%,96%{fill:#cbd5e1} 99%,100%{fill:#731aa6} } @keyframes dot2 { 0%,29%{fill:#cbd5e1} 33%,61%{fill:#731aa6} 65%,100%{fill:#cbd5e1} } @keyframes dot3 { 0%,62%{fill:#cbd5e1} 66%,94%{fill:#731aa6} 98%,100%{fill:#cbd5e1} } @keyframes ion0 { 0%,25%{transform:translate(0,0);opacity:0} 33%{transform:translate(0,0);opacity:0.95} 49%{transform:translate(-33px,-12px);opacity:0.92} 61%{transform:translate(-30px,-14px);opacity:0.92} 74%{transform:translate(-35px,-64px);opacity:0.8} 86%{transform:translate(-38px,-66px);opacity:0.8} 94%{transform:translate(-35px,-64px);opacity:0.78} 98%,100%{transform:translate(0,0);opacity:0} } @keyframes ion1 { 0%,25%{transform:translate(0,0);opacity:0} 33%{transform:translate(0,0);opacity:0.95} 49%{transform:translate(-2px,-34px);opacity:0.92} 61%{transform:translate(-5px,-32px);opacity:0.92} 74%{transform:translate(-4px,-68px);opacity:0.8} 86%{transform:translate(-1px,-66px);opacity:0.8} 94%{transform:translate(-4px,-68px);opacity:0.78} 98%,100%{transform:translate(0,0);opacity:0} } @keyframes ion2 { 0%,25%{transform:translate(0,0);opacity:0} 33%{transform:translate(0,0);opacity:0.95} 49%{transform:translate(29px,-15px);opacity:0.92} 61%{transform:translate(32px,-13px);opacity:0.92} 74%{transform:translate(32px,-63px);opacity:0.8} 86%{transform:translate(29px,-61px);opacity:0.8} 94%{transform:translate(32px,-63px);opacity:0.78} 98%,100%{transform:translate(0,0);opacity:0} } @keyframes ion3 { 0%,25%{transform:translate(0,0);opacity:0} 33%{transform:translate(0,0);opacity:0.95} 49%{transform:translate(-25px,-32px);opacity:0.92} 61%{transform:translate(-28px,-34px);opacity:0.92} 74%{transform:translate(-31px,-39px);opacity:0.8} 86%{transform:translate(-28px,-41px);opacity:0.8} 94%{transform:translate(-31px,-39px);opacity:0.78} 98%,100%{transform:translate(0,0);opacity:0} } @keyframes ion4 { 0%,25%{transform:translate(0,0);opacity:0} 33%{transform:translate(0,0);opacity:0.95} 49%{transform:translate(16px,-35px);opacity:0.92} 61%{transform:translate(19px,-33px);opacity:0.92} 74%{transform:translate(3px,-44px);opacity:0.8} 86%{transform:translate(0px,-42px);opacity:0.8} 94%{transform:translate(3px,-44px);opacity:0.78} 98%,100%{transform:translate(0,0);opacity:0} } @keyframes ion5 { 0%,25%{transform:translate(0,0);opacity:0} 33%{transform:translate(0,0);opacity:0.95} 49%{transform:translate(29px,-30px);opacity:0.92} 61%{transform:translate(26px,-28px);opacity:0.92} 74%{transform:translate(32px,-37px);opacity:0.8} 86%{transform:translate(35px,-35px);opacity:0.8} 94%{transform:translate(32px,-37px);opacity:0.78} 98%,100%{transform:translate(0,0);opacity:0} } @keyframes ion6 { 0%,25%{transform:translate(0,0);opacity:0} 33%{transform:translate(0,0);opacity:0.95} 49%{transform:translate(-11px,-19px);opacity:0.92} 61%{transform:translate(-8px,-21px);opacity:0.92} 74%{transform:translate(-22px,-20px);opacity:0.8} 86%{transform:translate(-25px,-22px);opacity:0.8} 94%{transform:translate(-22px,-20px);opacity:0.78} 98%,100%{transform:translate(0,0);opacity:0} } @keyframes ion7 { 0%,25%{transform:translate(0,0);opacity:0} 33%{transform:translate(0,0);opacity:0.95} 49%{transform:translate(13px,-17px);opacity:0.92} 61%{transform:translate(10px,-15px);opacity:0.92} 74%{transform:translate(8px,-23px);opacity:0.8} 86%{transform:translate(11px,-21px);opacity:0.8} 94%{transform:translate(8px,-23px);opacity:0.78} 98%,100%{transform:translate(0,0);opacity:0} } @keyframes ion8 { 0%,25%{transform:translate(0,0);opacity:0} 33%{transform:translate(0,0);opacity:0.95} 49%{transform:translate(-40px,-1px);opacity:0.92} 61%{transform:translate(-37px,1px);opacity:0.92} 74%{transform:translate(25px,-14px);opacity:0.8} 86%{transform:translate(22px,-12px);opacity:0.8} 94%{transform:translate(25px,-14px);opacity:0.78} 98%,100%{transform:translate(0,0);opacity:0} } @keyframes ion9 { 0%,25%{transform:translate(0,0);opacity:0} 33%{transform:translate(0,0);opacity:0.95} 49%{transform:translate(-6px,-2px);opacity:0.92} 61%{transform:translate(-9px,-4px);opacity:0.92} 74%{transform:translate(-33px,-2px);opacity:0.8} 86%{transform:translate(-30px,-4px);opacity:0.8} 94%{transform:translate(-33px,-2px);opacity:0.78} 98%,100%{transform:translate(0,0);opacity:0} } @keyframes ion10 { 0%,25%{transform:translate(0,0);opacity:0} 33%{transform:translate(0,0);opacity:0.95} 49%{transform:translate(23px,0px);opacity:0.92} 61%{transform:translate(26px,2px);opacity:0.92} 74%{transform:translate(-5px,-2px);opacity:0.8} 86%{transform:translate(-8px,0px);opacity:0.8} 94%{transform:translate(-5px,-2px);opacity:0.78} 98%,100%{transform:translate(0,0);opacity:0} } @keyframes ion11 { 0%,25%{transform:translate(0,0);opacity:0} 33%{transform:translate(0,0);opacity:0.95} 49%{transform:translate(0px,-26px);opacity:0.92} 61%{transform:translate(-3px,-24px);opacity:0.92} 74%{transform:translate(23px,-3px);opacity:0.8} 86%{transform:translate(26px,-1px);opacity:0.8} 94%{transform:translate(23px,-3px);opacity:0.78} 98%,100%{transform:translate(0,0);opacity:0} }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+        .cap1 { opacity: 1 !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- Pouring water during Stage 3 transition -->
+  <g class="pour-group">
+    <text class="badge-txt" x="180" y="13">+ add water</text>
+    <path d="M180 17 V46" stroke="#60a5fa" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="5 4"/>
+    <circle cx="175" cy="36" r="1.8" fill="#60a5fa"/>
+    <circle cx="185" cy="42" r="1.8" fill="#60a5fa"/>
+  </g>
+
+  <!-- Single Centered Animated Beaker -->
+  <g clip-path="url(#clip-beaker)">
+    <rect class="liquid" x="133" y="80" width="94" height="90"/>
+    <ellipse class="plume" cx="180" cy="118" rx="34" ry="22"/>
+    <circle cx="177" cy="122" r="2.9" fill="#7e22ce" style="animation:ion0 15s ease-in-out infinite"/><circle cx="182" cy="122" r="2.9" fill="#7e22ce" style="animation:ion1 15s ease-in-out infinite"/><circle cx="185" cy="123" r="2.9" fill="#7e22ce" style="animation:ion2 15s ease-in-out infinite"/><circle cx="175" cy="121" r="2.9" fill="#7e22ce" style="animation:ion3 15s ease-in-out infinite"/><circle cx="180" cy="121" r="2.9" fill="#7e22ce" style="animation:ion4 15s ease-in-out infinite"/><circle cx="183" cy="122" r="2.9" fill="#7e22ce" style="animation:ion5 15s ease-in-out infinite"/><circle cx="174" cy="123" r="2.9" fill="#7e22ce" style="animation:ion6 15s ease-in-out infinite"/><circle cx="179" cy="123" r="2.9" fill="#7e22ce" style="animation:ion7 15s ease-in-out infinite"/><circle cx="186" cy="122" r="2.9" fill="#7e22ce" style="animation:ion8 15s ease-in-out infinite"/><circle cx="178" cy="122" r="2.9" fill="#7e22ce" style="animation:ion9 15s ease-in-out infinite"/><circle cx="181" cy="121" r="2.9" fill="#7e22ce" style="animation:ion10 15s ease-in-out infinite"/><circle cx="184" cy="123" r="2.9" fill="#7e22ce" style="animation:ion11 15s ease-in-out infinite"/>
+  </g>
+  <path class="crystal" d="M173.5 127.6 L170.2 126.3 L168.8 124.0 L169.6 121.1 L172.2 119.6 L175.6 118.4 L179.0 119.1 L182.6 118.1 L186.4 119.2 L189.8 120.8 L191.2 123.6 L190.0 126.4 L186.6 127.7 Z"/>
+  <path class="meniscus" d="M225 76.5 C225 78.8 223.2 80 221 80 H139 C136.8 80 135 78.8 135 76.5"/>
+  <path class="beaker" d="M232 24 C228.2 24 225 27.2 225 31 V121 C225 124.9 221.9 128 218 128 H142 C138.1 128 135 124.9 135 121 V31 C135 27.2 131.8 24 128 24"/>
+
+  <!-- Progress dots -->
+  <circle class="d1" cx="168" cy="141" r="3.1" fill="#731aa6"/>
+  <circle class="d2" cx="180" cy="141" r="3.1" fill="#cbd5e1"/>
+  <circle class="d3" cx="192" cy="141" r="3.1" fill="#cbd5e1"/>
+
+  <!-- Sequential captions below beaker (shown one stage at a time) -->
+  <g class="cap1">
+    <text class="st-title" x="180" y="160">Stage 1: Solid crystal added</text>
+    <text class="st-sub" x="180" y="174">Purple KMnO<tspan dy="1.8" font-size="6.6">4</tspan><tspan dy="-1.8"> crystal sits in clear water</tspan></text>
+  </g>
+
+  <g class="cap2">
+    <text class="st-title" x="180" y="160">Stage 2: Diffusion in water</text>
+    <text class="st-sub" x="180" y="174">Random collisions spread purple ions evenly</text>
+  </g>
+
+  <g class="cap3">
+    <text class="st-title" x="180" y="160">Stage 3: Dilution (add more water)</text>
+    <text class="st-sub" x="180" y="174">Same ions in larger volume &#8594; paler purple</text>
+  </g>
+</svg>

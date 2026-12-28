@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 296" width="510" height="296">
+  <rect x="158.9" y="25.6" width="36.1" height="253.0" fill="#fffdf9"/>
+  <path d="M158.88 25.62 h36.07 v252.99 h-36.07 Z M158.88 261.74 L194.95 261.74 M194.95 59.35 L158.88 59.35" fill="none" stroke="#263347" stroke-width="1.25"/><path d="M180.78 98.14 C180.78 96.01 179.05 94.28 176.92 94.28 C174.79 94.28 173.06 96.01 173.06 98.14 C173.06 100.27 174.79 102.00 176.92 102.00 C179.05 102.00 180.78 100.27 180.78 98.14" fill="#2563eb" stroke="#2563eb" stroke-width="1.25"/>
+  <line x1="158.9" y1="59.4" x2="195.0" y2="59.4" stroke="#0f766e" stroke-width="1.5"/>
+
+  <!-- Left bracket 1: solvent front distance from START LINE = 9.7 + 2.3 = 12.0 cm -->
+  <path d="M92 59.4 H99 V261.7 H92" fill="none" stroke="#0f766e" stroke-width="1.4"/>
+  <text x="86" y="156.5" font-family="Segoe UI, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#0f766e" text-anchor="end">solvent distance</text>
+  <text x="86" y="168.5" font-family="Segoe UI, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#0f766e" text-anchor="end">= 12.0 cm</text>
+
+  <!-- Left brackets 2: sub-segments matching exact solvent front, spot centre, start line, and paper bottom -->
+  <path d="M142 59.4 H148 V97.1 H142" fill="none" stroke="#64748b" stroke-width="1.2"/>
+  <text x="137" y="81.7" font-family="Segoe UI, Arial, sans-serif" font-size="8.6" fill="#475569" text-anchor="end">2.3 cm</text>
+
+  <path d="M142 99.1 H148 V260.7 H142" fill="none" stroke="#2563eb" stroke-width="1.4"/>
+  <text x="137" y="182.9" font-family="Segoe UI, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#2563eb" text-anchor="end">9.7 cm</text>
+
+  <!-- Bottom distraction warning (1.0 cm below start line) -->
+  <path d="M142 262.7 H148 V278.6 H142" fill="none" stroke="#94a3b8" stroke-width="1.15"/>
+  <text x="137" y="273.2" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" fill="#475569" text-anchor="end">1.0 cm (ignore)</text>
+
+  <!-- Right paper labels aligned to the exact strip features -->
+  <line x1="195.0" y1="25.6" x2="232" y2="25.6" stroke="#64748b" stroke-width="1"/>
+  <text x="237" y="28.6" font-family="Segoe UI, Arial, sans-serif" font-size="8.6" fill="#475569">top of paper (ignore 2.0 cm gap above)</text>
+
+  <line x1="195.0" y1="59.4" x2="232" y2="59.4" stroke="#0f766e" stroke-width="1.3"/>
+  <text x="237" y="62.4" font-family="Segoe UI, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#0f766e">solvent front</text>
+
+  <line x1="180.9" y1="98.1" x2="232" y2="98.1" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="237" y="101.1" font-family="Segoe UI, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#2563eb">dye spot centre (moved 9.7 cm)</text>
+
+  <line x1="195.0" y1="261.7" x2="232" y2="261.7" stroke="#334155" stroke-width="1.2"/>
+  <text x="237" y="264.7" font-family="Segoe UI, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#1e293b">start line (measure BOTH from here)</text>
+
+  <line x1="195.0" y1="278.6" x2="232" y2="278.6" stroke="#64748b" stroke-width="1"/>
+  <text x="237" y="281.6" font-family="Segoe UI, Arial, sans-serif" font-size="8.6" fill="#475569">bottom of paper (do not measure from here)</text>
+</svg>

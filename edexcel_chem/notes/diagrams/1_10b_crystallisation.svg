@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 568 165" width="568" height="165">
+  <style>
+    @keyframes steamB { 0%{transform:translateY(4px);opacity:0} 50%{opacity:0.75} 100%{transform:translateY(-8px);opacity:0} }
+    .st { animation: steamB 2.0s ease-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .st { animation: none !important; } }
+  </style>
+
+  <!-- Stage 1: Heat gently in transparent evaporating basin -->
+  <g class="st">
+    <path d="M76 48 Q72 39 77 30" fill="none" stroke="#64748b" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M92 45 Q97 36 91 27" fill="none" stroke="#64748b" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M108 48 Q104 39 109 30" fill="none" stroke="#64748b" stroke-width="1.2" stroke-linecap="round"/>
+  </g>
+  <!-- Dish back & back rim -->
+  <path d="M50 65 Q92 100 134 65" fill="#ffffff" fill-opacity="0.55" stroke="none"/>
+  <path d="M51 64.5 A41 4.2 0 0 1 133 64.5" fill="#f8fafc" fill-opacity="0.7" stroke="#263347" stroke-width="1.1"/>
+  <!-- Liquid cleanly inset inside dish cavity with 3D surface meniscus -->
+  <path d="M62 70 Q92 94.5 122 70 Z" fill="#93c5fd" fill-opacity="0.5"/>
+  <ellipse cx="92" cy="70" rx="30" ry="2.7" fill="#bae6fd" fill-opacity="0.78" stroke="#0284c7" stroke-width="0.7" stroke-opacity="0.6"/>
+  <!-- Front rim & outer glass outline on top -->
+  <path d="M51 64.5 A41 4.2 0 0 0 133 64.5" fill="none" stroke="#263347" stroke-width="1.1"/>
+  <path d="M50 65 Q92 100 134 65" fill="none" stroke="#263347" stroke-width="1.35" stroke-linecap="round"/>
+  <line x1="92" y1="108" x2="92" y2="95" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M88.5 100 L92 95 L95.5 100" fill="none" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="92" y="118" font-family="Segoe UI, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#dc2626" text-anchor="middle">gentle heat</text>
+  <text x="92" y="136" font-family="Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="700" fill="#1e3a8a" text-anchor="middle">1. Evaporate partly</text>
+  <text x="92" y="148" font-family="Segoe UI, Arial, sans-serif" font-size="8.4" fill="#475569" text-anchor="middle">Heat to crystallisation point</text>
+
+  <path d="M150 74 H198 L192 70 M198 74 L192 78" fill="none" stroke="#1d4ed8" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Stage 2: Leave to cool so crystals form inside solution -->
+  <path d="M228 65 Q270 101 312 65" fill="#ffffff" fill-opacity="0.55" stroke="none"/>
+  <path d="M229 64.5 A41 4.2 0 0 1 311 64.5" fill="#f8fafc" fill-opacity="0.7" stroke="#263347" stroke-width="1.1"/>
+  <path d="M240 70 Q270 95 300 70 Z" fill="#93c5fd" fill-opacity="0.45"/>
+  <ellipse cx="270" cy="70" rx="30" ry="2.7" fill="#bae6fd" fill-opacity="0.75" stroke="#0284c7" stroke-width="0.7" stroke-opacity="0.6"/>
+  <polygon points="252,72 256,69 259,73 255,76" fill="#38bdf8" stroke="#0369a1" stroke-width="0.75"/><polygon points="262,74 266,71 269,75 265,78" fill="#38bdf8" stroke="#0369a1" stroke-width="0.75"/><polygon points="273,72 277,69 280,73 276,76" fill="#38bdf8" stroke="#0369a1" stroke-width="0.75"/><polygon points="257,77 261,74 264,78 260,81" fill="#38bdf8" stroke="#0369a1" stroke-width="0.75"/><polygon points="268,77 272,74 275,78 271,81" fill="#38bdf8" stroke="#0369a1" stroke-width="0.75"/><polygon points="279,75 283,72 286,76 282,79" fill="#38bdf8" stroke="#0369a1" stroke-width="0.75"/>
+  <path d="M229 64.5 A41 4.2 0 0 0 311 64.5" fill="none" stroke="#263347" stroke-width="1.1"/>
+  <path d="M228 65 Q270 101 312 65" fill="none" stroke="#263347" stroke-width="1.35" stroke-linecap="round"/>
+  <text x="270" y="136" font-family="Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="700" fill="#1e3a8a" text-anchor="middle">2. Cool slowly</text>
+  <text x="270" y="148" font-family="Segoe UI, Arial, sans-serif" font-size="8.4" fill="#475569" text-anchor="middle">Solubility falls; crystals form</text>
+
+  <path d="M328 74 H376 L370 70 M376 74 L370 78" fill="none" stroke="#1d4ed8" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Stage 3: Separate & pat dry flat between two sheets of filter paper (tissue blotting) -->
+  <!-- Bottom filter paper disc in 3D perspective -->
+  <ellipse cx="448" cy="87" rx="45" ry="13.5" fill="#fffbeb" stroke="#64748b" stroke-width="1.25"/>
+  <!-- Crystals resting on bottom sheet -->
+  <polygon points="432,83 436.2,80 439.4,84 435.2,87" fill="#38bdf8" stroke="#0369a1" stroke-width="0.75"/><polygon points="443,85 447.2,82 450.4,86 446.2,89" fill="#38bdf8" stroke="#0369a1" stroke-width="0.75"/><polygon points="455,83 459.2,80 462.4,84 458.2,87" fill="#38bdf8" stroke="#0369a1" stroke-width="0.75"/><polygon points="438,89 442.2,86 445.4,90 441.2,93" fill="#38bdf8" stroke="#0369a1" stroke-width="0.75"/><polygon points="449,89 453.2,86 456.4,90 452.2,93" fill="#38bdf8" stroke="#0369a1" stroke-width="0.75"/><polygon points="461,86 465.2,83 468.4,87 464.2,90" fill="#38bdf8" stroke="#0369a1" stroke-width="0.75"/>
+  <!-- Upper tilted blotting sheet of filter paper pressing/patting from above -->
+  <ellipse cx="452" cy="59" rx="44" ry="12.5" transform="rotate(-11 452 59)" fill="#fefce8" fill-opacity="0.92" stroke="#64748b" stroke-width="1.2"/>
+  <path d="M448 63 V74 M444.5 70.5 L448 74.5 L451.5 70.5" fill="none" stroke="#475569" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="448" y="34" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#475569" text-anchor="middle">filter paper sheets</text>
+
+  <text x="448" y="136" font-family="Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="700" fill="#1e3a8a" text-anchor="middle">3. Filter &amp; pat dry</text>
+  <text x="448" y="148" font-family="Segoe UI, Arial, sans-serif" font-size="8.4" fill="#475569" text-anchor="middle">Dry between filter papers</text>
+</svg>

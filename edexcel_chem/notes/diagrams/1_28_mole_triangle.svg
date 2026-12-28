@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 148" width="560" height="148">
+  <!-- Left: Clean formula triangle (wide apex for generous label clearance) -->
+  <polygon points="136,16 44,134 228,134" fill="#f8fafc" stroke="#15803d" stroke-width="1.6" stroke-linejoin="round"/>
+  <line x1="84.5" y1="82" x2="187.5" y2="82" stroke="#15803d" stroke-width="1.3"/>
+  <line x1="136" y1="82" x2="136" y2="134" stroke="#15803d" stroke-width="1.3"/>
+
+  <text x="136" y="72" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="middle">mass (g)</text>
+  <text x="101" y="114" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#15803d" text-anchor="middle">moles</text>
+  <text x="171" y="114" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#15803d" text-anchor="middle">M<tspan dy="2.5" font-size="8.5">r</tspan></text>
+
+  <!-- Vertical divider -->
+  <line x1="256" y1="16" x2="256" y2="134" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- Right: Cleanly spaced rearrangements -->
+  <text x="282" y="34" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">Three rearrangements</text>
+  <text x="282" y="62" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#334155">1. &#160;amount (mol) = mass (g) &#247; M<tspan dy="2.5" font-size="8.5">r</tspan></text>
+  <text x="282" y="90" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#334155">2. &#160;mass (g) = moles &#215; M<tspan dy="2.5" font-size="8.5">r</tspan></text>
+  <text x="282" y="118" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#334155">3. &#160;M<tspan dy="2.5" font-size="8.5">r</tspan><tspan dy="-2.5"> = mass (g) &#247; moles</tspan></text>
+</svg>

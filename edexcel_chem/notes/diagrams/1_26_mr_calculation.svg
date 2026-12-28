@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 132" width="520" height="132">
+  <!-- Left: Simple Mr example H2O -->
+  <text x="108" y="22" font-family="Segoe UI, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#0f766e" text-anchor="middle">Simple formula: H&#8322;O</text>
+  <text x="108" y="54" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#0f172a" text-anchor="middle">H&#8322;O</text>
+  <line x1="94" y1="62" x2="72" y2="82" stroke="#94a3b8" stroke-width="1"/>
+  <line x1="122" y1="62" x2="144" y2="82" stroke="#94a3b8" stroke-width="1"/>
+  <text x="68" y="95" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#0f766e" text-anchor="middle">2 &#215; H = 2 &#215; 1</text>
+  <text x="148" y="95" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#0f766e" text-anchor="middle">1 &#215; O = 1 &#215; 16</text>
+  <text x="108" y="118" font-family="Segoe UI, Arial, sans-serif" font-size="9.4" font-weight="700" fill="#0f172a" text-anchor="middle">M&#7523; = 2 + 16 = 18</text>
+
+  <!-- Hairline divider -->
+  <line x1="218" y1="16" x2="218" y2="120" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Right: Bracket multiplier (NH4)2SO4 -->
+  <text x="372" y="22" font-family="Segoe UI, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#b91c1c" text-anchor="middle">With brackets: (NH&#8324;)&#8322;SO&#8324;</text>
+  <text x="372" y="54" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0f172a" text-anchor="middle">(NH&#8324;)&#8322;SO&#8324;</text>
+
+  <!-- Brackets subscript 2 multiplies everything inside (NH4) -->
+  <path d="M363 59 Q348 72 325 79" fill="none" stroke="#b91c1c" stroke-width="1.1"/>
+  <text x="296" y="93" font-family="Segoe UI, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#b91c1c" text-anchor="middle">2 N = 2 &#215; 14 = 28</text>
+  <text x="296" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#b91c1c" text-anchor="middle">8 H = 8 &#215; 1 = 8</text>
+
+  <line x1="392" y1="60" x2="432" y2="79" stroke="#94a3b8" stroke-width="1"/>
+  <text x="444" y="93" font-family="Segoe UI, Arial, sans-serif" font-size="8.6" fill="#334155" text-anchor="middle">1 S = 1 &#215; 32 = 32</text>
+  <text x="444" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="8.6" fill="#334155" text-anchor="middle">4 O = 4 &#215; 16 = 64</text>
+
+  <text x="372" y="124" font-family="Segoe UI, Arial, sans-serif" font-size="9.4" font-weight="700" fill="#0f172a" text-anchor="middle">M&#7523; = 28 + 8 + 32 + 64 = 132</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 208" width="540" height="208">
+  <!-- Sublimation arch (Solid -> Gas) -->
+  <text x="270" y="18" font-family="Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="700" fill="#b91c1c" text-anchor="middle">sublimation</text>
+  <text x="270" y="30" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#64748b" text-anchor="middle">(e.g. solid iodine or CO&#8322;(s) heating directly to gas)</text>
+  <path d="M 80 76 C 175 34, 365 34, 456 74.2" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+  <polygon points="461.00,76.40 452.68,76.66 455.60,70.07" fill="#b91c1c"/>
+
+  <!-- Three state particle groups (no heavy rectangles) -->
+  <circle cx="67.5" cy="90" r="3.4" fill="#0f766e" fill-opacity="0.82" stroke="#115e59" stroke-width="0.6"/><circle cx="76" cy="90" r="3.4" fill="#0f766e" fill-opacity="0.82" stroke="#115e59" stroke-width="0.6"/><circle cx="84.5" cy="90" r="3.4" fill="#0f766e" fill-opacity="0.82" stroke="#115e59" stroke-width="0.6"/><circle cx="67.5" cy="98.5" r="3.4" fill="#0f766e" fill-opacity="0.82" stroke="#115e59" stroke-width="0.6"/><circle cx="76" cy="98.5" r="3.4" fill="#0f766e" fill-opacity="0.82" stroke="#115e59" stroke-width="0.6"/><circle cx="84.5" cy="98.5" r="3.4" fill="#0f766e" fill-opacity="0.82" stroke="#115e59" stroke-width="0.6"/><circle cx="67.5" cy="107" r="3.4" fill="#0f766e" fill-opacity="0.82" stroke="#115e59" stroke-width="0.6"/><circle cx="76" cy="107" r="3.4" fill="#0f766e" fill-opacity="0.82" stroke="#115e59" stroke-width="0.6"/><circle cx="84.5" cy="107" r="3.4" fill="#0f766e" fill-opacity="0.82" stroke="#115e59" stroke-width="0.6"/>
+  <text x="76" y="128" font-family="Segoe UI, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0f172a" text-anchor="middle">Solid</text>
+
+  <circle cx="261" cy="90" r="3.4" fill="#0d9488" fill-opacity="0.78" stroke="#0f766e" stroke-width="0.6"/><circle cx="270" cy="92" r="3.4" fill="#0d9488" fill-opacity="0.78" stroke="#0f766e" stroke-width="0.6"/><circle cx="279" cy="89" r="3.4" fill="#0d9488" fill-opacity="0.78" stroke="#0f766e" stroke-width="0.6"/><circle cx="264" cy="99" r="3.4" fill="#0d9488" fill-opacity="0.78" stroke="#0f766e" stroke-width="0.6"/><circle cx="274" cy="100" r="3.4" fill="#0d9488" fill-opacity="0.78" stroke="#0f766e" stroke-width="0.6"/><circle cx="260" cy="107" r="3.4" fill="#0d9488" fill-opacity="0.78" stroke="#0f766e" stroke-width="0.6"/><circle cx="270" cy="108" r="3.4" fill="#0d9488" fill-opacity="0.78" stroke="#0f766e" stroke-width="0.6"/><circle cx="280" cy="106" r="3.4" fill="#0d9488" fill-opacity="0.78" stroke="#0f766e" stroke-width="0.6"/>
+  <text x="270" y="128" font-family="Segoe UI, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0f172a" text-anchor="middle">Liquid</text>
+
+  <line x1="440" y1="86" x2="444" y2="87" stroke="#94a3b8" stroke-width="0.9" stroke-linecap="round"/><line x1="482" y1="83" x2="486" y2="81" stroke="#94a3b8" stroke-width="0.9" stroke-linecap="round"/><line x1="468" y1="101" x2="472" y2="103" stroke="#94a3b8" stroke-width="0.9" stroke-linecap="round"/><line x1="443" y1="111" x2="447" y2="110" stroke="#94a3b8" stroke-width="0.9" stroke-linecap="round"/>
+  <circle cx="448" cy="88" r="3.4" fill="#14b8a6" fill-opacity="0.75" stroke="#0f766e" stroke-width="0.6"/><circle cx="478" cy="86" r="3.4" fill="#14b8a6" fill-opacity="0.75" stroke="#0f766e" stroke-width="0.6"/><circle cx="464" cy="98" r="3.4" fill="#14b8a6" fill-opacity="0.75" stroke="#0f766e" stroke-width="0.6"/><circle cx="451" cy="109" r="3.4" fill="#14b8a6" fill-opacity="0.75" stroke="#0f766e" stroke-width="0.6"/><circle cx="479" cy="108" r="3.4" fill="#14b8a6" fill-opacity="0.75" stroke="#0f766e" stroke-width="0.6"/>
+  <text x="464" y="128" font-family="Segoe UI, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0f172a" text-anchor="middle">Gas</text>
+
+  <!-- Solid <-> Liquid arrows -->
+  <text x="170" y="88" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#b91c1c" text-anchor="middle">melting</text>
+  <line x1="108" y1="95" x2="225" y2="95" stroke="#b91c1c" stroke-width="1.5"/>
+  <polygon points="232.00,95.00 224.50,98.60 224.50,91.40" fill="#b91c1c"/>
+
+  <line x1="232" y1="110" x2="115" y2="110" stroke="#1d4ed8" stroke-width="1.5"/>
+  <polygon points="108.00,110.00 115.50,106.40 115.50,113.60" fill="#1d4ed8"/>
+  <text x="170" y="124" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#1d4ed8" text-anchor="middle">freezing</text>
+
+  <!-- Liquid <-> Gas arrows -->
+  <text x="370" y="88" font-family="Segoe UI, Arial, sans-serif" font-size="9.0" font-weight="700" fill="#b91c1c" text-anchor="middle">boiling / evaporating</text>
+  <line x1="308" y1="95" x2="425" y2="95" stroke="#b91c1c" stroke-width="1.5"/>
+  <polygon points="432.00,95.00 424.50,98.60 424.50,91.40" fill="#b91c1c"/>
+
+  <line x1="432" y1="110" x2="315" y2="110" stroke="#1d4ed8" stroke-width="1.5"/>
+  <polygon points="308.00,110.00 315.50,106.40 315.50,113.60" fill="#1d4ed8"/>
+  <text x="370" y="124" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#1d4ed8" text-anchor="middle">condensing</text>
+
+  <!-- Bottom deposition arch (Gas -> Solid) -->
+  <path d="M 460 137 C 365 178, 175 178, 84 138.8" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
+  <polygon points="79.00,136.60 87.31,136.27 84.46,142.88" fill="#1d4ed8"/>
+  <text x="270" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#1d4ed8" text-anchor="middle">deposition</text>
+
+  <!-- Minimalist legend -->
+  <text x="155" y="196" font-family="Segoe UI, Arial, sans-serif" font-size="8.6" fill="#b91c1c" text-anchor="middle">Red arrows = heating (energy absorbed)</text>
+  <text x="390" y="196" font-family="Segoe UI, Arial, sans-serif" font-size="8.6" fill="#1d4ed8" text-anchor="middle">Blue arrows = cooling (energy released)</text>
+</svg>

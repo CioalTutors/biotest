@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 645 182" width="645" height="182">
+  <defs>
+    <clipPath id="clip-solv"><path d="M241 34 C237.5 34 235 36.8 235 40 V110 C235 113.4 232.2 116 229 116 H155 C151.8 116 149 113.4 149 110 V40 C149 36.8 146.5 34 143 34 H241 Z"/></clipPath>
+    <clipPath id="clip-sol"><path d="M393 34 C389.5 34 387 36.8 387 40 V110 C387 113.4 384.2 116 381 116 H307 C303.8 116 301 113.4 301 110 V40 C301 36.8 298.5 34 295 34 H393 Z"/></clipPath>
+    <clipPath id="clip-sat"><path d="M573 34 C569.5 34 567 36.8 567 40 V110 C567 113.4 564.2 116 561 116 H487 C483.8 116 481 113.4 481 110 V40 C481 36.8 478.5 34 475 34 H573 Z"/></clipPath>
+    <style>
+      .beaker { fill: none; stroke: #263347; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+      .meniscus { fill: none; stroke: #263347; stroke-width: 1.2; stroke-linecap: round; }
+      .op { font-family: "Segoe UI", Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #334155; text-anchor: middle; }
+      .title { font-family: "Segoe UI", Arial, sans-serif; font-size: 10.6px; font-weight: 700; fill: #1e3a8a; text-anchor: middle; }
+      .sub { font-family: "Segoe UI", Arial, sans-serif; font-size: 8.6px; fill: #475569; text-anchor: middle; }
+      .badge { font-family: "Segoe UI", Arial, sans-serif; font-size: 8.2px; font-weight: 700; fill: #1d4ed8; text-anchor: middle; }
+      @keyframes sp0 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(5px,3px)} } @keyframes sp1 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(-6px,4px)} } @keyframes sp2 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(-5px,-3px)} } @keyframes sp3 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(6px,-4px)} } @keyframes sp4 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(-5px,5px)} } @keyframes sp5 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(-6px,-4px)} } @keyframes sp6 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(5px,-5px)} } @keyframes sp7 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(-5px,-4px)} } @keyframes st0 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(4px,3px)} } @keyframes st1 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(-4px,4px)} } @keyframes st2 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(5px,3px)} } @keyframes st3 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(-5px,4px)} } @keyframes st4 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(5px,-3px)} } @keyframes st5 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(-4px,4px)} } @keyframes st6 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(4px,-4px)} } @keyframes st7 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(-4px,3px)} } @keyframes st8 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(4px,-3px)} } @keyframes st9 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(5px,3px)} } @keyframes st10 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(-5px,-3px)} } @keyframes st11 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(-4px,3px)} } @keyframes st12 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(4px,4px)} } @keyframes st13 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(-4px,3px)} }
+      @media (prefers-reduced-motion: reduce) {
+        circle { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- 1. Solute (salt crystals on watch glass) -->
+  <path d="M26 95 Q62 108 98 95" fill="#f8fafc" stroke="#263347" stroke-width="1.35" stroke-linecap="round"/>
+  <rect x="46" y="92" width="5.5" height="5.5" rx="0.8" fill="#ffffff" stroke="#1d4ed8" stroke-width="0.9"/><rect x="53" y="91" width="6" height="6" rx="0.8" fill="#ffffff" stroke="#1d4ed8" stroke-width="0.9"/><rect x="60" y="92" width="5.5" height="5.5" rx="0.8" fill="#ffffff" stroke="#1d4ed8" stroke-width="0.9"/><rect x="67" y="91" width="6" height="6" rx="0.8" fill="#ffffff" stroke="#1d4ed8" stroke-width="0.9"/><rect x="74" y="92" width="5" height="5" rx="0.8" fill="#ffffff" stroke="#1d4ed8" stroke-width="0.9"/><rect x="50" y="86" width="5.5" height="5.5" rx="0.8" fill="#ffffff" stroke="#1d4ed8" stroke-width="0.9"/><rect x="57" y="85" width="6" height="6" rx="0.8" fill="#ffffff" stroke="#1d4ed8" stroke-width="0.9"/><rect x="64" y="86" width="5.5" height="5.5" rx="0.8" fill="#ffffff" stroke="#1d4ed8" stroke-width="0.9"/><rect x="70" y="86" width="5.2" height="5.2" rx="0.8" fill="#ffffff" stroke="#1d4ed8" stroke-width="0.9"/><rect x="55" y="80" width="5.5" height="5.5" rx="0.8" fill="#ffffff" stroke="#1d4ed8" stroke-width="0.9"/><rect x="62" y="81" width="5" height="5" rx="0.8" fill="#ffffff" stroke="#1d4ed8" stroke-width="0.9"/>
+  <text class="title" x="62" y="138">Solute</text>
+  <text class="sub" x="62" y="151">Solid that dissolves</text>
+  <text class="sub" x="62" y="162">(e.g. salt)</text>
+
+  <!-- Plus sign -->
+  <text class="op" x="122" y="84">+</text>
+
+  <!-- 2. Solvent (water) -->
+  <g clip-path="url(#clip-solv)">
+    <rect x="148" y="60" width="88" height="58" fill="#e6f5ff"/>
+  </g>
+  <path class="meniscus" d="M235 56.8 C235 60.0 233 60.0 231 60.0 H153 C151 60.0 149 60.0 149 56.8"/>
+  <path class="beaker" d="M241 34 C237.5 34 235 36.8 235 40 V110 C235 113.4 232.2 116 229 116 H155 C151.8 116 149 113.4 149 110 V40 C149 36.8 146.5 34 143 34"/>
+  <text class="title" x="192" y="138">Solvent</text>
+  <text class="sub" x="192" y="151">Liquid it dissolves in</text>
+  <text class="sub" x="192" y="162">(e.g. water)</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <path d="M248 79 H288 L282 75 M288 79 L282 83" fill="none" stroke="#1d4ed8" stroke-width="1.9" stroke-linecap="round"/>
+
+  <!-- 3. Solution -->
+  <g clip-path="url(#clip-sol)">
+    <rect x="300" y="60" width="88" height="58" fill="#dbeafe"/>
+    <circle cx="316" cy="74" r="2.7" fill="#3b82f6" opacity="0.88" style="animation:sp0 2.8s ease-in-out 0.0s infinite"/><circle cx="344" cy="70" r="2.7" fill="#3b82f6" opacity="0.88" style="animation:sp1 3.2s ease-in-out -0.5s infinite"/><circle cx="371" cy="76" r="2.7" fill="#3b82f6" opacity="0.88" style="animation:sp2 2.9s ease-in-out -1.1s infinite"/><circle cx="322" cy="92" r="2.7" fill="#3b82f6" opacity="0.88" style="animation:sp3 3.1s ease-in-out -1.7s infinite"/><circle cx="348" cy="89" r="2.7" fill="#3b82f6" opacity="0.88" style="animation:sp4 2.7s ease-in-out -0.8s infinite"/><circle cx="372" cy="95" r="2.7" fill="#3b82f6" opacity="0.88" style="animation:sp5 3.3s ease-in-out -1.4s infinite"/><circle cx="328" cy="108" r="2.7" fill="#3b82f6" opacity="0.88" style="animation:sp6 3.0s ease-in-out -2.1s infinite"/><circle cx="360" cy="107" r="2.7" fill="#3b82f6" opacity="0.88" style="animation:sp7 2.8s ease-in-out -0.3s infinite"/>
+  </g>
+  <path class="meniscus" d="M387 56.8 C387 60.0 385 60.0 383 60.0 H305 C303 60.0 301 60.0 301 56.8"/>
+  <path class="beaker" d="M393 34 C389.5 34 387 36.8 387 40 V110 C387 113.4 384.2 116 381 116 H307 C303.8 116 301 113.4 301 110 V40 C301 36.8 298.5 34 295 34"/>
+  <text class="title" x="344" y="138">Solution</text>
+  <text class="sub" x="344" y="151">Uniform mixture formed</text>
+  <text class="sub" x="344" y="162">(more solute can dissolve)</text>
+
+  <!-- Arrow 3 -> 4 (+ excess salt) -->
+  <text class="badge" x="434" y="70">+ excess salt</text>
+  <path d="M401 79 H466 L460 75 M466 79 L460 83" fill="none" stroke="#1d4ed8" stroke-width="1.9" stroke-linecap="round"/>
+
+  <!-- 4. Saturated solution -->
+  <g clip-path="url(#clip-sat)">
+    <rect x="480" y="60" width="88" height="58" fill="#bfdbfe"/>
+    <circle cx="492" cy="68" r="2.7" fill="#1d4ed8" opacity="0.88" style="animation:st0 2.5s ease-in-out 0.0s infinite"/><circle cx="510" cy="67" r="2.7" fill="#1d4ed8" opacity="0.88" style="animation:st1 2.8s ease-in-out -0.6s infinite"/><circle cx="529" cy="69" r="2.7" fill="#1d4ed8" opacity="0.88" style="animation:st2 2.6s ease-in-out -1.2s infinite"/><circle cx="550" cy="67" r="2.7" fill="#1d4ed8" opacity="0.88" style="animation:st3 2.9s ease-in-out -1.8s infinite"/><circle cx="498" cy="81" r="2.7" fill="#1d4ed8" opacity="0.88" style="animation:st4 2.7s ease-in-out -0.3s infinite"/><circle cx="518" cy="80" r="2.7" fill="#1d4ed8" opacity="0.88" style="animation:st5 2.4s ease-in-out -0.9s infinite"/><circle cx="538" cy="82" r="2.7" fill="#1d4ed8" opacity="0.88" style="animation:st6 2.8s ease-in-out -1.5s infinite"/><circle cx="556" cy="80" r="2.7" fill="#1d4ed8" opacity="0.88" style="animation:st7 2.6s ease-in-out -2.1s infinite"/><circle cx="493" cy="94" r="2.7" fill="#1d4ed8" opacity="0.88" style="animation:st8 2.5s ease-in-out -1.1s infinite"/><circle cx="512" cy="93" r="2.7" fill="#1d4ed8" opacity="0.88" style="animation:st9 2.9s ease-in-out -1.7s infinite"/><circle cx="531" cy="95" r="2.7" fill="#1d4ed8" opacity="0.88" style="animation:st10 2.7s ease-in-out -0.4s infinite"/><circle cx="549" cy="94" r="2.7" fill="#1d4ed8" opacity="0.88" style="animation:st11 2.6s ease-in-out -1.3s infinite"/><circle cx="522" cy="74" r="2.7" fill="#1d4ed8" opacity="0.88" style="animation:st12 2.5s ease-in-out -2.0s infinite"/><circle cx="541" cy="73" r="2.7" fill="#1d4ed8" opacity="0.88" style="animation:st13 2.7s ease-in-out -0.7s infinite"/>
+    <rect x="498" y="110" width="5.2" height="5.2" rx="0.8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="0.9"/><rect x="505" y="109" width="5.6" height="5.6" rx="0.8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="0.9"/><rect x="512" y="110" width="5.2" height="5.2" rx="0.8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="0.9"/><rect x="519" y="109" width="5.6" height="5.6" rx="0.8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="0.9"/><rect x="526" y="110" width="5.2" height="5.2" rx="0.8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="0.9"/><rect x="533" y="109" width="5.6" height="5.6" rx="0.8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="0.9"/><rect x="540" y="110" width="5.2" height="5.2" rx="0.8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="0.9"/><rect x="546" y="110" width="4.8" height="4.8" rx="0.8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="0.9"/><rect x="508" y="104" width="5.2" height="5.2" rx="0.8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="0.9"/><rect x="515" y="103" width="5.6" height="5.6" rx="0.8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="0.9"/><rect x="522" y="104" width="5.2" height="5.2" rx="0.8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="0.9"/><rect x="529" y="103" width="5.6" height="5.6" rx="0.8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="0.9"/><rect x="536" y="105" width="5" height="5" rx="0.8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="0.9"/>
+  </g>
+  <path class="meniscus" d="M567 56.8 C567 60.0 565 60.0 563 60.0 H485 C483 60.0 481 60.0 481 56.8"/>
+  <path class="beaker" d="M573 34 C569.5 34 567 36.8 567 40 V110 C567 113.4 564.2 116 561 116 H487 C483.8 116 481 113.4 481 110 V40 C481 36.8 478.5 34 475 34"/>
+
+  <!-- Clear non-crossing pointer for excess undissolved solid -->
+  <line x1="548" y1="109" x2="578" y2="99" stroke="#334155" stroke-width="1.0"/>
+  <text class="sub" x="580" y="96" style="text-anchor:start;fill:#1e3a8a;font-weight:700;">excess</text>
+  <text class="sub" x="580" y="106" style="text-anchor:start;">undissolved</text>
+  <text class="sub" x="580" y="116" style="text-anchor:start;">salt</text>
+
+  <text class="title" x="524" y="138">Saturated solution</text>
+  <text class="sub" x="524" y="151">Maximum solute dissolved</text>
+  <text class="sub" x="524" y="162">(at that temperature)</text>
+</svg>

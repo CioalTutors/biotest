@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 184" width="530" height="184">
+  <text x="88" y="18" font-family="Segoe UI, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="middle">Lithium (2,1)</text>
+  <text x="88.0" y="79.8" font-family="Segoe UI, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#0f172a" text-anchor="middle">Li</text>
+  <circle cx="88.0" cy="76.0" r="14.0" fill="none" stroke="#94a3b8" stroke-width="0.95"/>
+  <path d="M85.80 59.80 L90.20 64.20 M85.80 64.20 L90.20 59.80" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M85.80 87.80 L90.20 92.20 M85.80 92.20 L90.20 87.80" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <circle cx="88.0" cy="76.0" r="26.0" fill="none" stroke="#b91c1c" stroke-width="1.35"/>
+  <path d="M85.40 99.40 L90.60 104.60 M85.40 104.60 L90.60 99.40" stroke="#b91c1c" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="88" y="142" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#b91c1c" text-anchor="middle">1 outer electron</text>
+
+  <text x="248" y="18" font-family="Segoe UI, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="middle">Sodium (2,8,1)</text>
+  <text x="248.0" y="79.8" font-family="Segoe UI, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#0f172a" text-anchor="middle">Na</text>
+  <circle cx="248.0" cy="76.0" r="13.5" fill="none" stroke="#94a3b8" stroke-width="0.95"/>
+  <path d="M245.80 60.30 L250.20 64.70 M245.80 64.70 L250.20 60.30" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M245.80 87.30 L250.20 91.70 M245.80 91.70 L250.20 87.30" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <circle cx="248.0" cy="76.0" r="25.0" fill="none" stroke="#94a3b8" stroke-width="0.95"/>
+  <path d="M242.35 48.59 L247.55 53.79 M242.35 53.79 L247.55 48.59" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M248.45 48.59 L253.65 53.79 M248.45 53.79 L253.65 48.59" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M270.21 70.35 L275.41 75.55 M270.21 75.55 L275.41 70.35" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M270.21 76.45 L275.41 81.65 M270.21 81.65 L275.41 76.45" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M248.45 98.21 L253.65 103.41 M248.45 103.41 L253.65 98.21" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M242.35 98.21 L247.55 103.41 M242.35 103.41 L247.55 98.21" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M220.59 76.45 L225.79 81.65 M220.59 81.65 L225.79 76.45" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M220.59 70.35 L225.79 75.55 M220.59 75.55 L225.79 70.35" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <circle cx="248.0" cy="76.0" r="36.5" fill="none" stroke="#b91c1c" stroke-width="1.35"/>
+  <path d="M245.40 109.90 L250.60 115.10 M245.40 115.10 L250.60 109.90" stroke="#b91c1c" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="248" y="142" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#b91c1c" text-anchor="middle">1 outer electron</text>
+
+  <text x="430" y="18" font-family="Segoe UI, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="middle">Potassium (2,8,8,1)</text>
+  <text x="430.0" y="79.8" font-family="Segoe UI, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#0f172a" text-anchor="middle">K</text>
+  <circle cx="430.0" cy="76.0" r="13.0" fill="none" stroke="#94a3b8" stroke-width="0.95"/>
+  <path d="M427.80 60.80 L432.20 65.20 M427.80 65.20 L432.20 60.80" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M427.80 86.80 L432.20 91.20 M427.80 91.20 L432.20 86.80" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <circle cx="430.0" cy="76.0" r="24.0" fill="none" stroke="#94a3b8" stroke-width="0.95"/>
+  <path d="M424.48 49.58 L429.68 54.78 M424.48 54.78 L429.68 49.58" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M430.32 49.58 L435.52 54.78 M430.32 54.78 L435.52 49.58" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M451.22 70.48 L456.42 75.68 M451.22 75.68 L456.42 70.48" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M451.22 76.32 L456.42 81.52 M451.22 81.52 L456.42 76.32" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M430.32 97.22 L435.52 102.42 M430.32 102.42 L435.52 97.22" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M424.48 97.22 L429.68 102.42 M424.48 102.42 L429.68 97.22" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M403.58 76.32 L408.78 81.52 M403.58 81.52 L408.78 76.32" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M403.58 70.48 L408.78 75.68 M403.58 75.68 L408.78 70.48" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <circle cx="430.0" cy="76.0" r="35.0" fill="none" stroke="#94a3b8" stroke-width="0.95"/>
+  <path d="M423.13 38.66 L428.33 43.86 M423.13 43.86 L428.33 38.66" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M431.67 38.66 L436.87 43.86 M431.67 43.86 L436.87 38.66" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M462.14 69.13 L467.34 74.33 M462.14 74.33 L467.34 69.13" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M462.14 77.67 L467.34 82.87 M462.14 82.87 L467.34 77.67" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M431.67 108.14 L436.87 113.34 M431.67 113.34 L436.87 108.14" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M423.13 108.14 L428.33 113.34 M423.13 113.34 L428.33 108.14" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M392.66 77.67 L397.86 82.87 M392.66 82.87 L397.86 77.67" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M392.66 69.13 L397.86 74.33 M392.66 74.33 L397.86 69.13" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <circle cx="430.0" cy="76.0" r="46.0" fill="none" stroke="#b91c1c" stroke-width="1.35"/>
+  <path d="M427.40 119.40 L432.60 124.60 M427.40 124.60 L432.60 119.40" stroke="#b91c1c" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="430" y="142" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#b91c1c" text-anchor="middle">1 outer electron</text>
+
+  <text x="265" y="168" font-family="Segoe UI, Arial, sans-serif" font-size="8.6" fill="#475569" text-anchor="middle">All Group 1 atoms lose 1 outer electron to form +1 ions &#8594; similar chemical reactions</text>
+</svg>
