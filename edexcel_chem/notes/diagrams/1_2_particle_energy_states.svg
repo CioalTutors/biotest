@@ -1,0 +1,361 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="states-anim-svg" viewBox="0 0 540 258" width="540" height="258">
+  <defs>
+    <style>
+      .ctrl-btn { cursor: pointer; user-select: none; }
+      .ctrl-bg { transition: fill 0.15s ease; }
+      #btn-ctrl:hover .ctrl-bg { fill: #166534; }
+    </style>
+  </defs>
+
+  <!-- Concise single-line particle explanation above vessel -->
+  <text id="stage-desc" x="270" y="29" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#334155" text-anchor="middle">Particles vibrate gently about fixed positions</text>
+
+  <!-- Open-top glass vessel for particles -->
+  <path d="M174 48 C177.5 48 180 50.5 180 54 V174 C180 179.5 184.5 184 190 184 H350 C355.5 184 360 179.5 360 174 V54 C360 50.5 362.5 48 366 48" fill="#f8fafc" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Liquid pool tint (fades in smoothly for liquid phase) -->
+  <path id="liquid-tint" d="M181 116 H359 V174 C359 179 355 183 350 183 H190 C185 183 181 179 181 174 Z" fill="#e0f2fe" opacity="0"/>
+
+  <!-- Particle container -->
+  <g id="particles-layer"></g>
+
+  <!-- Energy IN animated snake-wave arrows pointing IN from left and right -->
+  <g id="energy-in-group" opacity="0">
+    <text x="114" y="96" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#dc2626" text-anchor="middle">Energy IN</text>
+    <path id="in-left-body" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon id="in-left-head" fill="#dc2626"/>
+    <text x="426" y="96" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#dc2626" text-anchor="middle">Energy IN</text>
+    <path id="in-right-body" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon id="in-right-head" fill="#dc2626"/>
+  </g>
+
+  <!-- Energy OUT animated snake-wave arrows pointing OUT on left and right -->
+  <g id="energy-out-group" opacity="0">
+    <text x="114" y="96" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#dc2626" text-anchor="middle">Energy OUT</text>
+    <path id="out-left-body" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon id="out-left-head" fill="#dc2626"/>
+    <text x="426" y="96" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#dc2626" text-anchor="middle">Energy OUT</text>
+    <path id="out-right-body" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon id="out-right-head" fill="#dc2626"/>
+  </g>
+
+  <!-- Clean single word indicator below vessel (no line behind text) -->
+  <text id="state-word" x="270" y="210" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#15803d" text-anchor="middle">Solid</text>
+
+  <!-- Smart Pause / Play / Replay pill -->
+  <g id="btn-ctrl" class="ctrl-btn" aria-label="Pause, play, or replay particle state change animation">
+    <title id="btn-title">Pause</title>
+    <rect class="ctrl-bg" x="253" y="226" width="34" height="22" rx="11" fill="#15803d"/>
+    <g id="ico-pause" display="inline" pointer-events="none">
+      <rect x="266.1" y="232.6" width="2.6" height="8.8" rx="0.8" fill="#ffffff"/>
+      <rect x="271.3" y="232.6" width="2.6" height="8.8" rx="0.8" fill="#ffffff"/>
+    </g>
+    <polygon id="ico-play" points="267.3,232.2 267.3,241.8 274.9,237" fill="#ffffff" display="none" pointer-events="none"/>
+    <g id="ico-replay" display="none" pointer-events="none">
+      <path d="M273.3 240.8 A5.0 5.0 0 1 1 273.5 233.5" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round"/>
+      <polygon points="276.0,236.3 275.7,230.9 270.8,235.6" fill="#ffffff"/>
+    </g>
+  </g>
+
+  <script><![CDATA[
+    (function () {
+      var NS = 'http://www.w3.org/2000/svg';
+      var layer = document.getElementById('particles-layer');
+      var stageDesc = document.getElementById('stage-desc');
+      var stateWord = document.getElementById('state-word');
+      var liquidTint = document.getElementById('liquid-tint');
+      var inGroup = document.getElementById('energy-in-group');
+      var outGroup = document.getElementById('energy-out-group');
+
+      var inLeftBody = document.getElementById('in-left-body');
+      var inLeftHead = document.getElementById('in-left-head');
+      var inRightBody = document.getElementById('in-right-body');
+      var inRightHead = document.getElementById('in-right-head');
+      var outLeftBody = document.getElementById('out-left-body');
+      var outLeftHead = document.getElementById('out-left-head');
+      var outRightBody = document.getElementById('out-right-body');
+      var outRightHead = document.getElementById('out-right-head');
+
+      var btn = document.getElementById('btn-ctrl');
+      var btnTitle = document.getElementById('btn-title');
+      var icoPause = document.getElementById('ico-pause');
+      var icoPlay = document.getElementById('ico-play');
+      var icoReplay = document.getElementById('ico-replay');
+
+      // 12 particles in 4x3 solid lattice
+      var N = 12;
+      var solidPos = [];
+      for (var r = 0; r < 3; r++) {
+        for (var c = 0; c < 4; c++) {
+          solidPos.push({ x: 240 + c * 20, y: 133 + r * 20 });
+        }
+      }
+
+      var liqMeta = [];
+      var gasMeta = [];
+      for (var i = 0; i < N; i++) {
+        var col = i % 4;
+        var row = Math.floor(i / 4);
+        liqMeta.push({
+          cx: 210 + col * 38 + (row % 2) * 8,
+          cy: 128 + row * 17,
+          ax: 11 + (i % 3) * 3,
+          ay: 5 + (i % 2) * 3,
+          fx: 1.7 + (i % 5) * 0.25,
+          fy: 2.1 + (i % 4) * 0.3,
+          ph: i * 1.15
+        });
+        gasMeta.push({
+          x0: 196 + ((i * 53) % 148),
+          y0: 62 + ((i * 37) % 108),
+          vx: ((i % 2 === 0 ? 1 : -1) * (58 + (i % 4) * 18)),
+          vy: ((i % 3 === 0 ? 1 : -1) * (46 + (i % 5) * 16))
+        });
+      }
+
+      var els = [];
+      for (var i = 0; i < N; i++) {
+        var g = document.createElementNS(NS, 'g');
+        var cMain = document.createElementNS(NS, 'circle');
+        cMain.setAttribute('r', '8.2');
+        cMain.setAttribute('fill', '#0d9488');
+        cMain.setAttribute('stroke', '#115e59');
+        cMain.setAttribute('stroke-width', '1.1');
+        var cShine = document.createElementNS(NS, 'circle');
+        cShine.setAttribute('cx', '-2.5');
+        cShine.setAttribute('cy', '-2.5');
+        cShine.setAttribute('r', '2.1');
+        cShine.setAttribute('fill', '#ccfbf1');
+        cShine.setAttribute('opacity', '0.75');
+        g.appendChild(cMain);
+        g.appendChild(cShine);
+        layer.appendChild(g);
+        els.push(g);
+      }
+
+      function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
+      function smooth(x) { x = clamp(x, 0, 1); return x * x * (3 - 2 * x); }
+      function bounce(val, minV, maxV) {
+        var span = maxV - minV;
+        var m = ((val - minV) % (2 * span) + 2 * span) % (2 * span);
+        return m <= span ? minV + m : maxV - (m - span);
+      }
+
+      // Continuous traveling sine-wave snake body + aligned triangular head
+      function updateSnakeArrow(bodyEl, headEl, xTail, xNeck, cy, t, phaseOffset) {
+        var steps = 26;
+        var dxSpan = xNeck - xTail;
+        var dir = dxSpan >= 0 ? 1 : -1;
+        var d = '';
+        var prevX = xTail, prevY = cy;
+        var neckX = xNeck, neckY = cy;
+
+        for (var s = 0; s <= steps; s++) {
+          var u = s / steps;
+          var x = xTail + dxSpan * u;
+          // Wave propagates along travel direction (u = 0 -> u = 1) like a slithering snake
+          var env = 0.45 + 0.55 * Math.sin(u * Math.PI * 0.9 + 0.15);
+          var y = cy + 6.5 * env * Math.sin(3.0 * Math.PI * u - 8.5 * t + phaseOffset);
+          d += (s === 0 ? 'M ' : ' L ') + x.toFixed(1) + ' ' + y.toFixed(1);
+          if (s === steps - 1) {
+            prevX = x;
+            prevY = y;
+          } else if (s === steps) {
+            neckX = x;
+            neckY = y;
+          }
+        }
+        bodyEl.setAttribute('d', d);
+
+        // Align head smoothly with slight damping on vertical tangent
+        var vx = neckX - prevX;
+        var vy = (neckY - prevY) * 0.65;
+        var norm = Math.hypot(vx, vy) || 1;
+        var ux = vx / norm;
+        var uy = vy / norm;
+        var px = -uy * dir;
+        var py = ux * dir;
+
+        var tipX = neckX + ux * 10.5;
+        var tipY = neckY + uy * 10.5;
+        var baseX = neckX - ux * 1.2;
+        var baseY = neckY - uy * 1.2;
+        var wing = 5.0;
+        var p1x = tipX, p1y = tipY;
+        var p2x = baseX + px * wing, p2y = baseY + py * wing;
+        var p3x = baseX - px * wing, p3y = baseY - py * wing;
+
+        headEl.setAttribute(
+          'points',
+          p1x.toFixed(1) + ',' + p1y.toFixed(1) + ' ' +
+          p2x.toFixed(1) + ',' + p2y.toFixed(1) + ' ' +
+          p3x.toFixed(1) + ',' + p3y.toFixed(1)
+        );
+      }
+
+      // Timeline (16.0 seconds full cycle):
+      // State word stays on the current state, flashing the change word briefly during transition
+      var TOTAL = 16.0;
+      var elapsed = 0;
+      var lastTs = null;
+      var mode = 'play'; // play | pause | end
+
+      function setIcon(which) {
+        icoPause.setAttribute('display', which === 'pause' ? 'inline' : 'none');
+        icoPlay.setAttribute('display', which === 'play' ? 'inline' : 'none');
+        icoReplay.setAttribute('display', which === 'replay' ? 'inline' : 'none');
+        btnTitle.textContent = which === 'pause' ? 'Pause' : (which === 'play' ? 'Play' : 'Replay');
+      }
+
+      function setStateLabel(text, isChange) {
+        stateWord.textContent = text;
+        stateWord.setAttribute('fill', isChange ? '#dc2626' : '#15803d');
+      }
+
+      function render(t) {
+        var wL = 0, wG = 0;
+        var eIn = 0, eOut = 0;
+
+        if (t < 1.8) {
+          setStateLabel('Solid', false);
+          stageDesc.textContent = 'Particles vibrate gently about fixed positions';
+        } else if (t < 4.3) {
+          wL = smooth((t - 1.8) / 2.5);
+          eIn = Math.sin(clamp((t - 1.8) / 2.5, 0, 1) * Math.PI);
+          if (t < 2.55) {
+            setStateLabel('Solid', false);
+            stageDesc.textContent = 'Heating: particles gain energy and vibrate faster';
+          } else if (t < 3.55) {
+            setStateLabel('Melting', true);
+            stageDesc.textContent = 'Energy breaks fixed forces as solid becomes liquid';
+          } else {
+            setStateLabel('Liquid', false);
+            stageDesc.textContent = 'Particles stay close and slide freely past each other';
+          }
+        } else if (t < 5.8) {
+          wL = 1;
+          setStateLabel('Liquid', false);
+          stageDesc.textContent = 'Particles stay close and flow freely past each other';
+        } else if (t < 8.3) {
+          wL = 1;
+          wG = smooth((t - 5.8) / 2.5);
+          eIn = Math.sin(clamp((t - 5.8) / 2.5, 0, 1) * Math.PI);
+          if (t < 6.55) {
+            setStateLabel('Liquid', false);
+            stageDesc.textContent = 'Heating: particles gain energy and move faster';
+          } else if (t < 7.55) {
+            setStateLabel('Boiling', true);
+            stageDesc.textContent = 'Particles overcome forces and spread far apart';
+          } else {
+            setStateLabel('Gas', false);
+            stageDesc.textContent = 'Particles move rapidly in random directions';
+          }
+        } else if (t < 10.2) {
+          wL = 1; wG = 1;
+          setStateLabel('Gas', false);
+          stageDesc.textContent = 'Particles are far apart and move rapidly in random directions';
+        } else if (t < 12.7) {
+          wL = 1;
+          wG = 1 - smooth((t - 10.2) / 2.5);
+          eOut = Math.sin(clamp((t - 10.2) / 2.5, 0, 1) * Math.PI);
+          if (t < 10.95) {
+            setStateLabel('Gas', false);
+            stageDesc.textContent = 'Cooling: gas particles lose kinetic energy and slow down';
+          } else if (t < 11.95) {
+            setStateLabel('Condensing', true);
+            stageDesc.textContent = 'Forces pull gas particles close together into a liquid';
+          } else {
+            setStateLabel('Liquid', false);
+            stageDesc.textContent = 'Particles flow close together in a liquid';
+          }
+        } else if (t < 15.0) {
+          wL = 1 - smooth((t - 12.7) / 2.3);
+          eOut = Math.sin(clamp((t - 12.7) / 2.3, 0, 1) * Math.PI);
+          if (t < 13.35) {
+            setStateLabel('Liquid', false);
+            stageDesc.textContent = 'Cooling: particles lose energy and slow further';
+          } else if (t < 14.35) {
+            setStateLabel('Freezing', true);
+            stageDesc.textContent = 'Particles lock back into fixed lattice positions';
+          } else {
+            setStateLabel('Solid', false);
+            stageDesc.textContent = 'Particles vibrate gently about fixed positions';
+          }
+        } else {
+          setStateLabel('Solid', false);
+          stageDesc.textContent = 'Particles vibrate gently about fixed positions';
+        }
+
+        liquidTint.setAttribute('opacity', (wL * (1 - wG) * 0.55).toFixed(2));
+        inGroup.setAttribute('opacity', clamp(eIn * 1.25, 0, 1).toFixed(2));
+        outGroup.setAttribute('opacity', clamp(eOut * 1.25, 0, 1).toFixed(2));
+
+        // Update traveling snake waves for active arrows
+        if (eIn > 0.01) {
+          updateSnakeArrow(inLeftBody, inLeftHead, 68, 155, 114, t, 0);
+          updateSnakeArrow(inRightBody, inRightHead, 472, 385, 114, t, 0.8);
+        }
+        if (eOut > 0.01) {
+          updateSnakeArrow(outLeftBody, outLeftHead, 158, 71, 114, t, 0);
+          updateSnakeArrow(outRightBody, outRightHead, 382, 469, 114, t, 0.8);
+        }
+
+        for (var i = 0; i < N; i++) {
+          var vibAmp = 1.0 + (eIn * 1.6 * (1 - wL));
+          var sx = solidPos[i].x + vibAmp * Math.sin(t * 20 + i * 2.1);
+          var sy = solidPos[i].y + vibAmp * Math.cos(t * 23 + i * 1.7);
+
+          var lm = liqMeta[i];
+          var lx = clamp(lm.cx + lm.ax * Math.sin(t * lm.fx + lm.ph), 192, 348);
+          var ly = clamp(lm.cy + lm.ay * Math.cos(t * lm.fy + lm.ph * 0.8), 124, 173);
+
+          var gm = gasMeta[i];
+          var gx = bounce(gm.x0 + gm.vx * t, 192, 348);
+          var gy = bounce(gm.y0 + gm.vy * t, 60, 171);
+
+          var slx = sx * (1 - wL) + lx * wL;
+          var sly = sy * (1 - wL) + ly * wL;
+          var px = slx * (1 - wG) + gx * wG;
+          var py = sly * (1 - wG) + gy * wG;
+
+          els[i].setAttribute('transform', 'translate(' + px.toFixed(1) + ',' + py.toFixed(1) + ')');
+        }
+      }
+
+      function tick(ts) {
+        if (lastTs === null) lastTs = ts;
+        var dt = Math.min(0.06, (ts - lastTs) / 1000);
+        lastTs = ts;
+        if (mode === 'play') {
+          elapsed += dt / 3;
+          if (elapsed >= TOTAL) {
+            elapsed = TOTAL;
+            mode = 'end';
+            setIcon('replay');
+          }
+          render(elapsed);
+        }
+        requestAnimationFrame(tick);
+      }
+
+      btn.addEventListener('click', function () {
+        if (mode === 'play') {
+          mode = 'pause';
+          setIcon('play');
+        } else if (mode === 'pause') {
+          mode = 'play';
+          lastTs = null;
+          setIcon('pause');
+        } else {
+          elapsed = 0;
+          mode = 'play';
+          lastTs = null;
+          setIcon('pause');
+        }
+      });
+
+      render(0);
+      setIcon('pause');
+      requestAnimationFrame(tick);
+    })();
+  ]]></script>
+</svg>

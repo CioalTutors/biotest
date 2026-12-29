@@ -1564,6 +1564,8 @@
 
     /* Outer Coursera 2-zone padded floating canvas on desktop */
     .app-shell {
+      height: 100vh;
+      height: 100dvh;
       background: var(--bg-app);
       padding: 12px;
       gap: 12px;
@@ -2194,8 +2196,21 @@
       color: #14532d !important;
     }
 
+    .table-scroll-wrap {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: 8pt 0 12pt 0;
+    }
+    .table-scroll-wrap > table {
+      margin: 0 !important;
+      width: 100%;
+    }
     @media (max-width: 900px) {
       .app-shell {
+        height: 100vh;
+        height: 100dvh;
         padding: 0;
         gap: 0;
       }
@@ -2210,7 +2225,8 @@
         display: none;
       }
       .workspace {
-        height: 100%;
+        height: 100vh;
+        height: 100dvh;
         gap: 0;
       }
       .topbar {
@@ -2225,7 +2241,82 @@
         border: none;
         border-radius: 0;
         box-shadow: none;
-        padding: 18px 18px 34px 18px;
+        padding: 20px 16px calc(76px + env(safe-area-inset-bottom, 0px)) 16px !important;
+      }
+    }
+    @media (max-width: 640px) {
+      .topbar {
+        height: auto !important;
+        min-height: 48px !important;
+        padding: 8px 12px !important;
+        flex-wrap: wrap !important;
+        gap: 6px 8px !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+      }
+      .topbar-left { flex: 0 0 auto; }
+      .topbar-actions {
+        flex: 1 1 auto;
+        flex-wrap: wrap !important;
+        justify-content: flex-end;
+        gap: 5px !important;
+        min-width: 0;
+      }
+      .topbar #toggle-sidebar-btn,
+      .topbar .icon-btn,
+      .topbar .btn-pdf,
+      .topbar .btn-status {
+        padding: 4.5px 10px !important;
+        font-size: 11.5px !important;
+        line-height: 1.25 !important;
+        white-space: nowrap;
+      }
+      .topbar .btn-status.is-read { padding: 4px 10px 4px 6px !important; }
+      .mcq-score-pill {
+        padding: 4px 9px !important;
+        font-size: 11px !important;
+        white-space: nowrap;
+      }
+      .reader-scroll {
+        padding: 20px 16px calc(92px + env(safe-area-inset-bottom, 0px)) 16px !important;
+      }
+      .paper-main-title { font-size: 17.5px !important; line-height: 1.3 !important; }
+      #paper-sheet,
+      .q-para,
+      .passage-text,
+      .part-body,
+      .ms-drawer,
+      .ms-intro,
+      .ms-bullets li,
+      .ms-guid-list li,
+      .ms-distractors li,
+      .ms-guidance {
+        font-size: 14px !important;
+        line-height: 1.62 !important;
+        text-align: left !important;
+      }
+      .answerable-part {
+        padding: 12px !important;
+        margin: 10px 0 14px 0 !important;
+      }
+      .mcq-option {
+        padding: 9px 11px !important;
+        font-size: 13.5px !important;
+      }
+      .part-controls {
+        gap: 8px !important;
+        margin-top: 10px !important;
+      }
+      .btn-check-mcq,
+      .btn-check-written,
+      .btn-ms,
+      .btn-revision-notes {
+        padding: 7px 14px !important;
+        font-size: 12.5px !important;
+      }
+      .topic-filters-bar {
+        gap: 6px !important;
+        padding-top: 12px !important;
       }
     }
   </style>
@@ -3722,6 +3813,14 @@
       }
 
       function wirePaperInteractions() {
+        for (const tbl of elPaperSheet.querySelectorAll("table:not(.tb-grid)")) {
+          if (!tbl.parentElement?.classList.contains("table-scroll-wrap") && !tbl.parentElement?.classList.contains("mcq-table-wrap")) {
+            const w = document.createElement("div");
+            w.className = "table-scroll-wrap";
+            tbl.parentNode.insertBefore(w, tbl);
+            w.appendChild(tbl);
+          }
+        }
         for (const card of elPaperSheet.querySelectorAll(".answerable-part")) {
           const aKey = card.dataset.akey;
           const sepIdx = aKey.indexOf("::");
