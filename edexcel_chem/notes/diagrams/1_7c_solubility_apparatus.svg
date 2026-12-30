@@ -22,10 +22,10 @@
       /* Local animations per active stage */
       @keyframes mercCol { 0%{transform:scaleY(0.55)} 100%{transform:scaleY(1)} }
       @keyframes heatPulse { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-3px)} }
-      @keyframes filtDrop { 0%{transform:translateY(0);opacity:0} 20%{transform:translateY(0);opacity:1} 82%{transform:translateY(36px);opacity:0.95} 100%{transform:translateY(42px);opacity:0} }
-      @keyframes flaskRise { 0%{transform:translateY(20px)} 100%{transform:translateY(0)} }
-      @keyframes pourStream { 0%{opacity:0;transform:scaleY(0.1)} 20%,85%{opacity:0.95;transform:scaleY(1)} 100%{opacity:0.75;transform:scaleY(1)} }
-      @keyframes pourBasinRise { 0%{transform:translateY(14px)} 100%{transform:translateY(0)} }
+      @keyframes filtDrop { 0%{transform:translateY(0);opacity:0} 18%{transform:translateY(2px);opacity:1} 85%{transform:translateY(42px);opacity:0.95} 100%{transform:translateY(45px);opacity:0} }
+      @keyframes flaskRise { 0%,31%{transform:translateY(33px);opacity:0} 34%{transform:translateY(31px);opacity:1} 100%{transform:translateY(0);opacity:1} }
+      @keyframes pourStream { 0%{opacity:0;transform:scaleY(0.05)} 20%{opacity:0.95;transform:scaleY(1)} 82%{opacity:0.95;transform:scaleY(1)} 100%{opacity:0;transform:scaleY(1)} }
+      @keyframes pourBasinRise { 0%,19%{transform:translateY(16px);opacity:0} 23%{transform:translateY(14px);opacity:1} 88%,100%{transform:translateY(0);opacity:1} }
       @keyframes s5BasinEvap { 0%{transform:translateY(0);opacity:0.95} 100%{transform:translateY(17px);opacity:0} }
       @keyframes steamUp { 0%{transform:translateY(8px);opacity:0} 40%{transform:translateY(-4px);opacity:0.78} 100%{transform:translateY(-18px);opacity:0} }
       @keyframes dryCry { 0%,35%{opacity:0} 100%{opacity:1} }
@@ -54,10 +54,10 @@
 
       .stage-panel.active .merc { transform-origin: 190px 158px; animation: mercCol 1.8s ease-out forwards; }
       .stage-panel.active .heat-arrow { animation: heatPulse 1.1s ease-in-out infinite; }
-      .stage-panel.active .fdrop { animation: filtDrop 1.4s ease-in infinite; }
-      .stage-panel.active .flask-liq { animation: flaskRise 2.4s ease-out forwards; }
-      .stage-panel.active .pstream { transform-origin: 186px 90px; animation: pourStream 2.4s ease-out forwards; }
-      .stage-panel.active .s4-liq { animation: pourBasinRise 2.4s ease-out forwards; }
+      .stage-panel.active .fdrop { animation: filtDrop 1.2s ease-in infinite; }
+      .stage-panel.active .flask-liq { animation: flaskRise 3.2s ease-out forwards; }
+      .stage-panel.active .pstream { transform-origin: 186px 89px; animation: pourStream 2.6s ease-out forwards; }
+      .stage-panel.active .s4-liq { animation: pourBasinRise 2.6s ease-out forwards; }
       .stage-panel.active .s5-liq { animation: s5BasinEvap 2.8s ease-in-out forwards; }
       .stage-panel.active .steam { animation: steamUp 2.2s ease-out infinite; }
       .stage-panel.active .dry-crystals { animation: dryCry 2.8s ease-in-out forwards; }
